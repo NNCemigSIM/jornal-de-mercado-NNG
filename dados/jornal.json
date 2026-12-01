@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-11-30T22:19:25.086Z",
+ "geradoEm": "2026-12-01T09:41:25.247Z",
  "cotacoes": {
   "AURE3.SA": {
    "preco": 13.28,
@@ -2449,6 +2449,14 @@
   ],
   "tarifas": [
    {
+    "titulo": "Bandeira verde: dezembro segue sem cobrança adicional na conta de energia - Rádio Liberdade",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1ZVamt0Zk9rd1R5UGJSajUzMndHb19XZWVBMXhjUDNlckE2cHhSOHM4MzJMY292S1c5NDJubnY4aWVVMGZ0RHNBQzhPV3RaZGVjMWhndFlGNFFRX3F5UTlaTWs4ZEpiWmZoLTF0cEt5eThVZGhOUUtZdjYxVjBnTS1IOGJJRnN1cnFMOWh6bzg5dDR4MlQtS2FBUnlzLUE?oc=5",
+    "fonte": "Rádio Liberdade",
+    "data": "2026-12-01T07:18:00.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
     "titulo": "Aneel mantém bandeira verde e conta de luz não terá cobrança extra em dezembro - Portal AquiVale",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNblFJRHNPR2lxX1o5Y3J1ZnA1bklZZFIyNEJZSnp4dHRVZXlNdDlrd0htcklkYnJKaXBwSzFDTjUwNy0zTlNiQlpLMHY0cWQ1QTVIUFhFbWZqMUQ5SUdFeF9nNGdPam5vZXI0TkxKa1VqZDUyNkd4b21NYkM3VUhZSk5pX1dfRkdLWTRVeW50QllycDdZTGtyc3F0dnROTFlBRmtkVEhLMXBETTZt?oc=5",
     "fonte": "Portal AquiVale",
@@ -2530,18 +2538,18 @@
     "catLabel": "Tarifas"
    },
    {
-    "titulo": "ANEEL Mantém Bandeira Tarifária Verde Em Dezembro E Evita Custo Extra Na Conta De Luz - Cenário Energia",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM3pSclBpR3ZFOEhHd0R1S2xjdTdRbUNzMEFWVVF3WmVVQzE0dUh0X1lSU2lRcmF2RVBuUjVIa3B2Mi1YMmJGcmNrcmRHbzE2c01sM2dQNjFjZTE4QVRBMVBQSHZKRDF0ZjlWRlVvOVhodmhON2dhQVlqMUtYUWkxdC1VeU9SdFZ6QUhSX2Q0TlBHYUF6UjJlVEVQYW51dkQ5Y2U1WVFrTEk1Qy1DNUFVb3FqQUotcFpXb3AyNEF5MDhZU1NHZmc?oc=5",
-    "fonte": "Cenário Energia",
-    "data": "2026-11-30T12:23:15.000Z",
+    "titulo": "Aneel mantém bandeira verde e conta de luz segue sem cobrança extra em dezembro - O Estado CE",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZXJCTldrelMxcExzTTcwNFhvZkQ3cTlvVFpWU2hWenQxUlJnTG5aSFhrVmg4ckJHRTg3TlJrVXZ1blgwR2tHTXU5TkU3MThHdXJGSVhnQUF5Y2JGUDdqZXc1OFZjekh2WXJaWHRta3NGZVBoOGdNT2ZNLU1oRU94YTlqeTVoN0cxY3B6bFAwWW1jZmE5aEFuM0hSenlzcl83OTUwUnladmVYeHk1YklURGFkZEM?oc=5",
+    "fonte": "O Estado CE",
+    "data": "2026-11-30T13:00:00.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
    },
    {
-    "titulo": "Conta de luz terá bandeira verde em dezembro de 2026 - Hojemais.com.br",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMEdnTkJEUUFiNGhIemRid2RDRTNCQU9xRElJOEUxZ2lBb21tMk1xSTlyQU9xbFhTTTA0YVlTekVUS1BISHFmVTJ6aDhfTlJnYlNpSTFNdzJUT0xQSm05Y3ZoXzVTS3VoRVBpQ3BCNDBpMHdNN0gxS2hMSGZ2c0ZWMGJEWHJfelVBaG9vckhWelgtcDhXSWxua3U0enhraGg3aFVmY3NvSC1WWjY3bFE?oc=5",
-    "fonte": "Hojemais.com.br",
-    "data": "2026-11-30T11:53:57.000Z",
+    "titulo": "ANEEL Mantém Bandeira Tarifária Verde Em Dezembro E Evita Custo Extra Na Conta De Luz - Cenário Energia",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM3pSclBpR3ZFOEhHd0R1S2xjdTdRbUNzMEFWVVF3WmVVQzE0dUh0X1lSU2lRcmF2RVBuUjVIa3B2Mi1YMmJGcmNrcmRHbzE2c01sM2dQNjFjZTE4QVRBMVBQSHZKRDF0ZjlWRlVvOVhodmhON2dhQVlqMUtYUWkxdC1VeU9SdFZ6QUhSX2Q0TlBHYUF6UjJlVEVQYW51dkQ5Y2U1WVFrTEk1Qy1DNUFVb3FqQUotcFpXb3AyNEF5MDhZU1NHZmc?oc=5",
+    "fonte": "Cenário Energia",
+    "data": "2026-11-30T12:23:15.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
    },
@@ -2551,14 +2559,29 @@
     "fonte": "Canal Solar",
     "data": "2026-11-30T11:51:45.000Z",
     "catId": "tarifas",
-    "catLabel": "Tarifas",
-    "imagem": null
+    "catLabel": "Tarifas"
+   },
+   {
+    "titulo": "Conta de luz terá bandeira verde em dezembro de 2026 - Hojemais.com.br",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMEdnTkJEUUFiNGhIemRid2RDRTNCQU9xRElJOEUxZ2lBb21tMk1xSTlyQU9xbFhTTTA0YVlTekVUS1BISHFmVTJ6aDhfTlJnYlNpSTFNdzJUT0xQSm05Y3ZoXzVTS3VoRVBpQ3BCNDBpMHdNN0gxS2hMSGZ2c0ZWMGJEWHJfelVBaG9vckhWelgtcDhXSWxua3U0enhraGg3aFVmY3NvSC1WWjY3bFE?oc=5",
+    "fonte": "Hojemais.com.br",
+    "data": "2026-11-30T10:47:00.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
    },
    {
     "titulo": "Conta de luz terá bandeira verde em dezembro pelo terceiro mês consecutivo - Âncora 1",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLUdQMHVpSjB6NzAwbl9tRzZXWXo3SHdvRklyMTI1dDExS043cW55a3k3VDMtOUV3ZnNqa3ZJNWJSVF94a0ZUWkhaajA3Q1k1V2xZNjV4VzFfVkVpSWVyYWFZZy1vNzFxdTdpdDlLaXN2c3RvQUZXa1pVM1ZMUENKeGppYWxfVnZ3bktnTDFqdDB1d2VPUjZuQ2Vwb2JQUGgzRExZ?oc=5",
     "fonte": "Âncora 1",
     "data": "2026-11-30T10:29:00.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
+    "titulo": "Bandeira verde segue em dezembro e tira peso da conta de luz em Manaus - Portal do Holanda",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQjRtN2pSOUQxc0lqcFBnalhpdTh6ZDF6TG5MN2otS3E5UjdhdmRxM1lReE1GYUVOQnVOTkM2MGJSV0RpVTlaTlFfZVZTXzZJX3Y0aWNfUXhKWGxxZTdYTkZsUGc0Z3ZuSktxSjZmTWhEckljQmZjR2VtTXZ2RUdDV0QwVS10NG8wZnp2dnVYZk5zRGJSOEhLQms2M1dPTk05aDF6dldPcjRDY2JjTXdpazZwZVcyZV9Ra1F3?oc=5",
+    "fonte": "Portal do Holanda",
+    "data": "2026-11-30T04:25:00.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
    },
@@ -3265,7 +3288,8 @@
     "fonte": "G1",
     "data": "2026-11-27T22:27:55.000Z",
     "catId": "tarifas",
-    "catLabel": "Tarifas"
+    "catLabel": "Tarifas",
+    "imagem": null
    },
    {
     "titulo": "Conta de luz: Aneel mantém bandeira tarifária verde em dezembro - avozdocampo",
@@ -4826,30 +4850,6 @@
     "titulo": "Aneel mantém bandeira verde na conta de luz em novembro - SBT News",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUm9oNjI0dXVzOUlsekc2V2hhRWlDSlRSYnB4blBvSmdRV2V1azdUdnlLczk1Z1IxeTlUUGVJQkppOHV0OFd4RVQtMUdJeEV0STBmd2d1bTJrVElyNDdtd0ZIV3J3Q1RLZHc3a0ZsOUV3aXFUMWlWN2VrQUhJYXZVNzJ1V3l4SzZmYlNXOVp1ZURUYS1iV0FDYlpiOGwtTG9S?oc=5",
     "fonte": "SBT News",
-    "data": "2026-10-30T07:00:00.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Pelo segundo mês consecutivo, as contas de luz não terão cobrança de tarifa extra, informou nesta sexta-feira (30) a Agência Nacional de Energia Elétrica (Aneel). A manutenção da bandeira verde permanece em novembro devido às condições favoráveis d - Instagram",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GX0JjVURDZFlWbzRaOGVMSlZuekg0d3BtUC1zWXctdFNLRW5Ub1lnZGtQTG5LZnhVNmpFZmVUS2p4MkNTaWVFeUZzbmd2T1E1U0E?oc=5",
-    "fonte": "Instagram",
-    "data": "2026-10-30T07:00:00.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Aneel mantém bandeira tarifária verde em novembro - Imirante.com",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTEFnREd1emhVMWNIQzh5SU9ranMxYThLYzljWXdkQjNzaGFBcXRhUmZ0N0Z4SVMzWXdEUkVsN0VmSFRWclNaVzlKZEU1TEZKMlV3aTNhbE52d0hpeFhvUWZNOVBVdGZOdmRTMzFENTRpUXd3eVJtWDZMRWtWVHVtTWZmWS1OTHFpM2dIcnRMYXhaOExGZjJHY1JR0gGfAUFVX3lxTE1vdW15cm5oS1Jqdi1SV25xZFptTHhNd1FyX0JkYTZRRW9CQy1jVFpBalhVcjRZY1dBeTRfNGN6U0JzbEhRR3NUYmktVDBsV1ZKRF94LUhUVnJjMTVIdDJmTmxEVS1RVjZlZk9TeUcyNThQc3o0by1pSkREWHc1WWZ3N090b053Rlo3NUdQTjVQeEFjRVRlUjlsS2xELWFRVQ?oc=5",
-    "fonte": "Imirante.com",
-    "data": "2026-10-30T07:00:00.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Aneel anunciou que bandeira tarifária em novembro será verde - CBN",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaGQ1SS1lSVJQTHUtelNwdGJUSG8xVHRWdEV2Z216SXhaRkdCREVMOFhGVGdpZ1ZVaHE4SWRLSGNhNXJSRUxoNTVCQWNtZkpFSjkyenFFYTZ4b3RwTy1xQW16YnYxUHhmTUh3T1o1XzZEQmFEZ2RLa3pTSkNfMGJsMHJjXzlOcnFrdE1QYzFrQ2MxMU8wbXVHb1NORy01XzNvNEFsSnV2bkFIYUJjN0V6MDA1dkTSAcMBQVVfeXFMTnE2ZXBXUlR0cVozSnFIWnJXaldvaFVMV1d5NGo5Yktfa1JNckd6a2VLV2xQTGFUbW1pU09tY042OUlNQW0xR1paVWxDLWs4eEpsTXpZRDdDeXVwR1lhSGJiZmR4VHgxdVRENEJHWFNBOUh5ZW1WX3BfZXpMbHN0UzQ4WmJ0cS14dV9GNjdreFlhSnliZFhydTZ4ek5OZWlJWm1PTktKaFZQZktIMWRkc2ZsMDBMcC1iUFNhVkRCaUt1ODYw?oc=5",
-    "fonte": "CBN",
     "data": "2026-10-30T07:00:00.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
@@ -8363,7 +8363,8 @@
     "fonte": "CNN Brasil",
     "data": "2025-01-23T08:00:00.000Z",
     "catId": "mea",
-    "catLabel": "Players & Mercado"
+    "catLabel": "Players & Mercado",
+    "imagem": null
    },
    {
     "titulo": "Fusões e aquisições em energia solar crescem 76% em 2024, aponta Greener - cnnbrasil.com.br",
@@ -8638,17 +8639,17 @@
     "catLabel": "Players & Mercado"
    },
    {
-    "titulo": "Fusão entre Auren e AES Brasil forma 3ª maior geradora de energia do país - Canal Solar",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFFOUm1jUWwxUFh4eGp3N0c4djZ1QzVCMHVseF9mYjlIa0t3YmtoT1hwLVgwMjdJcVJlejdyYUFneGhha3dZZW9Nd1RwemhDbGpYTmg0NnFkYWlJN3RUaWVnb3UtVGhXdXpZX1FIR2JuaDc3bHVGN1J2UWtXajZ3c2pnOUV5VWZSdk5aV3NwbDRKLXp1REN2VUVUVlBGNldxOVE?oc=5",
-    "fonte": "Canal Solar",
+    "titulo": "Auren compra a AES Brasil e nova empresa passa a ser a 3ª maior geradora de energia do país - Agência iNFRA",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONkFVaGQ3blJoeDFMaS1Zb3IzQTlYNVdvZzlhSUNJeGhDY0VTX3NnUGNZYWFnZnNpbUplcTQwVnlZcVlmUUVaM0x4MEppQWxxd2JsYUR4VEtfeEUtSm01TXJFaUZIcGpJYXB5aGtIVlYxLWkwMTVIQnozdk9NOV9UTmdaNk01Rk1KeXZXWG5vX0p2Mmk2cEVjMkFZWEFjbWxmc3poc3ZPSHpRcUQ0LVN3cjZkbk5ZNlFjZE85MUNTcw?oc=5",
+    "fonte": "Agência iNFRA",
     "data": "2024-05-17T07:00:00.000Z",
     "catId": "mea",
     "catLabel": "Players & Mercado"
    },
    {
-    "titulo": "Auren compra a AES Brasil e nova empresa passa a ser a 3ª maior geradora de energia do país - Agência iNFRA",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONkFVaGQ3blJoeDFMaS1Zb3IzQTlYNVdvZzlhSUNJeGhDY0VTX3NnUGNZYWFnZnNpbUplcTQwVnlZcVlmUUVaM0x4MEppQWxxd2JsYUR4VEtfeEUtSm01TXJFaUZIcGpJYXB5aGtIVlYxLWkwMTVIQnozdk9NOV9UTmdaNk01Rk1KeXZXWG5vX0p2Mmk2cEVjMkFZWEFjbWxmc3poc3ZPSHpRcUQ0LVN3cjZkbk5ZNlFjZE85MUNTcw?oc=5",
-    "fonte": "Agência iNFRA",
+    "titulo": "Fusão entre Auren e AES Brasil forma 3ª maior geradora de energia do país - Canal Solar",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFFOUm1jUWwxUFh4eGp3N0c4djZ1QzVCMHVseF9mYjlIa0t3YmtoT1hwLVgwMjdJcVJlejdyYUFneGhha3dZZW9Nd1RwemhDbGpYTmg0NnFkYWlJN3RUaWVnb3UtVGhXdXpZX1FIR2JuaDc3bHVGN1J2UWtXajZ3c2pnOUV5VWZSdk5aV3NwbDRKLXp1REN2VUVUVlBGNldxOVE?oc=5",
+    "fonte": "Canal Solar",
     "data": "2024-05-17T07:00:00.000Z",
     "catId": "mea",
     "catLabel": "Players & Mercado"
@@ -9179,7 +9180,8 @@
     "fonte": "Portal Solar",
     "data": "2021-10-18T07:00:00.000Z",
     "catId": "mea",
-    "catLabel": "Players & Mercado"
+    "catLabel": "Players & Mercado",
+    "imagem": null
    },
    {
     "titulo": "E1 Energia e GDSolar anunciam fusão para atuar em geração distribuída - portalsolar.com.br",
@@ -11056,7 +11058,8 @@
     "fonte": "Agência Sebrae de Notícias",
     "data": "2023-09-18T07:00:00.000Z",
     "catId": "tendencias",
-    "catLabel": "Tendências"
+    "catLabel": "Tendências",
+    "imagem": null
    },
    {
     "titulo": "Conheça as tendências e os desafios para empreender no setor de energia solar - agenciasebrae.com.br",
