@@ -1,34 +1,34 @@
 {
- "geradoEm": "2026-12-02T16:33:19.345Z",
+ "geradoEm": "2026-12-03T11:14:24.650Z",
  "cotacoes": {
   "AURE3.SA": {
-   "preco": 12.44,
-   "pct": -2.276,
+   "preco": 12.23,
+   "pct": -3.928,
    "moeda": "BRL"
   },
   "NEE": {
-   "preco": 87.465,
-   "pct": 2.024,
+   "preco": 87.47,
+   "pct": 2.03,
    "moeda": "USD"
   },
   "ENPH": {
-   "preco": 22.15,
-   "pct": -2.034,
+   "preco": 22.42,
+   "pct": -0.84,
    "moeda": "USD"
   },
   "FSLR": {
-   "preco": 154.1,
-   "pct": -1.002,
+   "preco": 151.82,
+   "pct": -2.467,
    "moeda": "USD"
   },
   "BEP": {
-   "preco": 34.54,
-   "pct": 2.4,
+   "preco": 34.51,
+   "pct": 2.312,
    "moeda": "USD"
   },
   "CMIG4.SA": {
-   "preco": 11.29,
-   "pct": 0,
+   "preco": 11.23,
+   "pct": -0.531,
    "moeda": "BRL"
   }
  },
@@ -125,14 +125,6 @@
     "catLabel": "Geração Distribuída"
    },
    {
-    "titulo": "Excedente de geração distribuída soma R$ 395 milhões e leva Aneel a mudar regras - MegaWhat",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSnJQWkpZOUxpRFduNHdwT3FEZWZ5N2JLdHFpbllNemppdVNGRndxSEVTcU8wLVVaQXNCS25LYmxaY21ETzdNMVE1bW1tVWduU1pxdkt0NVN2Z0FCMm1seEZNM0hJNGgwRm9GQTlvUHRna3N4QmtoaTFFdFFtVk1DczR0ZE1PRDFPQktqR25RWXZ2a09Hbkk0SFlHVHlyTmlYVDJ3OXFpa2V5M3NZdUpxNWE1WUZmSlAyMmc?oc=5",
-    "fonte": "MegaWhat",
-    "data": "2026-11-17T08:00:00.000Z",
-    "catId": "gd",
-    "catLabel": "Geração Distribuída"
-   },
-   {
     "titulo": "ANEEL abre consultas públicas para restringir energia solar por assinatura e liquidar excedentes da GD - Canal Solar",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbTllV0p2ekZGVVoxLWtCMVhXZVhZZzdHOHdoMjlXdTRERGFGbUtkbUNnbk4wLWR2NnR4VUJWajQ2MGs0UlBJMXFXdWRYOUJLV28xajQwblJzaHN4aDB4a3ZFdjRWY0RNVDBlQXJlWGlya01QYmR0X1c3SGNSSDJuQ2szd3c?oc=5",
     "fonte": "Canal Solar",
@@ -141,17 +133,25 @@
     "catLabel": "Geração Distribuída"
    },
    {
-    "titulo": "Aneel defende cortes obrigatórios da geração distribuída em teste do ONS - MegaWhat",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNXy1OZl9QMFJJS0NnNE1uSEJEeW5DTkRoNDY0VTRoT2ZVdjJYQllzMER4ZXItUTZLaG1JQl94YWJha2M0TzdjRVFqYXZkLU51eFVJZzVORkNIN3ozdXlJczQzS3hTRnpnejRSOHZ0ZW5sbkJiWUg0S2xVa3VDNW9SOHhSTWtsZ2ZvMzg4cTQ2emlSLVhSaHg0WGpUbUV5YkRWdTUyUkZEVGRydUY2N1BEbA?oc=5",
+    "titulo": "Aneel vê desvirtuamento em geração solar \"por assinatura\" e propõe endurecer regras - Terra",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPamZrTDBQdlJfRE1GM3JxSFkwLWV1VGZ0aEl0eVZ4RE01U0QwQXRYZV9qc0xvVWR2UUk5M2xvRjU3aWxnaWlsLVZPSkllMUd5YkZfb1ZrTEtGaHJxQVIzbExiWW02SnVEQlhMU2p2RnlCck43T095V3Y3VzhIQmhQQ1cxYjI0aWIyVEJHQjJEdkJiRThuZDA4T080ZGlJZmRlZ2I5a1JXaEx4UEdmbDFtSmdXeExnbEoycFR2bG9tSFliaUJYUFZsRTdzdkh2Z0pDSHJ3d2FmSjZMQjFMVDRiSTN4azMtUXY4clNsaUluRnFUZ1E?oc=5",
+    "fonte": "Terra",
+    "data": "2026-11-17T08:00:00.000Z",
+    "catId": "gd",
+    "catLabel": "Geração Distribuída"
+   },
+   {
+    "titulo": "Excedente de geração distribuída soma R$ 395 milhões e leva Aneel a mudar regras - MegaWhat",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSnJQWkpZOUxpRFduNHdwT3FEZWZ5N2JLdHFpbllNemppdVNGRndxSEVTcU8wLVVaQXNCS25LYmxaY21ETzdNMVE1bW1tVWduU1pxdkt0NVN2Z0FCMm1seEZNM0hJNGgwRm9GQTlvUHRna3N4QmtoaTFFdFFtVk1DczR0ZE1PRDFPQktqR25RWXZ2a09Hbkk0SFlHVHlyTmlYVDJ3OXFpa2V5M3NZdUpxNWE1WUZmSlAyMmc?oc=5",
     "fonte": "MegaWhat",
     "data": "2026-11-17T08:00:00.000Z",
     "catId": "gd",
     "catLabel": "Geração Distribuída"
    },
    {
-    "titulo": "Aneel vê desvirtuamento em geração solar \"por assinatura\" e propõe endurecer regras - Terra",
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPamZrTDBQdlJfRE1GM3JxSFkwLWV1VGZ0aEl0eVZ4RE01U0QwQXRYZV9qc0xvVWR2UUk5M2xvRjU3aWxnaWlsLVZPSkllMUd5YkZfb1ZrTEtGaHJxQVIzbExiWW02SnVEQlhMU2p2RnlCck43T095V3Y3VzhIQmhQQ1cxYjI0aWIyVEJHQjJEdkJiRThuZDA4T080ZGlJZmRlZ2I5a1JXaEx4UEdmbDFtSmdXeExnbEoycFR2bG9tSFliaUJYUFZsRTdzdkh2Z0pDSHJ3d2FmSjZMQjFMVDRiSTN4azMtUXY4clNsaUluRnFUZ1E?oc=5",
-    "fonte": "Terra",
+    "titulo": "Aneel defende cortes obrigatórios da geração distribuída em teste do ONS - MegaWhat",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNXy1OZl9QMFJJS0NnNE1uSEJEeW5DTkRoNDY0VTRoT2ZVdjJYQllzMER4ZXItUTZLaG1JQl94YWJha2M0TzdjRVFqYXZkLU51eFVJZzVORkNIN3ozdXlJczQzS3hTRnpnejRSOHZ0ZW5sbkJiWUg0S2xVa3VDNW9SOHhSTWtsZ2ZvMzg4cTQ2emlSLVhSaHg0WGpUbUV5YkRWdTUyUkZEVGRydUY2N1BEbA?oc=5",
+    "fonte": "MegaWhat",
     "data": "2026-11-17T08:00:00.000Z",
     "catId": "gd",
     "catLabel": "Geração Distribuída"
@@ -2449,10 +2449,34 @@
   ],
   "tarifas": [
    {
+    "titulo": "Aneel aprova aumento médio de 6,70% nas tarifas de energia elétrica do Piauí a partir desta quarta-feira (2) - GP1",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVWVCWTBZTmc3OVdLQmNMRHR5ZEtnRk43M3RzQlMyR2cwZG1USTN1bWp0YkdpZFV1S2dIWUNoRUZhU3djRnVBTkpRblZia3YwQlNwZUVjR0wwZEV6UE1WZ3gta3hzdjlWNnRwdWpoY21yUURwMmZYaUZWUVVibTJTYVVvYUJNZ2RaNTZHTFBqcy1pVjVSbm9fT3RWZkZHVnI4dVEzVy1vMk5mSFB2TU04Snl1U0J5UklWQVFkdHNOdmpXSDd1dngwZDhuN1U1c3B4bTJjay1xdGZSOVhsbWpQS2hYVU1rZW52aFVrUF9OUzZDN1ZCSGfSAfsBQVVfeXFMUHhXU2w5RnN4WUZPYkRueDgyMlFVcDExQWlJbXdhUF96TVg5OEk2R0Njanl2RVZlbGpyWUIxQnlQSzZtYTZSUUtGMS1HX1lRZFBFVVFteHktaGdxWHZINWU1MnRicEZFLVNnVWJBSzhFRm9XZDBCbTNHN0RGVTBNbXdYUm5tTFVSbEtvSExJVEwwTEl6TkptOUFOLWNYS2J3UmRqQmJQX3hJYk5kMGtUVjhkU1RWdS05NnI3QjdVNXdrSkJTSmNrWDB2SFl0N1lONS1CTkt3R05ub1V3b3A2ZjhWcGxlZjQ0VWdfaDVEOWY2M2czZmlka1otUmc?oc=5",
+    "fonte": "GP1",
+    "data": "2026-12-02T21:24:00.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
+    "titulo": "Conta de luz terá bandeira verde em dezembro, porém, quase 191 mil famílias correm risco de perder desconto da tarifa social - vox97.com.br",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQa2FuU3ZibTJ3OFFDOGVMdjV2eVBGU2dLS0pjaW9SRmJhYlIxeHR5RzZuTnhmQWZVT3VZYmtXNDNaeVFPTnRQSlNHUk1hM0RyVVRoYWJlVHFYM0xOTWlEYm94YmZINEtJb0xMMWNXa2NaQ3JBM19GUmduZE9uM053Sm4yWnlidlNkOF83cWFRc3ZKcFdkQmFxNFhTZ0dEa2E3NUtNNzF1RVdHZjBwSDlsT1QzdXhnTjBTN0NFMWt0NElxRWV1TGJaMHJ0MDR5TUlOa01JOWNEbnkwYlZ2cjdWWFEwQkZReEs3cXBsWXJ3?oc=5",
+    "fonte": "vox97.com.br",
+    "data": "2026-12-02T19:56:36.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
+    "titulo": "Conta de luz fica 6,7% mais cara no Piauí a partir desta quarta-feira (2) - Clube Notícias",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQVl5WEtTcDdUQ0pQcnFCSGF0VjdxOGs5RDZBSEZDWG9LdDJSQzdnSjduT3lHaGpyd3kya3BDcUY3SDgyNGxrM0M5dEM0cnVYUmVrTnVyeEpxRUxtQ3FmaXJKdGItSWk5VU4xYVJCU0NWT0ZPb0NNVVJuRllVWFVzUUQtQVRZckRqcUJhbUZsRjJUUWNtal9jenhSS1M5Wm5UcGlLQjV6QW5aMXhia1RTcTRJaWo?oc=5",
+    "fonte": "Clube Notícias",
+    "data": "2026-12-02T19:38:40.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
     "titulo": "Conta de luz no Piauí fica 6,7% mais cara - 40graus.com.br",
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYTWlRTE9ISXRPRkV3TkVPWTFBSWlYODl6a3F2QWRhR3kyT2I3a3VyRWpteHU3V0lOUzhTVDR6V0hjN09vek1EaDMxTmNJcXFXdWJ3WmFzZGhUMUFlTTJqbG1jUVFxS0N3MWtFeXNRbXJvc3c?oc=5",
     "fonte": "40graus.com.br",
-    "data": "2026-12-02T14:35:21.000Z",
+    "data": "2026-12-02T14:34:48.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
    },
@@ -2561,10 +2585,26 @@
     "catLabel": "Tarifas"
    },
    {
+    "titulo": "Conta de luz em dezembro de 2026 terá bandeira verde e ficará sem cobrança extra pelo terceiro mês seguido - Gazeta Mercantil",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qMEJtTGRzTmdnMURBWlAzZk1iNmJlX2JpeWNRYXdVcmNSZW8zZ2Mta3l6eU53SzlLX1J6UjV5VXZ4aWEtb19ZRmZmN2QzVHlvaTBYTU83OVZFWmhQa1Ayb0ppbjY0X1FZNGc2Nw?oc=5",
+    "fonte": "Gazeta Mercantil",
+    "data": "2026-12-01T11:45:16.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
     "titulo": "Bandeira verde é mantida em dezembro, mas Cemig alerta para aumento do consumo no verão - Gazeta Norte Mineira",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWTZiYzhuS3hIemtlcDVDM3kxMk5hVGVFUjN3M3BYLXFmeTRxaUlZWE4ycUI1UVUxdnlUUXZiaTh6VW5NTGIwV2UwQ2d6Tmt4VWtpRGxaQ3Q5MmVIbDAyU2oxb0hLc19jU0J3S2VkSVhSOGpKUEgwdTRuQncyMnRBT0lrUWhRRmdBNUV2OFhwRDdiQ2MtYkNtR1pzMC1TdDBpQzVBQzFJb0hXajBlT19MZw?oc=5",
     "fonte": "Gazeta Norte Mineira",
     "data": "2026-12-01T10:35:01.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
+    "titulo": "Conta de energia segue sem cobrança extra em dezembro com bandeira verde - Pernambuco Notícias",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONzEzdkN0cUdCX3NBLXB1VHVRbF9RU0pqcTlobkpJdXRqU3d4VkdSOXYzT0oyaEl0b2xycUpDZ1VaZFRrSGx5QzloRjJPOGFpT2JVaV9fZW1Tc2pmOGVXTnpvVkdnOGpfSkR2Q294Z1MwUHZIQ1RZMnphTnQtYXdHZVBaWFRrS1hoY1pTbnZDbXpON2xka0g4X0R2TFB1NEM1Y2NiYmJiNng1Zmc?oc=5",
+    "fonte": "Pernambuco Notícias",
+    "data": "2026-12-01T10:19:33.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
    },
@@ -2605,6 +2645,14 @@
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBhMFBXSlNGMmk4U3hVeXRib3gyd2VVc2JSMV9IMzZjbUdERU5NSzlJNGpzR3dNZENFM2ZwRFBSNjQtdlp5M1ZLSzVEOVhEeXdxMWtZT1dqZmpqNVVtdmpCLVBETnVsbkZfeDZYQlZ4RGxUMmFUVjk0?oc=5",
     "fonte": "TAGD Advogados",
     "data": "2026-11-30T21:06:08.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
+    "titulo": "Conta de luz terá bandeira verde em dezembro, mas Cemig alerta para aumento do consumo - Sucesso FM",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR203Ni1pY2pnVUprM1hiRU00UlV6Q2dRRzZRajJTSXZDUmN5bFZQMnNkc0VMRjUycUYzem1oY042RUd0eWlrc1hvZXF5UDJWNE9pUnhXZzloMVlncy1INkQxdkxhYkhEcEx0RDVMd0E0dmJsMTNQZEI2c3hwaGQ2NHFHbVo5dw?oc=5",
+    "fonte": "Sucesso FM",
+    "data": "2026-11-30T19:59:14.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
    },
@@ -4805,54 +4853,6 @@
     "data": "2026-10-30T21:38:00.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Aneel: mês de novembro terá bandeira tarifária verde - Tribuna de Petrópolis",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVzV5RDdYSFVTMnVyZ2JpVk1ETFQwdWVNRjFoWWlqRGd4SWV1emVUVWhXTGJJUUhWN19wTlRUUEI5b2V4cWJzQ1A4Slh6di1yX1pPaC1KX29raFpWLUJFYWpJR1NlbVFkSThzMnlRMHdoZUJPblhZR2dSbi0yeUkwcWYwekRsd1FPYUdfTV9kU3g2eFJYSGRfZ0Ffdkk?oc=5",
-    "fonte": "Tribuna de Petrópolis",
-    "data": "2026-10-30T21:35:59.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Bandeira tarifária verde segue em novembro, diz Aneel - ES Brasil",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Wd3FvUjdZVTQ2emJIVmtQNTV4R25JNEthY1BUTnNoREZ5ZUhXSWEtX0xOd1M2RUpfem82bG5TUFd2OEF5ZlQ0eHJwRnpMcW9CSkNTd2p1cGQzLXkyYm56U1VJVFREZzl2ZEdKU21Jem55Zw?oc=5",
-    "fonte": "ES Brasil",
-    "data": "2026-10-30T21:35:00.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Aneel mantém bandeira tarifária verde em novembro - Blog do Elvis",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOckpEMlpNR0M5Y21KN2dhajF0d0ZVTHJEWFRkaEIxc2dRVXpRa3FPRWdjZEV0X1BsWWZ5Mk9LWVVUWXVYNURScXFXTUJJdDJPTHJ5a1VoSDRfaDN6Q0U4dXA1R09SclJod0hqTXFadDZobDlEelFFdWN4ZW05VzBRdWNydy1uSm9tNFIySmNlTFU0SmM0Rms5SEt3?oc=5",
-    "fonte": "Blog do Elvis",
-    "data": "2026-10-30T21:35:00.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Aneel mantém bandeira tarifária verde em novembro - O São Gonçalo - O São Gonçalo",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQlNmTU1aMWxCSU9DdVFhS19qdngwMllOdTRpLWl1Y1Q3ZGFfX3FZRTFLNWUtWHo1YXYtN21nZmJ2cFhyRnZpYVg5bHVHZzJiNmtNcEl5dHdYZXZmQXBZaGZxLWRPLXBzeXYtOVlLLXh0bWZyVlNORW1SeHQyYl94R1NvWEs4aUdJUkVfT1o2TnhrTVM2LXNxYmJYd0x0OS030gGgAUFVX3lxTE9CU2ZNTVoxbEJJT0N1UWFLX2p2eDAyWU51NGktaXVjVDdkYV9fcVlFMUs1ZS1YejVhdi03bWdmYnZwWHJGdmlhWDlsdUdnMmI2a01wSXl0d1hldmZBcFloZnEtZE8tcHN5di05WUsteHRtZnJWU05FbVJ4dDJiX3hHU29YSzhpR0lSRV9PWjZOeGtNUzYtc3FiYlh3THQ5LTc?oc=5",
-    "fonte": "O São Gonçalo",
-    "data": "2026-10-30T21:33:14.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Aneel mantém bandeira tarifária verde em novembro - :: Bahia Jornal ::",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYTY3NzFCQlJTS24yOUNLWFFsQURCMnk5Z2VJMXlRU3dSR3NPZXFwSTFOQzRzM0RRdGZoa2R6WjBjTXBKVlJHNnJmR3k0UXVFTjhWTldsWlNpZEh6YnhpSVY2S2Iya1pLWW9fSWdzRE9pTlNJczNLQmFIT2hDUzNDclFuYUsxbm1OWnlzLW5nSHotd214SFJELUFBdw?oc=5",
-    "fonte": ":: Bahia Jornal ::",
-    "data": "2026-10-30T21:31:13.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Aneel mantém bandeira tarifária verde em novembro - BOM DIA SOROCABA",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYVpLN0xZdUNmbjl6bFFFVVg1Z0xrUkgxZFBKR3lOVUx5THBuLThXbjFaZmN2Q0d4UzE2bkVBMGREX1ZtUUY3d19CQ2tuQk9uc1R1SlNmU1BQeUtoRHc1MUstYmJzbjUwOVQzYXZTSDk5b1RGVzNLR1RIRFdjX0JJQTlJU0ZzSERncGJXbEtxdFVrUTdjVXMxUDJn?oc=5",
-    "fonte": "BOM DIA SOROCABA",
-    "data": "2026-10-30T21:28:00.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
    }
   ],
   "regulacao": [
@@ -4927,8 +4927,7 @@
     "fonte": "Portal Solar",
     "data": "2026-11-27T12:28:47.000Z",
     "catId": "regulacao",
-    "catLabel": "Regulação",
-    "imagem": null
+    "catLabel": "Regulação"
    },
    {
     "titulo": "O futuro do armazenamento de energia não cabe em uma bateria - Agência eixos",
@@ -5106,8 +5105,7 @@
     "fonte": "Canal Solar",
     "data": "2026-11-24T11:35:00.000Z",
     "catId": "regulacao",
-    "catLabel": "Regulação",
-    "imagem": null
+    "catLabel": "Regulação"
    },
    {
     "titulo": "Aneel aprova nova regra para cálculo tarifário do fundo de descomissionamento de Angra 1 e Angra 2 - O Tempo",
@@ -5503,7 +5501,8 @@
     "fonte": "MegaWhat",
     "data": "2026-11-16T08:00:00.000Z",
     "catId": "regulacao",
-    "catLabel": "Regulação"
+    "catLabel": "Regulação",
+    "imagem": null
    },
    {
     "titulo": "ANEEL esclarece quais consumidores de GD estarão sujeitos ao novo encargo em 2027 - Canal Solar",
@@ -6731,14 +6730,6 @@
     "imagem": null
    },
    {
-    "titulo": "ANEEL estabelece novas regras para cortes de energia - Correio do Povo Penedo",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbkMtSkV4RlQxVUQ4Wk9QLWtsX3YzMU1TWnk4am4wbUlzOTVOWE1ESW5RZW1TY1IyOFYxNHpxYlRVLUp2V3otV05vM0dGbkp3dnVGSG5sMzBPZ08tcGFMcENfdVVOaGxwTE5PSjNSak9BcEN6a3U2MldpTlZIZzNNeTAzcWN1T1R2cGV2aXVkVjE2RUZfaGxHS2t1QTlybERwYmNPRzVhVGpFUQ?oc=5",
-    "fonte": "Correio do Povo Penedo",
-    "data": "2026-10-08T19:15:05.000Z",
-    "catId": "regulacao",
-    "catLabel": "Regulação"
-   },
-   {
     "titulo": "ANEEL aprova novas regras para cortes de geração de energia - Jornal de Uberaba",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT0FFejBzVk9qRGUtLXJtN3BIZkI2RlhRbDdJQUpwR05DOHFPTGJjMEI4UlhlZzBxZ2taU2l3MDNmZlY2eE9WMEZUTE14YWxjejRiWXRjVFVlQnZCMUdWT0p2Z1NWejUzbF9acGZlR280ZzF0MkoyLW05azhuTVoxZ2c5bmhxUGNtZUVfRy1HejNybTJhVWpjNHU0cjRpaGZHb1JMb2lMYXBCT3FTaUE?oc=5",
     "fonte": "Jornal de Uberaba",
@@ -6768,6 +6759,14 @@
     "titulo": "ANEEL aprova novas regras para cortes de geração de energia - Valor Econômico",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY1lkbXdPbU1zZFBwek1sWGx3Y1FUbUVQaFJsa1dsTVVya29EMHBFSHQzQzBlRmlZQXcwSXgwRlJMNjlabTJFMGpuOUlOZExWLXlzRjZqdmsyWTl3R3hnbFNOUnc5RjRjdHRpeTZ4ak9BcHdTLXlKdHV3MWpjSUtBTTVzT1d0ZHdyMVZyZF9uQjQxdnBSRE1nTnl5S2N5VElLX0I4UTBpTEdNeWZ6TXp1WVBreG9ET2Zid01qUVNOX211dDBWLWfSAdQBQVVfeXFMUExrRjlNRWxzcEZFYmJfZ3Vjam81M3lxVGZiU2s3eVY5LXA0MmV0Qnlqd2tOM3cybWRJNTdPSHV6RDN3NUhUNHh0MnlZbHBtWFhIWUh4Ynp1M2hiYllxSDhZN3FqNktDVzRpbEJuV2FfUTdRQm1aa2g3T2ZfdC1NZlVzQVIxcktkRTUzZ2RoZTBqb1R0SzdZQzN1VG45b0dhZGlyS2xjX09UXy0zWnJwMjA4NVNYUUxjZHp1dms3bTZWOGZPWjlwaUdUeXBzM1FGaHdEWjQ?oc=5",
     "fonte": "Valor Econômico",
+    "data": "2026-10-08T07:00:00.000Z",
+    "catId": "regulacao",
+    "catLabel": "Regulação"
+   },
+   {
+    "titulo": "ANEEL estabelece novas regras para cortes de energia - Correio do Povo Penedo",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbkMtSkV4RlQxVUQ4Wk9QLWtsX3YzMU1TWnk4am4wbUlzOTVOWE1ESW5RZW1TY1IyOFYxNHpxYlRVLUp2V3otV05vM0dGbkp3dnVGSG5sMzBPZ08tcGFMcENfdVVOaGxwTE5PSjNSak9BcEN6a3U2MldpTlZIZzNNeTAzcWN1T1R2cGV2aXVkVjE2RUZfaGxHS2t1QTlybERwYmNPRzVhVGpFUQ?oc=5",
+    "fonte": "Correio do Povo Penedo",
     "data": "2026-10-08T07:00:00.000Z",
     "catId": "regulacao",
     "catLabel": "Regulação"
@@ -7442,7 +7441,8 @@
     "fonte": "Estadão",
     "data": "2026-07-23T07:00:00.000Z",
     "catId": "mea",
-    "catLabel": "Players & Mercado"
+    "catLabel": "Players & Mercado",
+    "imagem": null
    },
    {
     "titulo": "Usinas eólicas e solares devem viver onda de fusões e aquisições a partir de 2027; entenda - estadao.com.br",
@@ -7844,8 +7844,7 @@
     "fonte": "XP",
     "data": "2025-12-18T11:47:48.000Z",
     "catId": "mea",
-    "catLabel": "Players & Mercado",
-    "imagem": null
+    "catLabel": "Players & Mercado"
    },
    {
     "titulo": "Orizon projeta receita anual acima de R$ 3 bilhões após incorporação da Vital; veja o Radar Energia XP | Dezembro - XP Investimentos",
@@ -9444,7 +9443,8 @@
     "fonte": "Canal Solar",
     "data": "2026-08-25T07:00:00.000Z",
     "catId": "tendencias",
-    "catLabel": "Tendências"
+    "catLabel": "Tendências",
+    "imagem": null
    },
    {
     "titulo": "Dia 1: Intersolar 2026 começa com novidades e debates sobre o futuro da energia solar - canalsolar.com.br",
@@ -9720,8 +9720,7 @@
     "fonte": "CNN Brasil",
     "data": "2026-04-14T07:00:00.000Z",
     "catId": "tendencias",
-    "catLabel": "Tendências",
-    "imagem": null
+    "catLabel": "Tendências"
    },
    {
     "titulo": "Entre excesso e escassez: tendências no setor elétrico - cnnbrasil.com.br",
@@ -9777,8 +9776,7 @@
     "fonte": "Canal Solar",
     "data": "2026-02-02T08:00:00.000Z",
     "catId": "tendencias",
-    "catLabel": "Tendências",
-    "imagem": null
+    "catLabel": "Tendências"
    },
    {
     "titulo": "As cinco principais tendências do mercado global de armazenamento de energia em 2026 - canalsolar.com.br",
@@ -10086,18 +10084,18 @@
     "catLabel": "Tendências"
    },
    {
-    "titulo": "Perspectivas para a energia renovável em 2025 e nos próximos anos: tendências, principais desafios e oportunidades - neoenergia.com",
+    "titulo": "Perspectivas para a energia renovável em 2025 e nos próximos anos: tendências, principais desafios e oportunidades - Neoenergia",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RSENwSDZvOEZORjlOdkVtcmhzWlExOHpSZ09saWEwOWt3YWdZcmVUcGxNenR2RW9RYkRFRmxhSDJydXA2aUhpbGRNTVQ1Q2ZNaG9FREV2MWlUbnl1TE5TbllCOW9CQmJVRkxVNzQtbC1YQUJITkwxelNqcHBpTTg?oc=5",
-    "fonte": "neoenergia.com",
+    "fonte": "Neoenergia",
     "data": "2025-08-13T17:40:45.000Z",
     "catId": "tendencias",
     "catLabel": "Tendências"
    },
    {
-    "titulo": "Perspectivas para a energia renovável em 2025 e nos próximos anos: tendências, principais desafios e oportunidades - Neoenergia",
+    "titulo": "Perspectivas para a energia renovável em 2025 e nos próximos anos: tendências, principais desafios e oportunidades - neoenergia.com",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RSENwSDZvOEZORjlOdkVtcmhzWlExOHpSZ09saWEwOWt3YWdZcmVUcGxNenR2RW9RYkRFRmxhSDJydXA2aUhpbGRNTVQ1Q2ZNaG9FREV2MWlUbnl1TE5TbllCOW9CQmJVRkxVNzQtbC1YQUJITkwxelNqcHBpTTg?oc=5",
-    "fonte": "Neoenergia",
-    "data": "2025-08-08T07:00:00.000Z",
+    "fonte": "neoenergia.com",
+    "data": "2025-08-13T17:40:45.000Z",
     "catId": "tendencias",
     "catLabel": "Tendências"
    },
@@ -11147,7 +11145,8 @@
     "fonte": "Gazeta do Povo",
     "data": "2023-05-04T07:00:00.000Z",
     "catId": "tendencias",
-    "catLabel": "Tendências"
+    "catLabel": "Tendências",
+    "imagem": null
    },
    {
     "titulo": "Cresce o mercado de energia solar: tendências e oportunidade - gazetadopovo.com.br",
