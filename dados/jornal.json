@@ -1,34 +1,34 @@
 {
- "geradoEm": "2026-12-03T20:50:16.005Z",
+ "geradoEm": "2026-12-04T10:29:48.190Z",
  "cotacoes": {
   "AURE3.SA": {
-   "preco": 12.25,
-   "pct": 0.164,
+   "preco": 12.3,
+   "pct": 0.572,
    "moeda": "BRL"
   },
   "NEE": {
-   "preco": 87.435,
-   "pct": -0.04,
+   "preco": 87.44,
+   "pct": -0.034,
    "moeda": "USD"
   },
   "ENPH": {
-   "preco": 22.565,
-   "pct": 0.647,
+   "preco": 22.8,
+   "pct": 1.695,
    "moeda": "USD"
   },
   "FSLR": {
-   "preco": 153.175,
-   "pct": 0.893,
+   "preco": 153.22,
+   "pct": 0.922,
    "moeda": "USD"
   },
   "BEP": {
-   "preco": 34.8,
-   "pct": 0.84,
+   "preco": 34.85,
+   "pct": 0.985,
    "moeda": "USD"
   },
   "CMIG4.SA": {
-   "preco": 11.17,
-   "pct": -0.534,
+   "preco": 11.14,
+   "pct": -0.801,
    "moeda": "BRL"
   }
  },
@@ -38,7 +38,7 @@
     "titulo": "Absolar projeta retração de 34% no mercado de energia solar em 2027 - Agência iNFRA",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORmJELW9ELWtpNkNMbjRsSktSNFBNWlcweHdrdmRSSVNhdUpEeE45R0loLVByU2hJc1kzMUJaVTdITlpYUldpanhnUms0aHE0R3VvZUJYNnNNT2lMSEg5S0ZsSlB6aDNsMWNNMmZlbjBHMmR4T3VCRDZJVnN5Q1hqY1dfVzl3dHEzVjNMU3gtQ1c5RDdSR0JMSVlwUzVLdw?oc=5",
     "fonte": "Agência iNFRA",
-    "data": "2026-12-03T20:37:30.000Z",
+    "data": "2026-12-03T20:38:25.000Z",
     "catId": "gd",
     "catLabel": "Geração Distribuída",
     "imagem": null
@@ -177,6 +177,14 @@
     "titulo": "Setor questiona legalidade de restrições à energia por assinatura propostas pela Aneel - MegaWhat",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZXVPdHJNNjd0R09uY2VPWTlEbWNVN1dDemJUaGZwbGFmbzVZTVBMT2UyVE5ZcV9VZ2hheFBzYk1kYXVydVpNWTREQlFPd0NSUDZNYVVodmIxeFNXQTAtQTZsWURINzVKT1VndTZFVlJ6M0xqdFN2dXJDR3NFSGJuREplRnhiNko2QmFBYXpyQlM3M0NHRzNkWXA2UnNXQXN2SXF2S01XZjJ6QnpsaFNRMXFNNTJpc3VlVHBfeTBqNDMtVVU?oc=5",
     "fonte": "MegaWhat",
+    "data": "2026-11-17T08:00:00.000Z",
+    "catId": "gd",
+    "catLabel": "Geração Distribuída"
+   },
+   {
+    "titulo": "Aneel propõe permitir que distribuidoras liquidem excedentes de geração distribuída no mercado de curto prazo - Cenário Energia",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUnV4cnJCdFptVnJzRHZGR0RPX0lPeHhaWl9NemRPcmYtWVhxNjNiZmlhcjlzU1RVWWhfb1BRX3RrbC00VmtHV0RNbTBlYmRjM2NIdjJNcWg3Z1NOZ0Z2THhlZDJHbzZKZDRFb0U2eG1GLXFNNUdfdU4zMEtSems0ZmdhNm9LeDJXT1dYNElKTTRKUzQtc1Vpd3lNbjZ1dFhtQkVzQg?oc=5",
+    "fonte": "Cenário Energia",
     "data": "2026-11-17T08:00:00.000Z",
     "catId": "gd",
     "catLabel": "Geração Distribuída"
@@ -2437,22 +2445,22 @@
     "data": "2026-05-28T07:00:00.000Z",
     "catId": "gd",
     "catLabel": "Geração Distribuída"
-   },
-   {
-    "titulo": "O bloqueio silencioso do armazenamento distribuído no Brasil - Canal Solar",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYm1HUzI0cVZhV3FKbTlrRlRzWGk5Yl9qN19TTGlyTTJkbFYwcXZQYjRFRE1BVXF4bkxza3lUclB1M0tmWE5ERk5XZlBYQkw0UUg4UUs4RkczU3VyZHlKMm5PUnFSU0RZbGNzcWVkVjNMVFljbkZ0TDhQY1VSaVVHM0wyNFZWdw?oc=5",
-    "fonte": "Canal Solar",
-    "data": "2026-05-27T07:00:00.000Z",
-    "catId": "gd",
-    "catLabel": "Geração Distribuída"
    }
   ],
   "tarifas": [
    {
+    "titulo": "Gato solar e o impacto nas tarifas energia: Prejuízo de R$ 4 bilhões - FiiBrasil",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XMkhjb2Fua1FJQWpGWWZya3M4dlc1MEVxY1lBWTdBaWJPT0NEa05WVzBuVkZVYzhlckhfUGdWZzFGX1ZsVXZkVjBFVWdSSTh1YjEtOW15NHdFVmJQdmJ2RXVoakx4Q1NHU2FyYkxXbk5JUjFxaFAwWmFn?oc=5",
+    "fonte": "FiiBrasil",
+    "data": "2026-12-03T19:43:30.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
     "titulo": "Artigo | Por uma Lei de Responsabilidade Tarifária no setor elétrico - Agência iNFRA",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdnNub3E4b1hkdTFpLWtaYmg5ekhYdlZGREZNMWM0RlpNWHUwdDJSWVB2b2IweDVwY1NZNERzQllUQUdOZDYtdk5qMW1pX051WXRfeTdENEhXekEwNkhYSTFCS19JbER5OEc3eVF1Y2hvOFNIX0hBd0h2OGxXVXlERUdPd04yMmN3NlYyd0EtU0t6TnByZjN6T3J3ZlNCQQ?oc=5",
     "fonte": "Agência iNFRA",
-    "data": "2026-12-03T16:33:29.000Z",
+    "data": "2026-12-03T17:45:44.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
    },
@@ -3555,18 +3563,18 @@
     "catLabel": "Tarifas"
    },
    {
-    "titulo": "Dezembro terá bandeira tarifária verde - Governo Federal",
+    "titulo": "Dezembro terá bandeira tarifária verde - GOV.BR",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2M0ZFdtTXZsNFhpMGF3ZmN1cEFQaVBNSGVHLV9DYmRLd2pManhNVEV1XzJKU0s1Z0ZXQi1Cd09jRWJvdWhLRzlqN2NyUWYxbjhDWkdNcjdNTmJpWVpBZEl2QmdfS1J2VjJ3OVVBUXluU1NIV1JaMkFDSm93a21yOEstMnMxeXJDejdBQUdjbU5OdUliVjNV?oc=5",
-    "fonte": "Governo Federal",
+    "fonte": "GOV.BR",
     "data": "2026-11-27T17:25:00.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas",
     "imagem": null
    },
    {
-    "titulo": "Dezembro terá bandeira tarifária verde - GOV.BR",
+    "titulo": "Dezembro terá bandeira tarifária verde - Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2M0ZFdtTXZsNFhpMGF3ZmN1cEFQaVBNSGVHLV9DYmRLd2pManhNVEV1XzJKU0s1Z0ZXQi1Cd09jRWJvdWhLRzlqN2NyUWYxbjhDWkdNcjdNTmJpWVpBZEl2QmdfS1J2VjJ3OVVBUXluU1NIV1JaMkFDSm93a21yOEstMnMxeXJDejdBQUdjbU5OdUliVjNV?oc=5",
-    "fonte": "GOV.BR",
+    "fonte": "Governo Federal",
     "data": "2026-11-27T17:25:00.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas",
@@ -4846,14 +4854,6 @@
     "data": "2026-10-31T00:23:07.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Tarifa de energia em novembro será bandeira verde, sem custo extra, devido às boas condições de geração de energia, afirma Aneel. - Repórter Maceió",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQY3hMR3g3S3R5ZldGb2JiRWtxRVcwSFdQTWR4dzYwSGxIbHk2SUdaeDI4VkxpMldVWTFxazZmc3RLZEZJVmhjaXlNVEM5WFZyN2VHaTJUTl9MNW1xNVdSZnJJcVBmSTRWNE01eDhuYzVmYlJLZzdYbVVOWUJGbGI0MWlJc1gyRXhJeFRTZ3dwMmhWNGRmTnM4blp5Y0F0VVN6anZ0ZWZ2MU5lQlA2aGpwZG5ncTFxQlBrWXRtbzFJS296MmVfVTJCM3ZQeHRhUENPUE94bXE2NUZzMnZEeU43SXBwTFBsQzdMQXU5UQ?oc=5",
-    "fonte": "Repórter Maceió",
-    "data": "2026-10-31T00:04:00.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
    }
   ],
   "regulacao": [
@@ -5219,9 +5219,10 @@
     "titulo": "ANEEL publica regras do ECR que pode reduzir benefícios da geração distribuída - Canal Solar",
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSW04Y0Nqa2ZkVDVFUENXUU5xbVh4dzlyS0NiSWFEMDFmSXprNmVsc1VWOWxWQ3R4SkJFVXNRN1o0SVdVRks4NnE1X2ZqM0dfNko0VExHbFdpQ0FRS1dfTFMxbEdUd19xWUVLdnlrQ3ZFZUFvMUxHRXo1aWZzbkdXSw?oc=5",
     "fonte": "Canal Solar",
-    "data": "2026-11-24T11:35:00.000Z",
+    "data": "2026-11-24T08:00:00.000Z",
     "catId": "regulacao",
-    "catLabel": "Regulação"
+    "catLabel": "Regulação",
+    "imagem": null
    },
    {
     "titulo": "Aneel aprova nova regra para cálculo tarifário do fundo de descomissionamento de Angra 1 e Angra 2 - O Tempo",
@@ -5616,8 +5617,7 @@
     "fonte": "MegaWhat",
     "data": "2026-11-16T08:00:00.000Z",
     "catId": "regulacao",
-    "catLabel": "Regulação",
-    "imagem": null
+    "catLabel": "Regulação"
    },
    {
     "titulo": "ANEEL esclarece quais consumidores de GD estarão sujeitos ao novo encargo em 2027 - Canal Solar",
@@ -6879,17 +6879,17 @@
     "catLabel": "Regulação"
    },
    {
-    "titulo": "ANEEL estabelece novas regras para cortes de energia - Correio do Povo Penedo",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbkMtSkV4RlQxVUQ4Wk9QLWtsX3YzMU1TWnk4am4wbUlzOTVOWE1ESW5RZW1TY1IyOFYxNHpxYlRVLUp2V3otV05vM0dGbkp3dnVGSG5sMzBPZ08tcGFMcENfdVVOaGxwTE5PSjNSak9BcEN6a3U2MldpTlZIZzNNeTAzcWN1T1R2cGV2aXVkVjE2RUZfaGxHS2t1QTlybERwYmNPRzVhVGpFUQ?oc=5",
-    "fonte": "Correio do Povo Penedo",
+    "titulo": "Empresários no ramo de energia solar relatam dificuldades para implantar sistemas - Folha BV",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPazM0TGw5QVBkblB6MFFvblAyUU5Zc3RBeXlpNTRyWkxTQk5TZ21jSTJlaXBrZ2ZkdlZJNnNfbnNnN2dRWGdYZTZ0Z0V0cmlpT1hUemw0ZzFFblJUVFlXcXpwaVBaZVotR1RCM05Lc0ItenRTeGM0aGlzd1FGMGJpdXVDSmgxLW13OWN1Z0todU9mM3hMdEJ3cXdUWWFmVDQwcFJOU3lWbk9UT1hrMlhQVlFtMXhoS20xYmFz?oc=5",
+    "fonte": "Folha BV",
     "data": "2026-10-08T07:00:00.000Z",
     "catId": "regulacao",
     "catLabel": "Regulação"
    },
    {
-    "titulo": "Empresários no ramo de energia solar relatam dificuldades para implantar sistemas - Folha BV",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPazM0TGw5QVBkblB6MFFvblAyUU5Zc3RBeXlpNTRyWkxTQk5TZ21jSTJlaXBrZ2ZkdlZJNnNfbnNnN2dRWGdYZTZ0Z0V0cmlpT1hUemw0ZzFFblJUVFlXcXpwaVBaZVotR1RCM05Lc0ItenRTeGM0aGlzd1FGMGJpdXVDSmgxLW13OWN1Z0todU9mM3hMdEJ3cXdUWWFmVDQwcFJOU3lWbk9UT1hrMlhQVlFtMXhoS20xYmFz?oc=5",
-    "fonte": "Folha BV",
+    "titulo": "ANEEL estabelece novas regras para cortes de energia - Correio do Povo Penedo",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbkMtSkV4RlQxVUQ4Wk9QLWtsX3YzMU1TWnk4am4wbUlzOTVOWE1ESW5RZW1TY1IyOFYxNHpxYlRVLUp2V3otV05vM0dGbkp3dnVGSG5sMzBPZ08tcGFMcENfdVVOaGxwTE5PSjNSak9BcEN6a3U2MldpTlZIZzNNeTAzcWN1T1R2cGV2aXVkVjE2RUZfaGxHS2t1QTlybERwYmNPRzVhVGpFUQ?oc=5",
+    "fonte": "Correio do Povo Penedo",
     "data": "2026-10-08T07:00:00.000Z",
     "catId": "regulacao",
     "catLabel": "Regulação"
@@ -8554,6 +8554,14 @@
     "catLabel": "Players & Mercado"
    },
    {
+    "titulo": "Fleury inaugura duas usinas solares no RJ e alcança 90% de consumo atendido por energia renovável - Valor Econômico",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOcHMyZWpGcnJ4MXlCblZGdDVLb0NYZmM3VnVNcFZqdjVjcTVOZ2Npa3k4QTBETkVraTJqYk85YktxY3VTTkk3VEVvX3lOczFoRlJNRm80dEtsWmFhTGFNRjdtQnE4ZWROYmQyMlRlQld4NjVYNlg1ZFl5V19TMWRrWWcyTk5HOWdxdzJUcWk2VXhUTi1PcEc1WXNSMEJxYWhicGpFVkdITGFDb1hxRjctUUhNWkNXVnB0U21MQXJibnJ4RHNSWVZsSEdjSDNTNGg3WDg1ZjRSY3pBWmhwR1VINnJnRWJ6cmxtZkRRM1NFdFhDMDUxZWJBbG84b1Bwem9z0gGPAkFVX3lxTE10bUNFdzJ4S1lCUi1HSlFCaFF3T0d6bGtJYnF4Nm1sUE94YzhSUUxUVjQ2RDI1YkZIaldHSlpYb05YMVZtRjBDNS15dnRjVXh5STRDWU43aXVfUFc2S1pCcWJ3NURtREhkVl94TVdHdlY2VGdNczdpVDhyYWxSVXYzTXV0U2lSdEFwNkhseUp1TEo1OHNXQ0RjeDVINk9jYnE3OE5jLW5JaUZsSjVOUFVpQV9zUnJ2dEF2R3BRZkRjdUViOF9IRGZpYTE1UUFsRGdkNWFpaVlYb24wVUpDVFlnLXZQalRsdkdlYmd6LTNnZEtQOHM2SHloYkd2Y0NscHp0N2RQNEFtNklhRmNlTEk?oc=5",
+    "fonte": "Valor Econômico",
+    "data": "2024-08-30T07:00:00.000Z",
+    "catId": "mea",
+    "catLabel": "Players & Mercado"
+   },
+   {
     "titulo": "ArcelorMittal investe R$ 1,6 bi em energia solar em projeto com Atlas e Casa dos Ventos - exame.com",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc3RMVjlsM3pndEJYWkRlY19kbWVMVS15VHo2NXRpQUwxdG5FZHVGNlVkeGJfcWpqX083Qm5iRWFyWDItR0p5bEFvNVRnTDlZd01fWHVFMGhMUFU2V19JQmEzSGEtbHVRcGx1bGREWWlqNWdzaDVVWXAtMldkc0tDT0twSzRwMWZjMzBQZERJVFZocXVST21vT0IxdGJSTDRMbUE5ZDFUZXVUTmtuSTFCY3Q4MA?oc=5",
     "fonte": "exame.com",
@@ -8590,6 +8598,14 @@
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPalFvTFc3WTdxSmIwdmg4NHJXX0ZMNjZiLV9ITjFBbk9FRVJLSGE2cjZmcEJSS290MzNvY3FBNWtBTC1RS0hnOFlxQ0xwaXozVEIzdTd3WUg3aEY3dGpBVUFJSHc0bm9qUS1hOXhBR2hPRXZxLTBWalduRjcwaWZxWU1BUEhMcS1xYmtjZXRZaU5zQ2I4XzAwV3VyZWZNelFJbHptc25zVmp3cGNUNkNvLXM5Q0nSAcMBQVVfeXFMTXlxM20wbVNDTnZTT3VtMjNadHpPT0dGMGpLT2NPS0s2YmxhUjNqUEg5OWVFZjl4VVEzcUk1WEdUb1U4R1ZRLXdSU0pYYS1PaVlJUV82cDhtb0dXVWt6eXJGbVVfWjNsTXJ3ZjMteEhFb3dnb3NZUmE2RXRFYmp6RUtpOTJOVnZRVjBvSFJBVjhteTBENU5yZWNGcEhVUUVfUzhrNHd5NFpOeUdSVmJMWXIxbU5hU3Y4aWwwS0dRenpxaGRZ?oc=5",
     "fonte": "pipelinevalor.globo.com",
     "data": "2024-07-18T07:00:00.000Z",
+    "catId": "mea",
+    "catLabel": "Players & Mercado"
+   },
+   {
+    "titulo": "Projeto leva energia solar para periferia de Vila Velha - CicloVivo",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV29CMVNxZ2NxWVJfZ0c0dnRDRUJ4YWpKNXk2aFJxa1hOd0NWRzdkaExhWGNPMWVuaklaaGlNbXZtQ0pmaWs2bEJidy1Wb3FJMU00UHcxNW1jeGZOaHZ2ZklGRlAxRzdTQ0J2TXdqQlVHekI5ek0ycjNXNnZUWnkzYU5DQWNkd2I1QWpjT1QtamxOYnRMWWZSZ3VHNzFfUdIBowFBVV95cUxOLWxXS0FsVDFCMG1mVGNvOE1IWEpwY0NxWXR3dXhtYXRqODR4RVA2dENaVG5renVfTmVsSnlkdUw3bkM0b0x3d3hST2FZQXpQMkE4cmd5WW1WWGxjRWI2QWJsTkVVYm5hc2tzUFNySFlXZzBrZ1Qxck9USzFSV2U2Znp0a0IwX3lGc3pjSVBYellIak1KcW5nZ2V6cHdaU2JiRU5v?oc=5",
+    "fonte": "CicloVivo",
+    "data": "2024-07-17T07:00:00.000Z",
     "catId": "mea",
     "catLabel": "Players & Mercado"
    },
@@ -9388,7 +9404,8 @@
     "fonte": "Startups",
     "data": "2026-10-28T07:00:00.000Z",
     "catId": "tendencias",
-    "catLabel": "Tendências"
+    "catLabel": "Tendências",
+    "imagem": null
    },
    {
     "titulo": "[Análise SMM] Mercado Solar da América do Sul: Instalações, Políticas e Tendências dos Principais Países - Shanghai Metals Market",
@@ -9729,8 +9746,7 @@
     "fonte": "CNN Brasil",
     "data": "2026-04-14T07:00:00.000Z",
     "catId": "tendencias",
-    "catLabel": "Tendências",
-    "imagem": null
+    "catLabel": "Tendências"
    },
    {
     "titulo": "Entre excesso e escassez: tendências no setor elétrico - cnnbrasil.com.br",
