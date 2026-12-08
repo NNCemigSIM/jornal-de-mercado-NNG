@@ -1,34 +1,34 @@
 {
- "geradoEm": "2026-12-08T06:57:49.762Z",
+ "geradoEm": "2026-12-08T21:16:21.613Z",
  "cotacoes": {
   "AURE3.SA": {
-   "preco": 11.87,
-   "pct": -0.084,
+   "preco": 11.72,
+   "pct": -1.264,
    "moeda": "BRL"
   },
   "NEE": {
-   "preco": 87.03,
-   "pct": -0.469,
+   "preco": 85.39,
+   "pct": -1.884,
    "moeda": "USD"
   },
   "ENPH": {
-   "preco": 21.13,
-   "pct": -3.428,
+   "preco": 20.7,
+   "pct": -2.035,
    "moeda": "USD"
   },
   "FSLR": {
-   "preco": 147.14,
-   "pct": -1.684,
+   "preco": 145.04,
+   "pct": -1.427,
    "moeda": "USD"
   },
   "BEP": {
-   "preco": 34.52,
-   "pct": 0.087,
+   "preco": 33.94,
+   "pct": -0.551,
    "moeda": "USD"
   },
   "CMIG4.SA": {
-   "preco": 11.29,
-   "pct": 0.984,
+   "preco": 11.06,
+   "pct": -2.037,
    "moeda": "BRL"
   }
  },
@@ -2762,14 +2762,6 @@
     "catLabel": "Tarifas"
    },
    {
-    "titulo": "Bandeira verde: dezembro segue sem cobrança adicional na conta de energia - Neoenergia",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRDFoUTZBTTZhYjVHN1ZnOTdLNmMtVmJfSWhnQ2ZuUUNjZmJ0MnJIeFdPZnZaSHhZejJJRW1WM2ZFYmN1QnlfMXRfWEt6eldYeERGakZxRl95NDJBbTE4Q1BZVW4xd3BkSGYzcEdUSFByRThGQTlYQmh6NWxvVEZvWE5yNkpDMDFFd3BhQWI1bXdqai1JbWp2OWlGQkJHcjJISF9GaWd1X2M?oc=5",
-    "fonte": "Neoenergia",
-    "data": "2026-11-30T19:26:36.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
     "titulo": "Com bandeira verde mantida, dezembro terá conta de energia sem cobrança adicional - Info Newss",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNek90WXdsVzd4ampEYWVTVjJXZFVwc290aGw1R3FWYzVkYldjS2Y0WE1vYUx1SWFFbHlQdFFXbmZMTHZpakZBb3JRaWUzcTdEVDRQTl9iWjFEQ2dldm5yTHpnOTJNRDZzZmU4R2VKSU5yRTVHNjZfWEc1TGxYTzNlM2o0UWRlVnJuWjZkbWk3STZFWFhQb0xZWDJ2TnRwU2dRNkFwUWln?oc=5",
     "fonte": "Info Newss",
@@ -2902,6 +2894,14 @@
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLUdQMHVpSjB6NzAwbl9tRzZXWXo3SHdvRklyMTI1dDExS043cW55a3k3VDMtOUV3ZnNqa3ZJNWJSVF94a0ZUWkhaajA3Q1k1V2xZNjV4VzFfVkVpSWVyYWFZZy1vNzFxdTdpdDlLaXN2c3RvQUZXa1pVM1ZMUENKeGppYWxfVnZ3bktnTDFqdDB1d2VPUjZuQ2Vwb2JQUGgzRExZ?oc=5",
     "fonte": "Âncora 1",
     "data": "2026-11-30T10:29:00.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
+    "titulo": "Bandeira verde: dezembro segue sem cobrança adicional na conta de energia - Neoenergia",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRDFoUTZBTTZhYjVHN1ZnOTdLNmMtVmJfSWhnQ2ZuUUNjZmJ0MnJIeFdPZnZaSHhZejJJRW1WM2ZFYmN1QnlfMXRfWEt6eldYeERGakZxRl95NDJBbTE4Q1BZVW4xd3BkSGYzcEdUSFByRThGQTlYQmh6NWxvVEZvWE5yNkpDMDFFd3BhQWI1bXdqai1JbWp2OWlGQkJHcjJISF9GaWd1X2M?oc=5",
+    "fonte": "Neoenergia",
+    "data": "2026-11-30T08:00:00.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
    },
@@ -3418,14 +3418,6 @@
     "catLabel": "Tarifas"
    },
    {
-    "titulo": "Bandeira verde em dezembro: conta de luz sem custo extra - ES Brasil",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ib2F1dTVrSTBLcEJYWlRSaEl5dFZyakFyZThGOWVzQ09lNVhGaUlMRjVOT1VJOGVsMnp5UkhQVTFPeFc4NThCYVBVNW84TXV0VmdsMndiUzdWQ21xQ21vNTZlUjhfalplR0JOdHJXXzc2NThGSUxieU1IYw?oc=5",
-    "fonte": "ES Brasil",
-    "data": "2026-11-28T02:59:50.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
     "titulo": "Bandeira verde segue em dezembro e conta de luz não sobe - ES Brasil",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ib2F1dTVrSTBLcEJYWlRSaEl5dFZyakFyZThGOWVzQ09lNVhGaUlMRjVOT1VJOGVsMnp5UkhQVTFPeFc4NThCYVBVNW84TXV0VmdsMndiUzdWQ21xQ21vNTZlUjhfalplR0JOdHJXXzc2NThGSUxieU1IYw?oc=5",
     "fonte": "ES Brasil",
@@ -3570,14 +3562,6 @@
     "catLabel": "Tarifas"
    },
    {
-    "titulo": "Conta de luz continuará com bandeira tarifária verde em dezembro - Folha de S.Paulo",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQczB5TkVRSDJzVl9vNDBFTFUxQkd3S2VqWU9XX0E1SjFKMVpPZy1xMmNnaGpUeUNHOFpNWkozcHZFS1VRMkJvTEs2UURDRGMtel9TWHBpWjdwb1NUWjFPZUNMX19qR0I5aXBDM24tSVVRdkRGWHZwRmxFYXdibHZhaDNvd3p5MVM5cW83d0duWVUtQzNJTnFydUdZRW5RQWE0d3lkSzd2S3lwbjhta1VoV1cxMGk3Yk0?oc=5",
-    "fonte": "Folha de S.Paulo",
-    "data": "2026-11-27T23:15:00.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
     "titulo": "Conta de luz continuará com bandeira tarifária verde em dezembro - Repórter PB",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeFJzZ3RtdjRDdkp4QWRlV1JXdnNDQURuRDVWMWpJU0xoaXhScjNtLVdiSTBBaFRJSE1xU0dwU24ycUxGMFlJSjgwNVVINk1SRzRjMU45S1A3MEF3UTduVGtKQm5QRXVDVGU4eFpOVnROZDl3VlM5TmU0aEd4bFhBUzlrcDdVSG41NXRuaFE1X185NjVPSkxtcWRUZkNMQWhtQXZJQXBNX3l5VGRTMUtDcEU3UGtrTmNGcEo0dmtCMnEtTFZVcW9SdVY5TQ?oc=5",
     "fonte": "Repórter PB",
@@ -3690,15 +3674,6 @@
     "catLabel": "Tarifas"
    },
    {
-    "titulo": "Com bandeira tarifária verde, energia não terá custo extra em dezembro - Agência Brasil",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNWRNNktid1FPd1diend1dE9FUzZsdnFDallXUlc1T0xrcHNiM0FzMUxCd2plSEIyelgzU0cyWHBFci1oaU02VUlUQmVsT1FjZjVzY3p0NlJBbzlzd05UeUtKWGN0S0dxcndMMmg2X3NZQmJwMVVNd3IxaFVFdTVPS2JJa1dCZnlUWnRTdVlkYjRRU3JGM3VPSG1qVlZneUpEZkE5bkRMYVhlZXVjQ3FqS2hybzQ3OWk0b05FNTBHUTEwWXRHRnc?oc=5",
-    "fonte": "Agência Brasil",
-    "data": "2026-11-27T22:29:00.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas",
-    "imagem": null
-   },
-   {
     "titulo": "Conta de luz: Aneel mantém bandeira tarifária verde em dezembro - avozdocampo",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLU52cWxCczdsVEtPVmxrTzhYbjhJb21SZ204Ql9JeFM1Vl9BejEzN1d1Z2hUQkM5MjhKODNlVHhOblJmcHdISVJjLXUzaUZFbmcxQnV4bmZkVVBvcURqaFVpX0lUT2lGQW45dGdlbE8yZy1KSGZYNm1qaWRhTXFBQWtDX1MzUXNBdUVzY2U1YUQ3Z045X0dXdGdXa24?oc=5",
     "fonte": "avozdocampo",
@@ -3713,6 +3688,15 @@
     "data": "2026-11-27T19:29:00.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
+   },
+   {
+    "titulo": "Com bandeira tarifária verde, energia não terá custo extra em dezembro - Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNWRNNktid1FPd1diend1dE9FUzZsdnFDallXUlc1T0xrcHNiM0FzMUxCd2plSEIyelgzU0cyWHBFci1oaU02VUlUQmVsT1FjZjVzY3p0NlJBbzlzd05UeUtKWGN0S0dxcndMMmg2X3NZQmJwMVVNd3IxaFVFdTVPS2JJa1dCZnlUWnRTdVlkYjRRU3JGM3VPSG1qVlZneUpEZkE5bkRMYVhlZXVjQ3FqS2hybzQ3OWk0b05FNTBHUTEwWXRHRnc?oc=5",
+    "fonte": "Agência Brasil",
+    "data": "2026-11-27T08:00:00.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas",
+    "imagem": null
    },
    {
     "titulo": "Dezembro terá bandeira tarifária verde - Governo Federal",
@@ -3735,6 +3719,14 @@
     "titulo": "Bandeira segue verde em dezembro, e conta de luz não terá tarifa extra - UOL Economia",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM0w1R0pYdi12X3J4Wk8yaFBQV0FXZjAxaXNlbDVqTlVSNFppcHI3ZG1EYlphM2U4QklDdWlDMDZGRzJEYWxxRUd1WFJLWGRRNXZSaVNHZ25QX1FwcFRGS1llRU9IelNBcFVITHlkQnRLVHR1X0tGdndpR19RRHBhY3AzWGRtMGpIaW91TDJTRGkxdENfcnJrRnB5dmowNEIxOUJpdXhRM25OMkJuVkFjMWdFazl4dGVoN2xOb01nSXA?oc=5",
     "fonte": "UOL Economia",
+    "data": "2026-11-27T08:00:00.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
+    "titulo": "Conta de luz continuará com bandeira tarifária verde em dezembro - Folha de S.Paulo",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQczB5TkVRSDJzVl9vNDBFTFUxQkd3S2VqWU9XX0E1SjFKMVpPZy1xMmNnaGpUeUNHOFpNWkozcHZFS1VRMkJvTEs2UURDRGMtel9TWHBpWjdwb1NUWjFPZUNMX19qR0I5aXBDM24tSVVRdkRGWHZwRmxFYXdibHZhaDNvd3p5MVM5cW83d0duWVUtQzNJTnFydUdZRW5RQWE0d3lkSzd2S3lwbjhta1VoV1cxMGk3Yk0?oc=5",
+    "fonte": "Folha de S.Paulo",
     "data": "2026-11-27T08:00:00.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
@@ -3767,6 +3759,14 @@
     "titulo": "Aneel mantém bandeira verde para conta de luz em dezembro - CNN Brasil",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSVRQanpGejFiQ0hBZGk3ei15REJvSG9MUWRYTXNIQmgySjlFSWZkY1NXOFkxMFhLUDJZOGZkRkVaYWhGWVJKRVRWT25jUmlFOUpIcTZRUExWblJyWUU5NG40WjJFWm5WMlU1b2VvVFpXMDNkMVNUWG5Wam9vUC02dTVaUWN3Vjh6SU8zNUNmVURFQjhBNkNfRA?oc=5",
     "fonte": "CNN Brasil",
+    "data": "2026-11-27T08:00:00.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
+    "titulo": "Bandeira verde em dezembro: conta de luz sem custo extra - ES Brasil",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ib2F1dTVrSTBLcEJYWlRSaEl5dFZyakFyZThGOWVzQ09lNVhGaUlMRjVOT1VJOGVsMnp5UkhQVTFPeFc4NThCYVBVNW84TXV0VmdsMndiUzdWQ21xQ21vNTZlUjhfalplR0JOdHJXXzc2NThGSUxieU1IYw?oc=5",
+    "fonte": "ES Brasil",
     "data": "2026-11-27T08:00:00.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
@@ -4946,8 +4946,7 @@
     "fonte": "MegaWhat",
     "data": "2026-12-01T19:00:32.000Z",
     "catId": "regulacao",
-    "catLabel": "Regulação",
-    "imagem": null
+    "catLabel": "Regulação"
    },
    {
     "titulo": "Tribunal confirma autoridade da Aneel e mantém multa de R$ 16 milhões à Enel SP — Advocacia-Geral da União - GOV.BR",
@@ -7417,6 +7416,14 @@
     "catLabel": "Players & Mercado"
    },
    {
+    "titulo": "Por que sistema elétrico brasileiro enfrenta risco por excesso de geração de energia - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1leW8xSDhJMUVaLU9aUDZNQWVoeng5LV9WR1pUUXdGem1pamQwU1hZcS1Cal9hQlhZUkIxay0yYUFjUU41M1l4QjlyTGhiakFxeTRfRzhyMWdTOGliN2MwcEZn0gFnQVVfeXFMUEhYeU5mcVNDWkpuQXlvTWIyOThLRGNhaW9GeC1vaWc3MUtTVWljSjhLMGxCbVlKVDFuamk0d2tZQk9IRUt5a3Npa0F5QTl2WE1sNjRoazZKaU9mdDRNN3JFUC1Tb1h1NA?oc=5",
+    "fonte": "BBC",
+    "data": "2026-08-07T07:00:00.000Z",
+    "catId": "mea",
+    "catLabel": "Players & Mercado"
+   },
+   {
     "titulo": "Comerc compra fatia da Equinor e assume 100% de empresa de armazenamento de energia - InvestNews",
     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xVy1nM05MMlB6UVBiZWFIaEdvdkZaUUNXZW1XYlBVUTM4N2dCZlZoLUFvemZ4a1lBTVZ5TjhzZ2hoQ2JVakVLckRBaTJZWTJLYk9pZXJyakxZMVpDMkg5Si04RzVRNXdfcHBJSXVKcVY2Z9IBd0FVX3lxTE5peDB0UFUtNUJib0plOF82ZmFWQXJacXR2ZXh1SVhFTk5DRl8tTTl2RG10dFdJVER5OEZKRl9xN0JBVm5uOS15dl9fdW4ydnBxeTE3VnVlSm5aQkJwNGZMSE02YjlQelZqbzlXYjRhbTdDQi04NWw0?oc=5",
     "fonte": "InvestNews",
@@ -8484,6 +8491,14 @@
     "catLabel": "Players & Mercado"
    },
    {
+    "titulo": "Gigante da mineração vai construir uma usina solar de US$ 116 milhões - Bloomberg Línea Brasil",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUWxIUS1EU0gwOWdhck5sRTM1Q3FlYmhqZkpTNDFMa0Fwc0E1a2tuTjNHUWxDdXo1bHhDOUZkb3dJTEtLVUhMSFJUbE1xX1RoOUJYMEp0ajNzandzY3JKNHhrTGNKendadEh4Rm92dWNPTlVRWkxhYmpMS0hjZ3U4dkMwZE00eGQtcjhwR2RzbW1aRVJac0NYNWhLaGZGaGhOV05RRTFRTk5acm41elNVcklB0gHGAUFVX3lxTE9FTnloREduYV9LWmRIbGlodW5qZmJqcHdydDRRM0pRcU5iZS1MVDd0T0o4Z2gtcXRYTllyQmVxemtjRzlHWlpQNWtZWWhWRTRzdDNkMzlieHd5SURrLXllMnkwRnFNUkdvNU5QYWZKdHFVVmhkTXdOMk42OVRxNXdhbThyZ0JYeW5DaE85SjRvN3JXeWpWT3dQZW9Pa0lRSjN2QnNad295VFF5UWZOdTFtSEJRVmpQZlIxT21lM0lzT3ZqN01ZQQ?oc=5",
+    "fonte": "Bloomberg Línea Brasil",
+    "data": "2024-11-28T08:00:00.000Z",
+    "catId": "mea",
+    "catLabel": "Players & Mercado"
+   },
+   {
     "titulo": "Brasil x EUA: O potencial do mercado de energia renovável nas operações de M&As - JOTA Info",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNakxyWVZrOEpOM2JQdVR2RktPdHZKU1pyVHRmWWt4REs5QWIzR21FdnlpekhtU3dTdzlJdS1DRk1yQUw3OGZfTU5uWGJyaW1zT0tzbDFwbU5ISU5lQ2puQ0UwczAzRTF6bTJfX1BCc3Z3WXBZenpsLXBJYzA4Tk14TW9MVVE0NDExVGtYeDY2YTlJRXJ3U2ZQMmVqUUdxVldMS0dEX0d2TktySTB5bFpIcGZ6OUJmSnYxUlBpcm9iVjJHSm8?oc=5",
     "fonte": "JOTA Info",
@@ -9316,17 +9331,17 @@
     "catLabel": "Players & Mercado"
    },
    {
-    "titulo": "O que é a fusão nuclear, que promete ser a energia limpa que o mundo procura - BBC",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54bEpEdGxaTzBCWGZMRkM0V0RXYzZpbE9YRWY4MFkwN2dLd0R3Q2h4T2psMTZZenlMOFF3bXo1WU5MQkxScjRHcW8yVDlQUnF3WHdnemtCV0rSAV5BVV95cUxOSG1OdllOQVFoUXM4TkZrY2lzeTR2ZFR5WDhQS0JOZ0RXemwwX3g2OWczZHloZzIxWDJVOVZWVU9venRTTzczQmpQeTJhT09qTnBfdnREdkZSVHExVVp3?oc=5",
-    "fonte": "BBC",
+    "titulo": "O que é a fusão nuclear, que promete ser a energia limpa que o mundo procura - Terra",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdlhQN3lXODRCRzZqQlByb3I4dmRIWXA0ZjhmQ3YyUllYMEE3Ty1mQ1VxSl9jTVNIZkwyamd3SE9HaF9neXlGUXI3S3ViVEV5eE9xYjBkZ01wZnpBQzV2MklZRDNrR2dXcUtlOFlIX29uaUtfRHdBTEJUeDRmY0h6dTc1NUpSMGFoWHBIbHI5My1DVmhCWC00VEZKUUNKVkh5b1h5WG5lTTFSRkhGVlI4Q3pTRldIZlhiVVFoRktTRThGdnd4ZGppdlEzOG96N1dsYnZEVERWRFRqTU9pVG9VUm1laGlCRzczaUJB?oc=5",
+    "fonte": "Terra",
     "data": "2019-11-15T08:00:00.000Z",
     "catId": "mea",
     "catLabel": "Players & Mercado"
    },
    {
-    "titulo": "O que é a fusão nuclear, que promete ser a energia limpa que o mundo procura - Terra",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdlhQN3lXODRCRzZqQlByb3I4dmRIWXA0ZjhmQ3YyUllYMEE3Ty1mQ1VxSl9jTVNIZkwyamd3SE9HaF9neXlGUXI3S3ViVEV5eE9xYjBkZ01wZnpBQzV2MklZRDNrR2dXcUtlOFlIX29uaUtfRHdBTEJUeDRmY0h6dTc1NUpSMGFoWHBIbHI5My1DVmhCWC00VEZKUUNKVkh5b1h5WG5lTTFSRkhGVlI4Q3pTRldIZlhiVVFoRktTRThGdnd4ZGppdlEzOG96N1dsYnZEVERWRFRqTU9pVG9VUm1laGlCRzczaUJB?oc=5",
-    "fonte": "Terra",
+    "titulo": "O que é a fusão nuclear, que promete ser a energia limpa que o mundo procura - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54bEpEdGxaTzBCWGZMRkM0V0RXYzZpbE9YRWY4MFkwN2dLd0R3Q2h4T2psMTZZenlMOFF3bXo1WU5MQkxScjRHcW8yVDlQUnF3WHdnemtCV0rSAV5BVV95cUxOSG1OdllOQVFoUXM4TkZrY2lzeTR2ZFR5WDhQS0JOZ0RXemwwX3g2OWczZHloZzIxWDJVOVZWVU9venRTTzczQmpQeTJhT09qTnBfdnREdkZSVHExVVp3?oc=5",
+    "fonte": "BBC",
     "data": "2019-11-15T08:00:00.000Z",
     "catId": "mea",
     "catLabel": "Players & Mercado"
@@ -9398,6 +9413,14 @@
   ],
   "tendencias": [
    {
+    "titulo": "Mercado de geradores de água atmosférica (AWG) no Brasil: Tamanho, Tendências e Previsão até 2035 - IndexBox",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZG1vZjVlSVJJam5vWGpnQndHZVZTWUhzWVRrZ0o5ZXlqNTlTcXNNUTV2TXNHbThuOGI0eDV1ZVpfNFRPVU9lazRZNVNtcE05TVFzRUwxemoyRnBtRkg3aEh6M3cyYlhXZXJwWWMyQktHakJqQ1hDa3k2WjFDbnZSRjUwYm12eUxPcEhrUFpuenZMZWZpUDZPdjlWTnIyeDJJTGxPSkhyQUR0OVg3MmI1UlFCM3kydGcwem5Bb0xUMldXV0k?oc=5",
+    "fonte": "IndexBox",
+    "data": "2026-12-07T08:00:00.000Z",
+    "catId": "tendencias",
+    "catLabel": "Tendências"
+   },
+   {
     "titulo": "Tendências: Grande Curitiba ganha novos polos de valorização imobiliária; veja cidades em destaque - Bem Paraná",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWndJNEo0LXVMRjVWaVhmRm92bkRtbkZuTUljd25VWmx1UGhkQTRXYlZXMmRBMVdFVXdmOS12R3RpX01OaWc1eDVtTk5FWWlST0VWRHFpWVctU2Z3Z282ZDVsVDRtbnJISFlPZHVzeTQ1UWZ3RFpSdUh6OG9hR1lHVUM4V1UzQUxXNkUtd3hoVjBkZTM5QkJ3UGFfaS1SYzlDcENaMTlFZ1pBOU42Q01DMG1sdGFNQU0tUHIzSXVCRV8wQklONFdBWWJfYVE3bkZPQUVGVVk1WGZxa2d00gHiAUFVX3lxTE5hQnBuYTlocm1SSFZZMG53RnZidnNaeDNpOWNIT0JqLXVib3VoM0ViX1JRa3BEVU5icUR6YjBXcVBGN3VaQjQ5eGgyNE1mRzNuSlFUcDBnSEtCeHRaa2xabk1DRUFuM19jWXNqTzJOVTNhcUxreDJUdDV3cXhmcWl3SlNWa2l1bFdVdjNPT0JuUEgxb0JtRWE2MFFaMUhsLXl3STE1X2lYX0pCSzRjdjJULWZNRThzcjBHVXNaTmE0dVZmOGxEZHBOMzBTMjBuUjMyZkdxOUFLRXRlV2lRLU9ReUE?oc=5",
     "fonte": "Bem Paraná",
@@ -9438,8 +9461,7 @@
     "fonte": "Startups",
     "data": "2026-10-28T07:00:00.000Z",
     "catId": "tendencias",
-    "catLabel": "Tendências",
-    "imagem": null
+    "catLabel": "Tendências"
    },
    {
     "titulo": "[Análise SMM] Mercado Solar da América do Sul: Instalações, Políticas e Tendências dos Principais Países - Shanghai Metals Market",
@@ -9504,7 +9526,8 @@
     "fonte": "Canal Solar",
     "data": "2026-08-25T07:00:00.000Z",
     "catId": "tendencias",
-    "catLabel": "Tendências"
+    "catLabel": "Tendências",
+    "imagem": null
    },
    {
     "titulo": "Dia 1: Intersolar 2026 começa com novidades e debates sobre o futuro da energia solar - canalsolar.com.br",
@@ -9836,8 +9859,7 @@
     "fonte": "Canal Solar",
     "data": "2026-02-02T08:00:00.000Z",
     "catId": "tendencias",
-    "catLabel": "Tendências",
-    "imagem": null
+    "catLabel": "Tendências"
    },
    {
     "titulo": "As cinco principais tendências do mercado global de armazenamento de energia em 2026 - canalsolar.com.br",
@@ -10093,6 +10115,14 @@
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ2Q5MVN1aDFCLU1EVS1ramNmeVZ1VVpsaTZMelhwUExLZ0tyRkF5RWdaaEMybS1LSDFMOXdOaE1ZTEVDdGhGRnVTQ0VOMkVKVUg3UHNfT1Fwa0drVFI2cmJaVk96Y1VfaE5qRXZXa0g3WFJQOG9IWmowbmF4Q19iRmN4b2Z6TExScUt0RnI4OV9ZOFB5UzhEeA?oc=5",
     "fonte": "RADAR DIGITAL BRASÍLIA",
     "data": "2025-09-24T07:00:00.000Z",
+    "catId": "tendencias",
+    "catLabel": "Tendências"
+   },
+   {
+    "titulo": "Energia Solar Fotovoltaica: o que é, aplicações na construção civil e tendências - Revista O Empreiteiro",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NUXMtNnpKc1BGdTJveWRPQXg1U0owOHpKbDh4OW9wdXVfdFEyc1lWS24zSFh3OVFvX2dFaGkzTmhTVHVNR2FndHZwSkdvem96b0Y5RU52U2UydGg4YzNrN3RRai1KalI4SldiNVc1RUg3ODNFSzRpYg?oc=5",
+    "fonte": "Revista O Empreiteiro",
+    "data": "2025-09-16T07:00:00.000Z",
     "catId": "tendencias",
     "catLabel": "Tendências"
    },
@@ -11285,6 +11315,14 @@
     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQejJWNmZLNlFnbHJFRzZuSzJwZnVuMmJYeGtwampJeldIUDd0M1MyM1E0RlZRczdDTlhEY3kzbk5KSnRLcjFBTm85WVMwX1hOV25BRFRsYnZQRngySmFxZjhiSkFFV0laVXliTzVsOHY3Y2c2ZmhPdlV1a2JJanBVR2xTc2M0ZXh3WXFQSDVfTWIzMURneW80VWhySmJsVTR5cHF5dUVYNDdwVy1pLTlFcVhFTmk2VXlmTW5wdFdJZWpkVDVMQ1ZtQ3JUdElmUFJnNkFOZTI5UnV2anpCaHU2a0tkb3QtS3U3eUN1SUZUdlN0WldCUlBDdXp30gGIAkFVX3lxTFBIOFNpQ2FkWlFweDhFV2tUbjlpaFdTRVJYNGlzU25jdUQyYldnZDdCekREV2xoMVR5cjFRX2c4eEZWTHE2cGE2NjhsZVlZZEIxclZleDllT2FYRVZDOEpkRFE4Y1ZHUnpfNEdUelN6V2k5dUliR04ybEV4WFRQazhXN3g0VzNOcXJ5c0JKZjlNaW9aa1F0c0J4TzRGcTZ0TF9EY2YtOEVjaXBGeUZyQ2c3SjV6eTFRdGtCY0l2MTJKNHdubi11QkpfY2xHRlF0TTlia0FpbVd6aFQxdnp0dDdic3dhQjBtRl9TRXBEVXFDTkUzVkJjUDZrSUt3aVhnTFpLQmJkbVE3bQ?oc=5",
     "fonte": "g1.globo.com",
     "data": "2023-03-24T07:00:00.000Z",
+    "catId": "tendencias",
+    "catLabel": "Tendências"
+   },
+   {
+    "titulo": "Tendências do cenário global em ESG para 2023 - Canal Solar",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56YVIwQUFqSmhpTUtwQW9FaTItQmtiRTZIdHBHaGxEU240RWpMNXBLcWgtMm12VUNnNHRXSFEwbVV4a0ZwdnFjREo1Q0xmd0g3czhpX19wc2ZJUlU0T3NvUEhoeEpLSkE2c21KdXhHbGppeVlob19UWVhWLVE?oc=5",
+    "fonte": "Canal Solar",
+    "data": "2023-02-17T08:00:00.000Z",
     "catId": "tendencias",
     "catLabel": "Tendências"
    },
