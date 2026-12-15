@@ -1,39 +1,48 @@
 {
- "geradoEm": "2026-12-15T06:27:53.000Z",
+ "geradoEm": "2026-12-15T15:13:08.744Z",
  "cotacoes": {
   "AURE3.SA": {
-   "preco": 11.88,
-   "pct": 2.326,
+   "preco": 11.85,
+   "pct": -0.253,
    "moeda": "BRL"
   },
   "NEE": {
-   "preco": 80.28,
-   "pct": 0.3,
+   "preco": 80.19,
+   "pct": -0.112,
    "moeda": "USD"
   },
   "ENPH": {
-   "preco": 19.99,
-   "pct": -1.43,
+   "preco": 20,
+   "pct": 0.05,
    "moeda": "USD"
   },
   "FSLR": {
-   "preco": 143.36,
-   "pct": -0.83,
+   "preco": 143.491,
+   "pct": 0.091,
    "moeda": "USD"
   },
   "BEP": {
-   "preco": 35,
-   "pct": 4.384,
+   "preco": 35.325,
+   "pct": 0.929,
    "moeda": "USD"
   },
   "CMIG4.SA": {
-   "preco": 11.06,
-   "pct": 1.005,
+   "preco": 11.16,
+   "pct": 0.903,
    "moeda": "BRL"
   }
  },
  "categorias": {
   "gd": [
+   {
+    "titulo": "Cemig prevê reduzir investimentos em geração distribuída em 46% em 2027 - Canal Solar",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORjNhb2VxZ0tYTk44RFdGdm1DTkhjNUJ2cVBCX0ZyNzRfQmNiX19GakM2YWtJd3N5R2p3QmNjTkdaa0lDSnVtSFNSc3BjbzZ3UEhwUnUycTVCU1hhQ05xTE95Uk1rSmJiM0JfR0RVaUo3eHBrX2ZrVndvQm1PV1FMZHZEaXprUkk?oc=5",
+    "fonte": "Canal Solar",
+    "data": "2026-12-15T11:20:14.000Z",
+    "catId": "gd",
+    "catLabel": "Geração Distribuída",
+    "imagem": null
+   },
    {
     "titulo": "Novo modelo de conta de luz pode virar dor de cabeça para a geração distribuída - NeoFeed",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRXVkY09LLVR3LWZXQU11ZkZoMEhMR3NzOExXajJpVDc2WXJWTjFjSmVvXzVzSkxpWWp1RlJhT1dsQ1M0SVpJekZMSDI3ZFpOSjJ3N3dSbnk0NTU2NWpCU3BKM1NzS2NFZkpSYlVLeWpNN2ljM0pBdXp1WmRJWkVZVU45WjA2c2ttdXl5VldZMkJaN0ZEaHdEYjRSUG82eld0TTNLWU56LThZMjRTdEFLUXFn?oc=5",
@@ -98,8 +107,7 @@
     "fonte": "Canal Solar",
     "data": "2026-12-09T12:43:09.000Z",
     "catId": "gd",
-    "catLabel": "Geração Distribuída",
-    "imagem": null
+    "catLabel": "Geração Distribuída"
    },
    {
     "titulo": "Teto da CDE: Aneel aprova encargo que reduz subsídios da energia solar - Engenharia é",
@@ -154,6 +162,14 @@
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ISU4wZzUzdmFOSkhCX05Pc053M2V2TmJCTGlTUWtQQlVfQ3hTa1Q2RzJscDB3NUkyMFNuLTE0dDZITlFOOWs3S0duQktlekVESF9hSUw2Z2l5a1d0S2EyVEVmT05oOHZYazdlT2liNF93V2ZD?oc=5",
     "fonte": "Canal Solar",
     "data": "2026-12-07T11:53:58.000Z",
+    "catId": "gd",
+    "catLabel": "Geração Distribuída"
+   },
+   {
+    "titulo": "MS tem 2,79 GW de potência solar e 92% das conexões sujeitas a fluxo reverso - Campo Grande News",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb0o4ekdkdE9ZU2NId3ozWFYtaUswU3FuU1lOSXBVd0gzdHh1SzZCWUVTbTd0YVR6ODFkekQtb3c2NFRYRDJEX19OQlRRTjhVb01Obm1iaXdFeTcxS0ZhLUotR09nX2VIR0g2aWpGRXNJTC0wZG9seUZSa2xUWjM3aEFXZGp0aWg4UU9LUkc3WWR2cDZFS25tMXNkLThncFJJSmg0Y3Z3aG9oUDdVQ3Q4NGFRZEI1SGZMSXl3?oc=5",
+    "fonte": "Campo Grande News",
+    "data": "2026-12-04T13:07:00.000Z",
     "catId": "gd",
     "catLabel": "Geração Distribuída"
    },
@@ -513,9 +529,9 @@
     "catLabel": "Geração Distribuída"
    },
    {
-    "titulo": "Aneel avalia restringir oferta de descontos na GD por assinatura - MegaWhat",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaENUQ19WTG0tUzI4eGNHZTNXMG5aYzd5dVdWeC1waURfclRaZFJyQUZCdVAxYnAtUjctbzdyVURySnhWaE9hZElRYVl3Um1FT1NoUWZRZTNnRnh6Z1F2VWhaaFJ4WmdBZzE4SXRmVmRxdGlXYnlEMGJNb0ZWLUswdzhnMEo0eFRfRDE0akJaM1NvU3hoNFZneTFaTDZSa3BXN2pyYWxHbENIYzNpdGtqOWNHX09KR0NiakxmMmttdHFpakppeFZ0UHMyVDBQZw?oc=5",
-    "fonte": "MegaWhat",
+    "titulo": "Fotus aposta em BESS e crédito para ampliar atuação na geração distribuída - BNamericas",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYk5WZnNqcFFWN0R4ZkpPX2k1Q3FxTmxTY2c0M1FzYlNCWWdpNVRJd0ZpTHpHSndDZWJBcW55eG9GR3dTbnRHYzdiM3RJY1FJY1BRa0lEZUF2ZXBFNXlqMVRvN2c4NF9ubkZna1JjVGFmcEZqOGg2MzV5TVQ0Z21uT2hOaWNxdjNObDUyYTdGM3lJTThGSG1TU1ByZVBxOTRQM3hRdXpIX21ONmFtVnFlQ0x1bVZlTkE?oc=5",
+    "fonte": "BNamericas",
     "data": "2026-11-03T08:00:00.000Z",
     "catId": "gd",
     "catLabel": "Geração Distribuída"
@@ -529,9 +545,9 @@
     "catLabel": "Geração Distribuída"
    },
    {
-    "titulo": "Fotus aposta em BESS e crédito para ampliar atuação na geração distribuída - BNamericas",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYk5WZnNqcFFWN0R4ZkpPX2k1Q3FxTmxTY2c0M1FzYlNCWWdpNVRJd0ZpTHpHSndDZWJBcW55eG9GR3dTbnRHYzdiM3RJY1FJY1BRa0lEZUF2ZXBFNXlqMVRvN2c4NF9ubkZna1JjVGFmcEZqOGg2MzV5TVQ0Z21uT2hOaWNxdjNObDUyYTdGM3lJTThGSG1TU1ByZVBxOTRQM3hRdXpIX21ONmFtVnFlQ0x1bVZlTkE?oc=5",
-    "fonte": "BNamericas",
+    "titulo": "Aneel avalia restringir oferta de descontos na GD por assinatura - MegaWhat",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaENUQ19WTG0tUzI4eGNHZTNXMG5aYzd5dVdWeC1waURfclRaZFJyQUZCdVAxYnAtUjctbzdyVURySnhWaE9hZElRYVl3Um1FT1NoUWZRZTNnRnh6Z1F2VWhaaFJ4WmdBZzE4SXRmVmRxdGlXYnlEMGJNb0ZWLUswdzhnMEo0eFRfRDE0akJaM1NvU3hoNFZneTFaTDZSa3BXN2pyYWxHbENIYzNpdGtqOWNHX09KR0NiakxmMmttdHFpakppeFZ0UHMyVDBQZw?oc=5",
+    "fonte": "MegaWhat",
     "data": "2026-11-03T08:00:00.000Z",
     "catId": "gd",
     "catLabel": "Geração Distribuída"
@@ -1024,17 +1040,17 @@
     "catLabel": "Geração Distribuída"
    },
    {
-    "titulo": "Aneel aprova consulta para distribuidoras controlarem geração solar - UOL Economia",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcWo0Ujdpek05Z21KMngtSTJNVEh6WU1JLURRT0FkdXB6Zk1KRHN2OEJQd3F0LUpxQUpyQXNjdVRHZWYxVmlCaTB0UnZocTJDODN1VEtqdE82NWRNRkpOYjlza0hSazRZSnRvV0NmX29sWDI3ZnprX0Q1RXVmTVM1VTRBN0lVcEllVFAwRnQzaGhESjNLV0VadUtOUXhpVGxuMlRUdlVUc0tmeHAtejllTFFQZ2k5N3Brc19uSzkzbHdyNGxoS3gwYjE3QXJER0xtaFh5UUhsZkVLSGFyS2p6Ym93?oc=5",
-    "fonte": "UOL Economia",
+    "titulo": "Com consulta, Aneel quer saber custo de controlar 33 GW de geração distribuída - MegaWhat",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbkRFMF9td2NLd2FCTnRUbDZBS0E2M3Z5Mllla1kyZ0JWTWFacVRYeEpNQ2pfUDBqWi10akRidHRNcFV0MFlMM2tWRVpmek9iTUVMTXQtRVpXaDVzU1pySWlYcXRDTTk4Sk1LV25QX0xlYkJiakdKRlJMMnNtUWNWa1A1bnhVTmJaRjlZLWJaZ1FDaDJDcHNYa2c4bFAzRi0ySjFudWZGb0VPNjRGZmZHTHM0N1hTNU0?oc=5",
+    "fonte": "MegaWhat",
     "data": "2026-09-08T07:00:00.000Z",
     "catId": "gd",
     "catLabel": "Geração Distribuída"
    },
    {
-    "titulo": "Com consulta, Aneel quer saber custo de controlar 33 GW de geração distribuída - MegaWhat",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbkRFMF9td2NLd2FCTnRUbDZBS0E2M3Z5Mllla1kyZ0JWTWFacVRYeEpNQ2pfUDBqWi10akRidHRNcFV0MFlMM2tWRVpmek9iTUVMTXQtRVpXaDVzU1pySWlYcXRDTTk4Sk1LV25QX0xlYkJiakdKRlJMMnNtUWNWa1A1bnhVTmJaRjlZLWJaZ1FDaDJDcHNYa2c4bFAzRi0ySjFudWZGb0VPNjRGZmZHTHM0N1hTNU0?oc=5",
-    "fonte": "MegaWhat",
+    "titulo": "Aneel aprova consulta para distribuidoras controlarem geração solar - UOL Economia",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcWo0Ujdpek05Z21KMngtSTJNVEh6WU1JLURRT0FkdXB6Zk1KRHN2OEJQd3F0LUpxQUpyQXNjdVRHZWYxVmlCaTB0UnZocTJDODN1VEtqdE82NWRNRkpOYjlza0hSazRZSnRvV0NmX29sWDI3ZnprX0Q1RXVmTVM1VTRBN0lVcEllVFAwRnQzaGhESjNLV0VadUtOUXhpVGxuMlRUdlVUc0tmeHAtejllTFFQZ2k5N3Brc19uSzkzbHdyNGxoS3gwYjE3QXJER0xtaFh5UUhsZkVLSGFyS2p6Ym93?oc=5",
+    "fonte": "UOL Economia",
     "data": "2026-09-08T07:00:00.000Z",
     "catId": "gd",
     "catLabel": "Geração Distribuída"
@@ -2427,22 +2443,6 @@
     "titulo": "ABSOLAR e ABGD: rigor contra fraudes, mas também com os números - Canal Solar",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LU2doX09xWHFma1AxaUJmTmx5NEYtb0VwZG9JLUdlRlBxWTQ3MzU4cDlJTHpWdFdUS0Q3WmpkRkNkYks1UXppX0JYVEc4Y05kLXlvNXpqZmlUeGZVbUE4eHBiZDhmSHc2Z1Z1cW9KTzRSYk1Od05pTE5kVTY?oc=5",
     "fonte": "Canal Solar",
-    "data": "2026-06-12T07:00:00.000Z",
-    "catId": "gd",
-    "catLabel": "Geração Distribuída"
-   },
-   {
-    "titulo": "‘Gato solar’: Associações se manifestam contra expansão irregular de MMGD - Agência iNFRA",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVWphZXlNRVFSRUMzVnFFcENBNzNtSXZraG5RaWlveGZnVS1EcVlPLWVWX3RvX0N3UFRad2FIcU9JSDNRTElZRlZVcFpPZU84M0tNenQwVFZPOE1kSkVhLTlMTElEeVIxNnlJZ21kZ1pocGk3SFByY0RxZEJ6cUlTb3Zfc1lhNDctenozRGJ4YkRTSnhLa0VVWGs3QkxZVnpqU2Fj?oc=5",
-    "fonte": "Agência iNFRA",
-    "data": "2026-06-12T07:00:00.000Z",
-    "catId": "gd",
-    "catLabel": "Geração Distribuída"
-   },
-   {
-    "titulo": "ABSOLAR e ABGD: rigor contra fraudes, mas também com os números - canalsolar.com.br",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LU2doX09xWHFma1AxaUJmTmx5NEYtb0VwZG9JLUdlRlBxWTQ3MzU4cDlJTHpWdFdUS0Q3WmpkRkNkYks1UXppX0JYVEc4Y05kLXlvNXpqZmlUeGZVbUE4eHBiZDhmSHc2Z1Z1cW9KTzRSYk1Od05pTE5kVTY?oc=5",
-    "fonte": "canalsolar.com.br",
     "data": "2026-06-12T07:00:00.000Z",
     "catId": "gd",
     "catLabel": "Geração Distribuída"
@@ -4890,8 +4890,7 @@
     "fonte": "Canal Solar",
     "data": "2026-12-09T12:43:09.000Z",
     "catId": "regulacao",
-    "catLabel": "Regulação",
-    "imagem": null
+    "catLabel": "Regulação"
    },
    {
     "titulo": "Aneel aprova teto para subsídios na conta de luz - Poder360",
@@ -5288,7 +5287,8 @@
     "fonte": "Canal Solar",
     "data": "2026-11-24T08:00:00.000Z",
     "catId": "regulacao",
-    "catLabel": "Regulação"
+    "catLabel": "Regulação",
+    "imagem": null
    },
    {
     "titulo": "ANEEL publica regras do ECR que pode reduzir benefícios da geração distribuída - Canal Solar",
@@ -6953,17 +6953,17 @@
     "catLabel": "Regulação"
    },
    {
-    "titulo": "Empresários no ramo de energia solar relatam dificuldades para implantar sistemas - Folha BV",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPazM0TGw5QVBkblB6MFFvblAyUU5Zc3RBeXlpNTRyWkxTQk5TZ21jSTJlaXBrZ2ZkdlZJNnNfbnNnN2dRWGdYZTZ0Z0V0cmlpT1hUemw0ZzFFblJUVFlXcXpwaVBaZVotR1RCM05Lc0ItenRTeGM0aGlzd1FGMGJpdXVDSmgxLW13OWN1Z0todU9mM3hMdEJ3cXdUWWFmVDQwcFJOU3lWbk9UT1hrMlhQVlFtMXhoS20xYmFz?oc=5",
-    "fonte": "Folha BV",
+    "titulo": "ANEEL estabelece novas regras para cortes de energia - Correio do Povo Penedo",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbkMtSkV4RlQxVUQ4Wk9QLWtsX3YzMU1TWnk4am4wbUlzOTVOWE1ESW5RZW1TY1IyOFYxNHpxYlRVLUp2V3otV05vM0dGbkp3dnVGSG5sMzBPZ08tcGFMcENfdVVOaGxwTE5PSjNSak9BcEN6a3U2MldpTlZIZzNNeTAzcWN1T1R2cGV2aXVkVjE2RUZfaGxHS2t1QTlybERwYmNPRzVhVGpFUQ?oc=5",
+    "fonte": "Correio do Povo Penedo",
     "data": "2026-10-08T07:00:00.000Z",
     "catId": "regulacao",
     "catLabel": "Regulação"
    },
    {
-    "titulo": "ANEEL estabelece novas regras para cortes de energia - Correio do Povo Penedo",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbkMtSkV4RlQxVUQ4Wk9QLWtsX3YzMU1TWnk4am4wbUlzOTVOWE1ESW5RZW1TY1IyOFYxNHpxYlRVLUp2V3otV05vM0dGbkp3dnVGSG5sMzBPZ08tcGFMcENfdVVOaGxwTE5PSjNSak9BcEN6a3U2MldpTlZIZzNNeTAzcWN1T1R2cGV2aXVkVjE2RUZfaGxHS2t1QTlybERwYmNPRzVhVGpFUQ?oc=5",
-    "fonte": "Correio do Povo Penedo",
+    "titulo": "Empresários no ramo de energia solar relatam dificuldades para implantar sistemas - Folha BV",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPazM0TGw5QVBkblB6MFFvblAyUU5Zc3RBeXlpNTRyWkxTQk5TZ21jSTJlaXBrZ2ZkdlZJNnNfbnNnN2dRWGdYZTZ0Z0V0cmlpT1hUemw0ZzFFblJUVFlXcXpwaVBaZVotR1RCM05Lc0ItenRTeGM0aGlzd1FGMGJpdXVDSmgxLW13OWN1Z0todU9mM3hMdEJ3cXdUWWFmVDQwcFJOU3lWbk9UT1hrMlhQVlFtMXhoS20xYmFz?oc=5",
+    "fonte": "Folha BV",
     "data": "2026-10-08T07:00:00.000Z",
     "catId": "regulacao",
     "catLabel": "Regulação"
@@ -8380,6 +8380,14 @@
     "catLabel": "Players & Mercado"
    },
    {
+    "titulo": "SNEL11 avança em captação e mira expansão com novas usinas solares - Suno - Investimentos Inteligentes",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVklUZ1BIUEtEWW14N0NWc3VBVHpQWi1LWURrYTA0Wk1GVWlaa0x6X2NYdFAtMGZWUXQ4YXBvUlJKN3dUU2dLdVdQSG5WMmxXNGtzTFJiRHhCdU5NSVhaNi1zTmVhWTA5OEt4X09BNWxYZnpVc1dxNzBsUy1pUlA4OUZ3WDlLR0RCRGdURTB2UXhVNTdkQ0pFRtIBngFBVV95cUxOalkwdV9iYWVhWnRRMmVVOXNaTjBEMGxUMDZtY2N5N01UWEw2MGprRWNEV0V4T3l3dFAySVNYa1VkcXUtcHdCZjZoZU5fWUlJZHJ0RFpWZDJxZDQ1S0ZDdWRYQy00MnRuZkE0S0o3SDBPQnRVa2pqaUZmTjRhQnhPd1dPV2toX1A1Z29STmFlSVIwUHZRTW9HX0RmZGcwdw?oc=5",
+    "fonte": "Suno - Investimentos Inteligentes",
+    "data": "2025-03-31T07:00:00.000Z",
+    "catId": "mea",
+    "catLabel": "Players & Mercado"
+   },
+   {
     "titulo": "Disputa por preço no mercado livre é destrutiva e não gera valor, diz CEO da Thopen - Agência eixos",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUUlaazhUeDNFVmdxNkF3NjAzd1puVExfdWl5YUR6cVgxczVHV2padU9kbm1xbDZKYUljazVTSXhzYkRkWXlOQklDNFFVUXlYVFFONmZscW1lUy1WMFdoeUFobGFJaUF0YmpLX2F3VkNrTVJ2azd1cHJvRkFoTlZlXzRFVEc1NDFhTWdhY3RiWEV6RjRDcllFS2lwVmkzT0pPNlJ4U2ttTUZMQzhiWmJJQS1Hc052Y0Jzdnozc3F3?oc=5",
     "fonte": "Agência eixos",
@@ -8537,7 +8545,8 @@
     "fonte": "JOTA Info",
     "data": "2024-11-18T08:00:00.000Z",
     "catId": "mea",
-    "catLabel": "Players & Mercado"
+    "catLabel": "Players & Mercado",
+    "imagem": null
    },
    {
     "titulo": "Brasil x EUA: O potencial do mercado de energia renovável nas operações de M&As - JOTA Jornalismo",
@@ -8960,6 +8969,14 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNUk5eEJ3eVZ5aEJQcHRaSU90WUQzakk2clNGRF9XNktveXZBWWg1NzJ2UlFrVjljQzQyNWFpVTAzLXRRRGRFQkctQmhrUTI3Ml83OUN0Z3E3UHdBQk9QbWJ2cmMtTlRUT2VBbkZjV3JaM2NhTHFsdjRxUHhINktmUWlfMV9DU1ZYX09LVWhFM0ExMmF2RkE0b0xzcGc3akoxMXZZRUJrMFlwV0U?oc=5",
     "fonte": "BNamericas",
     "data": "2024-03-11T07:00:00.000Z",
+    "catId": "mea",
+    "catLabel": "Players & Mercado"
+   },
+   {
+    "titulo": "Camila Ramos, fundadora da consultoria CELA, é eleita pela Reuters uma das mulheres pioneiras no setor de energia mundial - ESG Inside",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPV2Q5OFI5Z3dDazh1QURJUkFzZ1o2aGh5ZF9fRDlTRHNiYnBVQWxSN1plcU9DQkYzd0dMUDBZby1FU3l0OEo5dVFxYW1VVGJ5WDFzM0ltUm1meEQyMXdMbEMtYzVaUEl1VjNrVkhsSHBHMUVoaXFLNEtaS1V4M2hoTkxxNS00Nmc2VVIzVmJNdENYWlI0ZmJKaHVaT1VfOGRwX0I2MUsxd3psWmNKcE5KeVgtOGdLR2RDak9zRExTVnNtSmh4Ym5IcFppdE9jN0hzbFpJY1lkQ3RPeUI1OGhtZ2dKdS1odnhURjZ5Vw?oc=5",
+    "fonte": "ESG Inside",
+    "data": "2024-03-10T08:00:00.000Z",
     "catId": "mea",
     "catLabel": "Players & Mercado"
    },
