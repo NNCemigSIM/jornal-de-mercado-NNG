@@ -1,34 +1,34 @@
 {
- "geradoEm": "2026-12-29T03:25:49.326Z",
+ "geradoEm": "2026-12-29T17:04:48.009Z",
  "cotacoes": {
   "AURE3.SA": {
-   "preco": 11.75,
-   "pct": -1.92,
+   "preco": 11.87,
+   "pct": 1.021,
    "moeda": "BRL"
   },
   "NEE": {
-   "preco": 84.14,
-   "pct": 0.226,
+   "preco": 83.79,
+   "pct": -0.416,
    "moeda": "USD"
   },
   "ENPH": {
-   "preco": 22.45,
-   "pct": 3.171,
+   "preco": 22.02,
+   "pct": -1.915,
    "moeda": "USD"
   },
   "FSLR": {
-   "preco": 149.97,
-   "pct": 0.127,
+   "preco": 148.076,
+   "pct": -1.263,
    "moeda": "USD"
   },
   "BEP": {
-   "preco": 34.67,
-   "pct": 0.173,
+   "preco": 36.56,
+   "pct": 5.451,
    "moeda": "USD"
   },
   "CMIG4.SA": {
-   "preco": 10.8,
-   "pct": -0.644,
+   "preco": 10.88,
+   "pct": 0.741,
    "moeda": "BRL"
   }
  },
@@ -72,7 +72,7 @@
     "titulo": "Investimentos no setor elétrico somam R$ 1,6 trilhão em 16 anos e migram de grandes usinas para redes e geração distribuída - eixos",
     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQjhLOVB6MDJzZ05NV1hkZVNRV2E2LXo4ckpiR0lsaDNyUE5kR0RPb0xMbVoyS2xycUVCZXZBallFaEFCWTJZcWJXd1RDLTVDR1d0YU1naWcyVW91SVppbkt1c01oVmRrX1hXRUZYT1lXYzFYQjZuTG9zQkRDb2xDVVlFRXJTQXVpdFVjd3pvbkxyZm1NZjRkY1VIR0p0TU9uVVlHczh0M0xhN3FuQXFNemp1Sm1Ba3cxcGgySnpLcFdxY2hGY05DS0FaT3U4Z1JMa3F0cTZNMFM1SjhtQ0V3S3J6djdGUGlWWFdIcTU1UWxQQQ?oc=5",
     "fonte": "eixos",
-    "data": "2026-12-21T20:13:13.000Z",
+    "data": "2026-12-21T08:00:00.000Z",
     "catId": "gd",
     "catLabel": "Geração Distribuída"
    },
@@ -136,7 +136,7 @@
     "titulo": "Cemig prevê reduzir investimentos em geração distribuída em 46% em 2027 - Canal Solar",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORjNhb2VxZ0tYTk44RFdGdm1DTkhjNUJ2cVBCX0ZyNzRfQmNiX19GakM2YWtJd3N5R2p3QmNjTkdaa0lDSnVtSFNSc3BjbzZ3UEhwUnUycTVCU1hhQ05xTE95Uk1rSmJiM0JfR0RVaUo3eHBrX2ZrVndvQm1PV1FMZHZEaXprUkk?oc=5",
     "fonte": "Canal Solar",
-    "data": "2026-12-15T11:20:14.000Z",
+    "data": "2026-12-15T08:00:00.000Z",
     "catId": "gd",
     "catLabel": "Geração Distribuída"
    },
@@ -176,6 +176,14 @@
     "titulo": "Novo modelo de conta de luz pode virar dor de cabeça para a geração distribuída - NeoFeed",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRXVkY09LLVR3LWZXQU11ZkZoMEhMR3NzOExXajJpVDc2WXJWTjFjSmVvXzVzSkxpWWp1RlJhT1dsQ1M0SVpJekZMSDI3ZFpOSjJ3N3dSbnk0NTU2NWpCU3BKM1NzS2NFZkpSYlVLeWpNN2ljM0pBdXp1WmRJWkVZVU45WjA2c2ttdXl5VldZMkJaN0ZEaHdEYjRSUG82eld0TTNLWU56LThZMjRTdEFLUXFn?oc=5",
     "fonte": "NeoFeed",
+    "data": "2026-12-14T08:00:00.000Z",
+    "catId": "gd",
+    "catLabel": "Geração Distribuída"
+   },
+   {
+    "titulo": "Aneel pacifica disputa com solar e muda cenário para avanço do PL das Baterias - eixos",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWTM5QkxJOGctRnpBLTF1dzFJeWpfb05VWHJxaWY3STFuYXVJSElvb3BadjJOOU44dUJzS1VlLVFOLURWeFVYTjdFU2pJZGN3akQ3TDNqV2x3UjktaXBQVzRvMDc2YVZsZU9ra2NkWlhWalRGb21PNm5HdWJmRzRmUm9sbFdKZC01ODMxbmRvVUNNVklhbVNGWEdZcDQway1yNDhob3dMMENvWU5Jc0tuNDlvY1p0V3kyQjktS0RQSVF1clRKTUE?oc=5",
+    "fonte": "eixos",
     "data": "2026-12-14T08:00:00.000Z",
     "catId": "gd",
     "catLabel": "Geração Distribuída"
@@ -286,6 +294,14 @@
     "catLabel": "Geração Distribuída"
    },
    {
+    "titulo": "Cobrança sobre energia solar aumenta em 2027 e pode reduzir economia dos consumidores - GO In Foco",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSVRCd3hCSFdSYXVzVlJ2WElEcWhXajZVejhVQW1OZEpzdjNpbWQ4NlBnWDl6bDFnN1RZUDBOY2xvS0VVT3ZWWjZCTlNiaHp2S09vWDRHcHZsY3ktXzRERFdUeUNsTWVPRjRuM09WSjNUNC0yd2dpdWtwNU9xNlBMbkpSQk0yN0FvcjliNVdZZGRPNFFmQS12ZWxadzZ4OF9zeWFqd3lGdDZVbkRlb1Vn?oc=5",
+    "fonte": "GO In Foco",
+    "data": "2026-12-09T08:00:00.000Z",
+    "catId": "gd",
+    "catLabel": "Geração Distribuída"
+   },
+   {
     "titulo": "Peru aprova regulamento de geração distribuída para estimular o autoconsumo e a injeção de excedentes na rede - BNamericas",
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeHZFc1p2RWpNR3F4MV90VDUwUmRObzc3MW8zSUtNUGhoaUw0LXJiZWl5clB0dUZmbWJqUlZoNmVZTloteF94QTlYX1Ayc01fZDd0bG53WmFFRnhQQUN1bWpTY2QzU0M5eEdib2w3OUsxSXNtMHRCS0NrVWkzWWVWd3ZCOUVlOXBOdDhWeExGVnNBVFRaeGF4Z1lqUnJLUFVhTDVqY0dUSlFmc3ItTWF4S1JDYjRUcXM5VkNXWXNFbVR2aVhPZXFGWDRYTHA3ZW5oaHZDZjNEdVBld3dRWW8tTTJn?oc=5",
     "fonte": "BNamericas",
@@ -294,10 +310,18 @@
     "catLabel": "Geração Distribuída"
    },
    {
+    "titulo": "Consumidor com ‘gato solar’ terá até junho de 2027 para regularizar instalação - MegaWhat",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU3Q4Z1djcTJpd1lkUUtYMmFsek9DdGlKWmU0MktiRHJzTGpqSGFpNVFFZmw3MzhEWS1zZk1jbkRCZ19pYmlzeUdva3cyd2wxd1FWUW1JQ3IwSmNlZHFscVE3OFZJX254RmxPSzdSUl9kQTBxbExTRnJUU1hiMWIzTllCeW9EYlJEWE52TzExMEJURGJibUVXWTRvaEVsWDRsWEZpSHhGT0oxXzctcTBOQjZncGpKQQ?oc=5",
+    "fonte": "MegaWhat",
+    "data": "2026-12-08T08:00:00.000Z",
+    "catId": "gd",
+    "catLabel": "Geração Distribuída"
+   },
+   {
     "titulo": "Aneel aprova teto de subsídios; solar e fontes incentivadas terão encargo - CNN Brasil",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdnNnOHR3cTM2a3k0b1lTTzBzeXpydEZtaHV4aXZiNC1yazdzdEo2LVZfYk51MEo5VG91RzBQdzJiWEY1dEdZT3R6MHdwM1d4RzUxWjVEZEI3c1dOLTUzeXlVbG5Jdi13b3VGSWdRaFM4aG9kWHM5MFZmel9RS1pHMjJSVlhERDB1MmMtNFp2TXJtaDkyVVY3SVNscUZha0xFN1hWeTNDSU5pM2Vj?oc=5",
     "fonte": "CNN Brasil",
-    "data": "2026-12-08T20:38:54.000Z",
+    "data": "2026-12-08T08:00:00.000Z",
     "catId": "gd",
     "catLabel": "Geração Distribuída"
    },
@@ -305,14 +329,6 @@
     "titulo": "ANEEL aprova implementação do ECR sem discutir a valoração dos custos e benefícios da GD - Canal Solar",
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9IU0NISmRtaXJ4U3RlUHhEZUIwNmc4ZFRZc3JQUTM3WEJ0VFRteDlUWkRHeVlTQklZUTN0cjhUVS0wQldnVWJDb0Q4cVc5SmdrRlZxZDRwTlJQMXJUVXo2VTFkeVBUalZOaFBuYndJNC1seUhEbDQtR3JfX0pVQQ?oc=5",
     "fonte": "Canal Solar",
-    "data": "2026-12-08T14:31:36.000Z",
-    "catId": "gd",
-    "catLabel": "Geração Distribuída"
-   },
-   {
-    "titulo": "Consumidor com ‘gato solar’ terá até junho de 2027 para regularizar instalação - MegaWhat",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU3Q4Z1djcTJpd1lkUUtYMmFsek9DdGlKWmU0MktiRHJzTGpqSGFpNVFFZmw3MzhEWS1zZk1jbkRCZ19pYmlzeUdva3cyd2wxd1FWUW1JQ3IwSmNlZHFscVE3OFZJX254RmxPSzdSUl9kQTBxbExTRnJUU1hiMWIzTllCeW9EYlJEWE52TzExMEJURGJibUVXWTRvaEVsWDRsWEZpSHhGT0oxXzctcTBOQjZncGpKQQ?oc=5",
-    "fonte": "MegaWhat",
     "data": "2026-12-08T08:00:00.000Z",
     "catId": "gd",
     "catLabel": "Geração Distribuída"
@@ -840,17 +856,17 @@
     "catLabel": "Geração Distribuída"
    },
    {
-    "titulo": "ANEEL avalia liberar venda de excedente solar pelas distribuidoras já a partir de 2027 - Canal Solar",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12ZFNDNFF6OFlPOXlXaEI5Z3JXREJ4N3FLV3ctLVAzaFhEeEJtN1hvX3l4cGN2MlBLc1p3SnQwdS1WQTVYOWxHY05mdE5hYzU1YzJhY0lBcGJXeVhjN3lhQklVWkdYZzBmX1k0UUxPdGhTSHRXTDlr?oc=5",
-    "fonte": "Canal Solar",
-    "data": "2026-10-20T13:16:00.000Z",
+    "titulo": "Área técnica da Aneel quer contar excesso de geração distribuída no mercado de curto prazo - JOTA Info",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMU1pWjF1bGJhbzVNZmJxNkg2S01rU0MxVDBCU3R5ZjVMem9qOXhCQ19iSWFiZ19iNDgzWFpxeFh0WmVDMzBBN3IxVWVNakhMamVrbzZEMFJwdXpfR0ZuVkV3enZqTXhRZGVXc0JOQzQ5LXRnWDAxczlRRnZYejR2QUlDNTZVdk9FV2hweGZMMUo3Vk4yV1Yxcko4d3VsZEpUWm9id1R6UjU3SWlOUUNWZ3VUbnVjSV9OLUdvbw?oc=5",
+    "fonte": "JOTA Info",
+    "data": "2026-10-20T07:00:00.000Z",
     "catId": "gd",
     "catLabel": "Geração Distribuída"
    },
    {
-    "titulo": "Área técnica da Aneel quer contar excesso de geração distribuída no mercado de curto prazo - JOTA Info",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMU1pWjF1bGJhbzVNZmJxNkg2S01rU0MxVDBCU3R5ZjVMem9qOXhCQ19iSWFiZ19iNDgzWFpxeFh0WmVDMzBBN3IxVWVNakhMamVrbzZEMFJwdXpfR0ZuVkV3enZqTXhRZGVXc0JOQzQ5LXRnWDAxczlRRnZYejR2QUlDNTZVdk9FV2hweGZMMUo3Vk4yV1Yxcko4d3VsZEpUWm9id1R6UjU3SWlOUUNWZ3VUbnVjSV9OLUdvbw?oc=5",
-    "fonte": "JOTA Info",
+    "titulo": "ANEEL avalia liberar venda de excedente solar pelas distribuidoras já a partir de 2027 - Canal Solar",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12ZFNDNFF6OFlPOXlXaEI5Z3JXREJ4N3FLV3ctLVAzaFhEeEJtN1hvX3l4cGN2MlBLc1p3SnQwdS1WQTVYOWxHY05mdE5hYzU1YzJhY0lBcGJXeVhjN3lhQklVWkdYZzBmX1k0UUxPdGhTSHRXTDlr?oc=5",
+    "fonte": "Canal Solar",
     "data": "2026-10-20T07:00:00.000Z",
     "catId": "gd",
     "catLabel": "Geração Distribuída"
@@ -2428,25 +2444,17 @@
     "data": "2026-07-15T07:00:00.000Z",
     "catId": "gd",
     "catLabel": "Geração Distribuída"
-   },
-   {
-    "titulo": "Baterias podem aumentar créditos da energia solar em mais de 60% - portalsolar.com.br",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWFFNVnZHa2g3bnBqblU2SlZFa1BCVkJTUWFuM09nQWp5UExEZF9CRzNOazlmZ3FtNjRSeklVRkZJNGFkbl9qRVpnSWVkdG9TOTNwU1lQbWxUdVB3b3dSSWZMejBMN3R1TDZzbmVqYUFfbTZ5ZnBSQ2dMNFR3Slk3TUppanhyMHZtNlZGMWQyeWgzZ2dKUVBQRFh5dkhodURwRVZwX2U1cExmSUxfcE9kWENNMUpVamc3TjIzVEVpNTlib1V2WWpQcUYxWQ?oc=5",
-    "fonte": "portalsolar.com.br",
-    "data": "2026-07-15T07:00:00.000Z",
-    "catId": "gd",
-    "catLabel": "Geração Distribuída"
-   },
-   {
-    "titulo": "Na energia solar, pararam de investir no Brasil. E o governo não pode reclamar - NeoFeed",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFVfUnJ5eWZYSG1WOXZ6R2hzaU8xOWVMQkEyTjA2VUtBX2Zjd2V6elYxVEdPU2M2S3dsOThxTXcxNmFqQnZlWXM3Y3FLU183TmF5Vm9qTXpNN1d6VjJSSEF1cHlBcFY3bWxubklCOUoyVGEwUkVWUlFxUWN1dE1UVXpMMi1WR0kwdlI2VER3emNONmZtbVZkWk9KVkRTeWJOLUFiTlQ0RS1jY25pMHc?oc=5",
-    "fonte": "NeoFeed",
-    "data": "2026-07-13T07:00:00.000Z",
-    "catId": "gd",
-    "catLabel": "Geração Distribuída"
    }
   ],
   "tarifas": [
+   {
+    "titulo": "Janeiro começa com bandeira verde e sem cobrança extra na conta de luz - Ilhéus Eventos",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSGdUN2N6aUZNQ0wwSTltTTFacnpGMW1GZ3hpUC1SMFpDSTBlV25DSHg2VDVLNVVGcDk0THJ6bUluRGhDeVJ4QkNGZTdPY05RaDdsb18ycFpVUjNpZzcwLVZwbC1RUVBIbE12c243VS01eUdKMzBiU05RTDRCeGY1Y2g5ZFBuR043dnZHSEZCdEl6djMyZEFqc0t2YU0ySnJ5SG1fWE5PYUNjbEJhSWMxcko3S3pfdzg?oc=5",
+    "fonte": "Ilhéus Eventos",
+    "data": "2026-12-29T12:20:51.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
    {
     "titulo": "Conta de luz deve ficar sem cobrança extra em 2027, projeta CCEE - InfoMoney",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcUl0Q0pjalFVU0hzT1ZTRUhQMkx2ZGJFYkVaWnZnbkFQRXZndUw4dEhlVWp3LUJGNm9XRWxpMDFNVXVadW5OVlJnZTFOeHNpRXVETG9RY1F2T21raG9XRkRPWDh1bmJfeWNEYmRYdy1nUWF2c1dDRmV3SGtiUzUzbVotR0hhb1RXUEduQTVZRXh4aE9kV0V1NG1YU1E2SVNZeHduN3F1aHRiZEtHWkHSAbMBQVVfeXFMTUg4WUoyVzVhTW1oMWpyVVdaQmR5OXJmaWc5d0FDNkJiNS11YWhBcDBiM0Ntb2E2cUNPdWFNYXJWSUxIOHJEVGNsRVhWMjg2YzdCcmRFdk9rQklWcFRxUTNpSDVrX3hMNC1jUFdOWTFLZExHRWdXX1lRODYwMWZXTmJkaDctbGdRMFdiZGV5WjFha2Nxc0U0bGdkbFREWmZrU0M1bGJiMVhPNkZZVnZKNTNUWjg?oc=5",
@@ -2461,8 +2469,7 @@
     "fonte": "TAGD Advogados",
     "data": "2026-12-28T20:33:52.000Z",
     "catId": "tarifas",
-    "catLabel": "Tarifas",
-    "imagem": null
+    "catLabel": "Tarifas"
    },
    {
     "titulo": "Conta de luz em Minas começa 2027 sem cobrança extra - Carta de Notícias",
@@ -2985,6 +2992,14 @@
     "catLabel": "Tarifas"
    },
    {
+    "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro - Muzambinho.com",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWnM4d3ZLT1kxUkwxMkx0NllyWFVfLU96eHk5LTVkRWFWNmF2bXZYMDZKbVZvZUFjc2NmbkhnbHdaWmZIQVZWUFY5UkxvTkpINWNKdlJxUWsxSUVWa0FHYzNyWk03QTZaUFVPZnI4UERaVk5OUktCaW9xSG1nZ2RialZtYkZ2WHhBRXRrZHNmWUw2YXRTYmZSeXNNSGlLbkJHSWJwN2xaM0F0QQ?oc=5",
+    "fonte": "Muzambinho.com",
+    "data": "2026-12-24T14:27:52.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
     "titulo": "Conta de luz continuará sem cobrança extra em janeiro com bandeira verde - Mossoró Notícias",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNG5wNW9NS3R1Yi1kWXNHUmtoQTB2SklFMnhndVpUNGtXVUdiREh1RmppSy03OEFFSWc0aGFMcWpTUVNWdGpmaGxBSDN6U25LNmxmWDM5a01XOGozNUJTdkVxWVNrdF84NlBtb3lSWVNpQlJ4XzRBUnJZbWVaOHgzX1ViNDZLOTAyX0p0NmRpOUJJR1VoRk1rV18ySzFIdDNHLWtaZmlteG9xWWpZXzJESTJ2aw?oc=5",
     "fonte": "Mossoró Notícias",
@@ -3286,7 +3301,8 @@
     "fonte": "Canal Solar",
     "data": "2026-12-24T11:38:30.000Z",
     "catId": "tarifas",
-    "catLabel": "Tarifas"
+    "catLabel": "Tarifas",
+    "imagem": null
    },
    {
     "titulo": "Aneel mantém bandeira tarifária verde em janeiro e contas de energia seguem sem taxa extra - Fala Você Notícias",
@@ -3325,6 +3341,14 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOGtxYTlXSXUydFdnQXJhX3IydTVKVlZjb18yMTBhNDdWdk8ySGFGQ2k1M2JsWEs3eTYyVE53SDl4S3FpUkZ0LW9jZDBKQlRIOG4tV3djSTBGMG5kalNlYmpkc3JUZF9zY2tOMWpqT0NNVThQd0QxYW4tNVFoZWl4Zl8xNjd4NklHaXdZOFgzSnFMZ1dxN3NwT2FYczRZc0JTWWVtYkFZRU5IZ9IBrwFBVV95cUxNVlIyR28zRE9oeHp3RHlxTHpmN1ZBZkxCWDZYT2hRZ19OanNjQzlsOF85UHN6SkpQamh6NUtxY2dfVHc2SnJiNzdqcml1NmJsNWFqY1VDZ1JFRW1IbmE4MHRaUEdrdjI0VEpZQnAyU05meThyWTFTUVVVcUlIeWlmeXhMZ0NHYzBJMHpiNEN5MTlQaGc4RFhJdHJQVzE5NVVSUVN3MzdMcDZOR1p4amlz?oc=5",
     "fonte": "InfoMoney",
     "data": "2026-12-24T11:17:22.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
+    "titulo": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz - O Liberal",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdjZrRnlwTkhYU3FKUV85T1VER3o4a3M0ZUV2NG5xanVpcFluYUJuSjdSdXl6MHY5OHVhdEpIUjV3SG4ybjBvRURzX3ZrU0g5UG43eWYwbWhGMnNvaFpTWEI5ZmVja2dUbTQ1S0RPb3k5WVA0NF9yOGk0VnZ4RXNfcmF3V2JlbGx3R1IxN2ZMbzNQU2s4aUZDcmRwT19vbDFVcG03Vm96anN6a0hMdk5VVjlpQQ?oc=5",
+    "fonte": "O Liberal",
+    "data": "2026-12-24T11:15:06.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
    },
@@ -3429,6 +3453,14 @@
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHTlFpOFNZeTNxNlVjQTJRZUpxbi1pcE5jaWlrNmZnNEdlLTV5LUtDV1BJMXc0b3JrU1M2aXhQamJDREJjbWlWMDFNalVlb0w5Uk4zM0FPbk1DTDlMdkxzcmk0VVBYaTNmb2pTZU04am43eXQwaWc?oc=5",
     "fonte": "jornaldebarueri.com.br",
     "data": "2026-12-24T09:51:00.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
+    "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro - Alagoas 24 Horas",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOamh0T3huakFCNldRQndiVUs5RkRQRnJVOU5uZ0hQb0lpNnR5bFpTUGl0VVFSb0FLYXQ4R0RiMmxlWGN2bVVsbmxWd2lLdVB5V1VZd20ybmZSZjRvRGtYQjVSVWh0MzEzeEdqZ1NFSzhFR2xJQWZwZmRXdklITk1ua1pEaEJ4aF9scHdzUTlMRW55YUNXZkp3enNuZjdYTWZ0aW41YUVVdkRSb3c1akR3V9IBtgFBVV95cUxQUlVEVGdPSkFaTGV6d3VUemhRdXMwVnQtdXd6TGxOVlpXZVFIMlpLOEVwVV9UemhRZm5JWkxPRktFSGMyQko4OXkxZ3VWa0VIOVlwSUt4bEx6bHNvWkVFd2JoeEV2aUJ1WHJvd0tQU2N4aDBnTTQ1RXJfUmdOMzZfX1g2b19MZVFmYTVpWlluNzlHTGp5RXlZeGtWdC1BYU40ZGdCUi14TUdka0VWaE12bnJoME4yZw?oc=5",
+    "fonte": "Alagoas 24 Horas",
+    "data": "2026-12-24T09:45:00.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
    },
@@ -4024,7 +4056,7 @@
     "titulo": "Conta de luz deve ter bandeira verde até outubro de 2027, prevê consultoria - CNN Brasil",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVGFJQlhRdllxNWJuTDVZV1dfV0N5ZkZrbjhVZXExQ2w1Slg4WHZYSFlYM1lELVh4X0p0bVFPSGEySXpLa0cyc2xZYmxveDAtQXRvY2Iza252MlFvZWxzTVhpX2h5MFVnSVhmejRJOUFYc3BhTS0tOHRHenhycVZXeUZiR25lTEpnZk9tdk1OT05TcEpIYVhoMEMyRnU4RjU5cUZTYW0yMEFkQU40TEpB?oc=5",
     "fonte": "CNN Brasil",
-    "data": "2026-12-10T07:30:49.000Z",
+    "data": "2026-12-10T08:00:00.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
    },
@@ -4080,7 +4112,7 @@
     "titulo": "Revisão tarifária da Light terá debate sobre impacto da violência nas tarifas - MegaWhat",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVElHZXZxMklyNjd0MUVjZWtCSW1LeEdacmE5eV9HNGk4ZWd3U0U5aU40SDBQM1VJbWIzWlhKb0QwVVdlSlFHYkpXUEJ4aE54OU92WkFBVTV4Y3p3LVRHbGU0NVQ4ZjhsYllDNVp3RzdXeUJxMGItUTFjV0lYbXNYNXdITDhDNUpac3lYS0paV3NJaWRPWXEyWWE2djZMRnB4cmV5UWRfcGhZNVpMT2F4RTAwVmtGWTBqOV80?oc=5",
     "fonte": "MegaWhat",
-    "data": "2026-12-08T21:21:32.000Z",
+    "data": "2026-12-08T08:00:00.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
    },
@@ -4819,38 +4851,6 @@
     "data": "2026-11-28T14:49:45.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Conta de luz em dezembro: Aneel mantém bandeira verde; veja o impacto - sctododia",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQkowaDRMT1ZUTl95SU9IcWZZbDJILXRrMlMtYmhUZzgtSk9JYXpvRzVuMXRSd3VRbzJLcEJ0QTBSOWduVUsyRWdUY3lPbnBPai1jeno0eXpzdWM1Z2hxUVBTaDZGRHgwaERqdEo4Zkd0V1JWSWtfb2pEamh3VkVrOWlfM3V5ODBiS0gzdHVMUWJsYnVfNGx1dXNvTHlSUQ?oc=5",
-    "fonte": "sctododia",
-    "data": "2026-11-28T14:33:00.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Conta de luz: qual bandeira tarifária vai valer em dezembro? Veja o que anunciou a Aneel - Hora Hiper",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV0NPeXhsNjYxd0lTXzZkUmxqbXF2bjkwaUlRVWRKZWY4Tnh4c2FfQkc4NHBObFMtdkNKMUF1ZWJLQ0xVS3BsMHBrMFo0OV9wYnBnMk9VQlBDLXFiR2J2djRfZkZVOHhDdXlmN0Q2Z3paZ21raW15MVV3c2tBTzV6RzNzWDlCVEwtRmJTZW51VnNuQ2hzd0wyanB5UFBUVHRjcUJxNGFxWmlYazlEMmF4RVV1T1JCb2ZocjZXdDRHWldndw?oc=5",
-    "fonte": "Hora Hiper",
-    "data": "2026-11-28T14:30:00.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Aneel mantém bandeira verde e dezembro terá conta de luz sem cobrança adicional - patosja.com.br",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFRXT2pseUlNUGpkUmtYaER1Q282dnZpVTlkdGRYUDd4bkMxdnpLM3ZBVE5RUWx5WFhHT0ltVG9JdzEtU0Z0WklLZDJYdS1fb3gxc2FWYmswNkNqaWlGQkt6dk10elZ3VDFPakNFbjAyS3REbXdQLXQxVkpsam55b0Fmb2VBQmRfM1pSUm1GcXBDcnQ5bmF3Rk5MMURMc1h0RDNxWEpQMzhJSEktVGY0UmVn?oc=5",
-    "fonte": "patosja.com.br",
-    "data": "2026-11-28T13:39:01.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Com bandeira tarifária verde, energia não terá custo extra em dezembro - Blog do Banana",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYWI2TDdELTJhMjFPWUJyT0xER3c2LUk0ZUFLLW5LQ1c3Ums0N3QxQWlFSS13dmdTS2VBNmJnVVFzT1hYMzRRS2xQQmYyZjBZSG1NRUlKamg1dUNLRG5pb25QbnYtX0JyaU02dGdUT3M5ODBpNjhoc0NVdnRMWnR5VzBYbTZITm9RQy11RjBZTDRPeGtzQkZCWnRIZzlLNlFY?oc=5",
-    "fonte": "Blog do Banana",
-    "data": "2026-11-28T13:05:53.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
    }
   ],
   "regulacao": [
@@ -4878,7 +4878,8 @@
     "fonte": "Canal Solar",
     "data": "2026-12-15T08:00:00.000Z",
     "catId": "regulacao",
-    "catLabel": "Regulação"
+    "catLabel": "Regulação",
+    "imagem": null
    },
    {
     "titulo": "ANEEL exige conectividade, gestão remota e segurança cibernética na distribuição de energia - Portal IPNews",
@@ -4943,8 +4944,7 @@
     "fonte": "Governo Federal",
     "data": "2026-12-08T08:00:00.000Z",
     "catId": "regulacao",
-    "catLabel": "Regulação",
-    "imagem": null
+    "catLabel": "Regulação"
    },
    {
     "titulo": "Aneel aprova teto para subsídios na conta de luz - Poder360",
@@ -7457,6 +7457,14 @@
     "catLabel": "Players & Mercado"
    },
    {
+    "titulo": "Índia e Paquistão concentram dois terços do aumento dos investimentos em energia renovável - energynews.pro",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZU1xUk9ma1pKdElvT0lMNW1DcHVyd1d1amQ0VkZNVTNUZkt4Zk1NejAxdkxlVXB6YUVMU0FCb0l1ZDh3T3Baa2tya1B6eEM1MWRLZGVpejVxTFBscnBrejg4Yjc1d0hhSzZ2bF9aT0lqNzRtcmhpb0dKQjNKWDdNR0RRbE10cHZrZVRMRndueXZwVGg4UWo1d1NXRzVQbWhnemVWLXp2VW0yeldETmtHenJ3ZVZEams?oc=5",
+    "fonte": "energynews.pro",
+    "data": "2026-11-11T08:00:00.000Z",
+    "catId": "mea",
+    "catLabel": "Players & Mercado"
+   },
+   {
     "titulo": "Turquia e Arábia Saudita assinam memorando sobre energia eólica da Acwa - energynews.pro",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcXJrbE10Ukk2bVdZMlFObk1VdU9ueHF4bU1XQ2tXYVNZRWJBMWV2NFdvUUp4SXlaUFB5Z1hwSFZaQ21XbVFlQkVlOEMxQ3U1eEVvU1dWTmVHcE9xeGNYRURxYkt1aDJZclRQT3VNN0Y4WFhzTkplTjVITXhJQVNIWHNYREZ1RjdpOHJTeHRoZWpCdkFyZ1VGeV9MblNyZw?oc=5",
     "fonte": "energynews.pro",
@@ -9104,14 +9112,6 @@
     "catLabel": "Players & Mercado"
    },
    {
-    "titulo": "Raízen negocia venda de participação em usina solar à Mercedes-Benz - FL Journal",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaVdmbi1zS1A2TTNESDhiQnJWamVFYXFYVWFqNmZYQ3BPTFNWeWFVcFhJZzJmSjRIRldtVm1Ja0JCc2pCQndweWo2bDUzYndXRlRqdl9DcldqbHFiVHNzNlIwZXV1UWlRSDIwYnFpNDFmOUs2aEhaSjFxYW5Hd2lKUnFBOGU5VVlUY01HQnBiUmQ4cVAyak16S0Z6OHo?oc=5",
-    "fonte": "FL Journal",
-    "data": "2024-05-17T07:00:00.000Z",
-    "catId": "mea",
-    "catLabel": "Players & Mercado"
-   },
-   {
     "titulo": "Auren compra a AES Brasil e nova empresa passa a ser a 3ª maior geradora de energia do país - Agência iNFRA",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONkFVaGQ3blJoeDFMaS1Zb3IzQTlYNVdvZzlhSUNJeGhDY0VTX3NnUGNZYWFnZnNpbUplcTQwVnlZcVlmUUVaM0x4MEppQWxxd2JsYUR4VEtfeEUtSm01TXJFaUZIcGpJYXB5aGtIVlYxLWkwMTVIQnozdk9NOV9UTmdaNk01Rk1KeXZXWG5vX0p2Mmk2cEVjMkFZWEFjbWxmc3poc3ZPSHpRcUQ0LVN3cjZkbk5ZNlFjZE85MUNTcw?oc=5",
     "fonte": "Agência iNFRA",
@@ -9123,6 +9123,14 @@
     "titulo": "Fusão entre Auren e AES Brasil forma 3ª maior geradora de energia do país - Canal Solar",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFFOUm1jUWwxUFh4eGp3N0c4djZ1QzVCMHVseF9mYjlIa0t3YmtoT1hwLVgwMjdJcVJlejdyYUFneGhha3dZZW9Nd1RwemhDbGpYTmg0NnFkYWlJN3RUaWVnb3UtVGhXdXpZX1FIR2JuaDc3bHVGN1J2UWtXajZ3c2pnOUV5VWZSdk5aV3NwbDRKLXp1REN2VUVUVlBGNldxOVE?oc=5",
     "fonte": "Canal Solar",
+    "data": "2024-05-17T07:00:00.000Z",
+    "catId": "mea",
+    "catLabel": "Players & Mercado"
+   },
+   {
+    "titulo": "Raízen negocia venda de participação em usina solar à Mercedes-Benz - FL Journal",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaVdmbi1zS1A2TTNESDhiQnJWamVFYXFYVWFqNmZYQ3BPTFNWeWFVcFhJZzJmSjRIRldtVm1Ja0JCc2pCQndweWo2bDUzYndXRlRqdl9DcldqbHFiVHNzNlIwZXV1UWlRSDIwYnFpNDFmOUs2aEhaSjFxYW5Hd2lKUnFBOGU5VVlUY01HQnBiUmQ4cVAyak16S0Z6OHo?oc=5",
+    "fonte": "FL Journal",
     "data": "2024-05-17T07:00:00.000Z",
     "catId": "mea",
     "catLabel": "Players & Mercado"
@@ -9694,14 +9702,6 @@
     "data": "2021-12-15T08:00:00.000Z",
     "catId": "mea",
     "catLabel": "Players & Mercado"
-   },
-   {
-    "titulo": "Eneva (ENEV3) compra a Focus (POWE3) por R$ 960 milhões, de olho na energia solar - seudinheiro.com",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcGllX1oxTThBaFBQR2FMTTJ1OHgtSUlEX0JHd1B4a3dTVDhod1pVVFJDTEl3VUs3RlBDS3REeGZyWWpQOGZLMHNvTzdTdDAxZGZlWWhGZlNTY3NhdVQzSnZpTHNXSDFXZjBIWXp6d1cyRmVkdzNHdU5Fb1U1YUNienMxUnpzRkpXRFdpN0gwSnVTQQ?oc=5",
-    "fonte": "seudinheiro.com",
-    "data": "2021-12-15T08:00:00.000Z",
-    "catId": "mea",
-    "catLabel": "Players & Mercado"
    }
   ],
   "tendencias": [
@@ -9940,7 +9940,8 @@
     "fonte": "Canal Solar",
     "data": "2026-08-25T07:00:00.000Z",
     "catId": "tendencias",
-    "catLabel": "Tendências"
+    "catLabel": "Tendências",
+    "imagem": null
    },
    {
     "titulo": "Dia 1: Intersolar 2026 começa com novidades e debates sobre o futuro da energia solar - canalsolar.com.br",
@@ -9999,17 +10000,17 @@
     "catLabel": "Tendências"
    },
    {
-    "titulo": "Sou Energy amplia portfólio e leva novidades à Intersolar - Portal UAI",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQc1ZNWGh5Nnp2LUJINVRrT2xXWmhkTWk4OC1TWUlfWnNYbF8weTdEanJhMEFwakdOZXlaa09qLUhQQi0xLW1xX1NpeUowN2lldkczdXNQTkdDSEVIcmR5N0lGdlU1SkIwT2RTS1dCNkYwdWFuZGplTFBoSURXaVpnWFFHeWdtZW9LejZuWWNwZWhtc19ILW5tWEFYM1B0SHg4djdiX09ocXdrZ29FaS04VEpwUXh6TmU4RmJVTGIyQWNMTzR2VFJKSzI2a0pZUkFPNVBNOERRYTJLWjNBTjJvSmp2VjMxQmVfRFJCT1Ffd1J4dw?oc=5",
-    "fonte": "Portal UAI",
+    "titulo": "Sou Energy amplia portfólio e leva novidades à Intersolar - Terra",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNVMxcnEyZXlMTVk5Wl96ZkQtRjR3Y2h0M1NpLTNCXzd3WU9CWjV3blpTRS1XX05OVFRpN0hVT2k0NVpPOThiTTBkbDlVX2hvMnczMU1mRTh1T2dOWUoyN29MYXlXQ0ZDMGduLWFoQ3ltaHZCM1lsWGtDOEFZeVBBX19NZ0l1S3JqMjdEZFNJQV90NUd3V2N3TFI5a0FwS2hpcm1MRC1GX1BDaW1IRkV1WDV4am9qZlkwMDZNR3R3ZFRud25HaC1rbUZkZ1pTNnJUWXA4?oc=5",
+    "fonte": "Terra",
     "data": "2026-08-19T07:00:00.000Z",
     "catId": "tendencias",
     "catLabel": "Tendências"
    },
    {
-    "titulo": "Sou Energy amplia portfólio e leva novidades à Intersolar - Terra",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNVMxcnEyZXlMTVk5Wl96ZkQtRjR3Y2h0M1NpLTNCXzd3WU9CWjV3blpTRS1XX05OVFRpN0hVT2k0NVpPOThiTTBkbDlVX2hvMnczMU1mRTh1T2dOWUoyN29MYXlXQ0ZDMGduLWFoQ3ltaHZCM1lsWGtDOEFZeVBBX19NZ0l1S3JqMjdEZFNJQV90NUd3V2N3TFI5a0FwS2hpcm1MRC1GX1BDaW1IRkV1WDV4am9qZlkwMDZNR3R3ZFRud25HaC1rbUZkZ1pTNnJUWXA4?oc=5",
-    "fonte": "Terra",
+    "titulo": "Sou Energy amplia portfólio e leva novidades à Intersolar - Portal UAI",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQc1ZNWGh5Nnp2LUJINVRrT2xXWmhkTWk4OC1TWUlfWnNYbF8weTdEanJhMEFwakdOZXlaa09qLUhQQi0xLW1xX1NpeUowN2lldkczdXNQTkdDSEVIcmR5N0lGdlU1SkIwT2RTS1dCNkYwdWFuZGplTFBoSURXaVpnWFFHeWdtZW9LejZuWWNwZWhtc19ILW5tWEFYM1B0SHg4djdiX09ocXdrZ29FaS04VEpwUXh6TmU4RmJVTGIyQWNMTzR2VFJKSzI2a0pZUkFPNVBNOERRYTJLWjNBTjJvSmp2VjMxQmVfRFJCT1Ffd1J4dw?oc=5",
+    "fonte": "Portal UAI",
     "data": "2026-08-19T07:00:00.000Z",
     "catId": "tendencias",
     "catLabel": "Tendências"
@@ -10194,6 +10195,14 @@
     "catLabel": "Tendências"
    },
    {
+    "titulo": "Ações de Energia Solar na B3 - Investing.com Brasil - Finanças, Câmbio e Investimentos",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42QTZCUmw1NFlXLVBTb1VlYlluOUZtdjNUbHBUT1M1eVNPTGs5TC1XcDltb3lLb0YwSDNzYmo1cDNmUHBmeWM4SWo3bXZvS1c3ZzVrNTR0d3dIN3U0aHFqY183ZnJEdWFVUWJGUA?oc=5",
+    "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+    "data": "2026-05-12T07:00:00.000Z",
+    "catId": "tendencias",
+    "catLabel": "Tendências"
+   },
+   {
     "titulo": "Ladislau Nogueira acompanha tendências do mercado imobiliário de luxo em São Paulo - Portal IN - Pompeu Vasconcelos",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLWthQ0ZxZlV5blBFOUlZVnotNHA1SFp4cVBYRVNkTVZhNU9GWGozZUEzQmJFVjhCTHlPMEF1WVJaVVF2Q3JtVmJ2TGNaeVExektQVnU2cDgyUEFDZzJYNEhRU3ByZW1na2c0ZGYtNlVfa2RMYTJRUkVfZzZ0RlVVTWhuZUV2QmlFX0o1RENrOWdKYWVBVVBEVGQzTkxRcDV0RDk3VWFoRG4tYmFSNzRSV0owVGxVYklz?oc=5",
     "fonte": "Portal IN - Pompeu Vasconcelos",
@@ -10279,8 +10288,7 @@
     "fonte": "Canal Solar",
     "data": "2026-02-02T08:00:00.000Z",
     "catId": "tendencias",
-    "catLabel": "Tendências",
-    "imagem": null
+    "catLabel": "Tendências"
    },
    {
     "titulo": "As cinco principais tendências do mercado global de armazenamento de energia em 2026 - canalsolar.com.br",
@@ -10692,6 +10700,14 @@
     "catLabel": "Tendências"
    },
    {
+    "titulo": "The smarter E Europe 2025: Estudos, tecnologias e tendências de mercado para o sistema energético do futuro - realnews.com.br",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeEhjTUZDZy1NZ2tacXN3OXN2Q0dGalp5c0w5RVRsS1FRVExBMTBBZW80T3Q5Ty10U0dYSWdzN3ZadmRoSEhOWGVPMzctZDZxLU5UUkRjTVBGaDlLMGxjdXBiVkd6QmMxMFh4TW5tazBKRHVqaXdHaWhUX0RWcURCODVkS2lnQVZUVm9hLVY0RS1LbWFsV3RNN1RhMGx3Q0Z4MWUtcGFBbjVoQ0hhZlFHRXhySndzd1ItWnBOLWlEZjltMUxldTNQaDh3?oc=5",
+    "fonte": "realnews.com.br",
+    "data": "2025-05-16T14:39:56.000Z",
+    "catId": "tendencias",
+    "catLabel": "Tendências"
+   },
+   {
     "titulo": "Energia Solar: um investimento inteligente, sustentável e cada vez mais forte no mercado brasileiro - MundoCoop",
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUTJNWmVmeDRnQUVPNHNtOVphbk9Sa3NhLXk5Rm5EZDlhUENnRVZpR0psTHdtNUZxNldESVZwdDZhYmp4QkIyOHVMc1VFNTlQWm1fR2ZjWHZWcGxpYkprNS1RckN3b1N4T2ZVU1ZUQ0ZtU0FCNnpXMkt0RjhBdzZyckVBOTRObmJaUFo0OHpsV2RXWldJY0NUaVlfbUVCMW5ubndqWVpaSEZOQi1LLVF6bk13VThUOGc4LXN6X05VVEU1U3BzUHZMTmdNZ3JoTUgxVjU4aA?oc=5",
     "fonte": "MundoCoop",
@@ -10776,6 +10792,14 @@
     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVnh3X0FOTG9EZVkwam9xMUgwQVpUUzI5Z3VTRjlyNnJDdURvdU40VEdKc2V3bUtJMWlUdVJNekdhS3Y0b2VoQWFBc3RhSDVRX3pIdVlkaDhBd2dOdUNDRGhGN0R0NEY0aTNzSGliSG00ZmlnN0hCdWlKMzVoVXUwMF82MkN4VkFQV1Z2Mm92RFJBeGJ4Vm1kSU5GTVhSY2dXZzJYekhSSmVYbllUQUhMdVNrVnFtUVBfWXAtendEVnJiRmpVakhCdXNielItUlJwTnhRcy1FVlNRaEhmdWNLSmFHZlB5YlVBMVlEVQ?oc=5",
     "fonte": "cenarioenergia.com.br",
     "data": "2025-03-26T07:00:00.000Z",
+    "catId": "tendencias",
+    "catLabel": "Tendências"
+   },
+   {
+    "titulo": "Ranking: 10 marcas de inversores mais lembradas pelos integradores - Canal Solar",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbVVmQ185NzBUT3ZtTDlyWWFCc2duTHJLY0lCNUpSdmhuRDQ5WDZ1R0lKSUwyWlZWaFBtcUlmVHEyMDItWjYyNWd1Q01wYjJTMUxSQ2p0T2tzYjgzc0EtOWV3RWhJa21wd3haRFZiUm9MVHcwcklHWXQ3RzBDV092bFE2aE5DTmxEWHJj?oc=5",
+    "fonte": "Canal Solar",
+    "data": "2025-03-24T07:00:00.000Z",
     "catId": "tendencias",
     "catLabel": "Tendências"
    },
@@ -12088,30 +12112,6 @@
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeG5nYnJPdGhlMzBsai1ucEVaYnRhcnQxejFTcl9hZkxVbVhmc2NOZk5iSDMyUGNEVFdzdlZXUVAxNC0yVlF1dzI0NktVS3hRWFdSOXZKQll3MVRIM0lqc1Vwd0hRQ3YtSHBESlZncURFVzAzNGZqbVJMVE01c0paZHRB0gGHAUFVX3lxTFB4OFI2cFlqUGNHVmZmazdNamRYaG9MVXhZY01fbUVIbzUzUUhsQlQ2djhuekxoWnNVY0o5U1FabHh2aHFRdjZYZ000Ty1rclZJU0xPOUZMQjV4TzNVTDB2dlZLRDRIZWZCRU0wa1pYcUtaOHdKdndxNnpzdTdDT2RrbEVhR0t2TQ?oc=5",
     "fonte": "CicloVivo",
     "data": "2021-09-10T07:00:00.000Z",
-    "catId": "tendencias",
-    "catLabel": "Tendências"
-   },
-   {
-    "titulo": "Passarela que capta energia solar será instalada em Curitiba - ciclovivo.com.br",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeG5nYnJPdGhlMzBsai1ucEVaYnRhcnQxejFTcl9hZkxVbVhmc2NOZk5iSDMyUGNEVFdzdlZXUVAxNC0yVlF1dzI0NktVS3hRWFdSOXZKQll3MVRIM0lqc1Vwd0hRQ3YtSHBESlZncURFVzAzNGZqbVJMVE01c0paZHRB0gGHAUFVX3lxTFB4OFI2cFlqUGNHVmZmazdNamRYaG9MVXhZY01fbUVIbzUzUUhsQlQ2djhuekxoWnNVY0o5U1FabHh2aHFRdjZYZ000Ty1rclZJU0xPOUZMQjV4TzNVTDB2dlZLRDRIZWZCRU0wa1pYcUtaOHdKdndxNnpzdTdDT2RrbEVhR0t2TQ?oc=5",
-    "fonte": "ciclovivo.com.br",
-    "data": "2021-09-10T07:00:00.000Z",
-    "catId": "tendencias",
-    "catLabel": "Tendências"
-   },
-   {
-    "titulo": "Sunways anuncia novidades para mercado residencial no Brasil - Canal Solar",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbjloS3RJeDVMYlp4NVktT1Y1N3JXVUhFYUFTVXpQS1NqR3MtQXhSeS1NUzNvTlFKMi1LRDlYbTFwRDFRdzhHcFZQTEpTcl9iYVdTeWhzTS0tcV9rNGxpT0NlUHBocDJMei03SGFMdjAweElyTkVZRUdoQ0tuclJjVVZiejY2a2hrN2VNc2RocEw?oc=5",
-    "fonte": "Canal Solar",
-    "data": "2021-08-20T07:00:00.000Z",
-    "catId": "tendencias",
-    "catLabel": "Tendências"
-   },
-   {
-    "titulo": "Workshop em Fortaleza (CE) reúne empresas fabricantes do setor solar - Canal Solar",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaUFxeklndzJKOU9zNXQxcmRzMlRLY0J3RVY1MHZtNFR4ZkxTTWpnTlhTQzRGX1cyMEhzSlBzd1JaOFdjSDA1R1lFV204Z1FSZENYZ29KUHlFSlFlTm5xQW1XZGNTTUpMSldVY05NZEkxRUpYZHlrS3lrSjNUaWw3aVI1eS1IYm5MSS0ydU5vYkdubmRPNzBIXw?oc=5",
-    "fonte": "Canal Solar",
-    "data": "2021-08-06T07:00:00.000Z",
     "catId": "tendencias",
     "catLabel": "Tendências"
    }
