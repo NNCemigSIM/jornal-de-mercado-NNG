@@ -1,34 +1,34 @@
 {
- "geradoEm": "2026-12-30T01:45:05.492Z",
+ "geradoEm": "2026-12-30T16:55:34.143Z",
  "cotacoes": {
   "AURE3.SA": {
-   "preco": 11.85,
-   "pct": 0.851,
+   "preco": 11.92,
+   "pct": 0.591,
    "moeda": "BRL"
   },
   "NEE": {
-   "preco": 84.15,
-   "pct": 0.012,
+   "preco": 83.3,
+   "pct": -1.01,
    "moeda": "USD"
   },
   "ENPH": {
-   "preco": 22.12,
-   "pct": -1.47,
+   "preco": 21.53,
+   "pct": -2.667,
    "moeda": "USD"
   },
   "FSLR": {
-   "preco": 149.6,
-   "pct": -0.247,
+   "preco": 146.75,
+   "pct": -1.905,
    "moeda": "USD"
   },
   "BEP": {
-   "preco": 37.07,
-   "pct": 6.922,
+   "preco": 36.67,
+   "pct": -1.079,
    "moeda": "USD"
   },
   "CMIG4.SA": {
-   "preco": 10.89,
-   "pct": 0.833,
+   "preco": 10.95,
+   "pct": 0.55,
    "moeda": "BRL"
   }
  },
@@ -2448,13 +2448,20 @@
   ],
   "tarifas": [
    {
+    "titulo": "Bandeira verde garante janeiro sem taxa extra na conta de luz, mas consumo exige atenção - Diário Sul Maranhense",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM2RyLXpIejlON2IxVFVLT0k4aldBeVNwaEQ1MjQ1Tmh1bFBSQzB1dEtRVWlsa0NoMVQxYUpsOHUwSVR0YmpUdUM1aDN6aWJVTzlNQW9UbGdZbG5wZXdOYzd5NDJxNEVBMFJMM0NDNFpPZHR0NnhfWUVKOVhCR0RzREQwUWp2QUJwSGpVQnhGWHlSX0VJc3JPd2lteEp3bnY3cXpCYVVaQXRuWGxyNmw4NGU1SXZMLUdydmN2X3ktUUpzMzNnRmRPRUFjVmV0aDQ?oc=5",
+    "fonte": "Diário Sul Maranhense",
+    "data": "2026-12-30T13:50:08.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
     "titulo": "Janeiro começa com bandeira verde e sem cobrança extra na conta de energia - O Imparcial",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLXhCd0VRMndLR014MklVUkZPcTZwZmltZDZnOXRhOEJqdm1OMHZuZDdLbHd2VUtOQ0xDOWZkeEVndTA1T2ozTEJHNEYydVAwcW1hQ2tsRlJQaDFZQ0N5Q1VKc0FIOHlsTVJEVF9PR0VvVlJPdGxYQzJnN0ZmVE5sWC1xSDhuU1g4RUdndVNHMWNmRHlwMVRpZG9nNGRFZjhHLTJwZEhIc01yWWk5NGh1cHNSLS11Vi0xN2c?oc=5",
     "fonte": "O Imparcial",
     "data": "2026-12-29T22:01:00.000Z",
     "catId": "tarifas",
-    "catLabel": "Tarifas",
-    "imagem": null
+    "catLabel": "Tarifas"
    },
    {
     "titulo": "Encargos de geração devem custar mais de R$ 13 bi à conta de luz em 2027 - MegaWhat",
@@ -2617,6 +2624,14 @@
     "catLabel": "Tarifas"
    },
    {
+    "titulo": "Conta de luz seguirá sem taxa extra em janeiro; Aneel mantém bandeira verde pelo quarto mês seguido - OpiniãoCE",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcUc1RHNjb2Rhd2lLcmpUZzFGaUdLSU5oX0dQcTNRMEpadzhHb3lLNXZ2OWwzaFg3WDc5U05fZ094WVJPYmVOS1Q2YmU4c25jd0pjaHJ5MnVETDNxN3QxUjVqSTEtd2J3dDFvT0p0WjdQV2E2RU5KNWZfSDRid0hhSXlMYlhIYUZuR2gtdmFUa2IteFlzNnE2ZThGTmlKak55T21JRXRtSkVYUGxGdVF4Tl81ejFQakhUYUpYbGhCTlViSkFyVE1saDluQVQwX21NaE1HSEFSd2FpSm96eFJF?oc=5",
+    "fonte": "OpiniãoCE",
+    "data": "2026-12-26T11:39:13.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
     "titulo": "Setor elétrico continua a punir o consumidor (por Heitor Scalambrini Costa) - Sul 21",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdjlGVXJQR1VwekpZREpmcFYwSVZsUm1GejRveW9QTlhtQkRkdFFLVkZXR3JzbUsxaWtDRFhhX1ZwVVVMUjNXS2hJMjJiQWZyUlQtbTVEY0Q0WGVqVndueHByLWo5b1c4T0VlcVpOWjFhN2tSb080UnB2YTZOVUZuUmVoUWVnNDBXOXIySzdFNHF5cVc0dTE5dzJvVE0wWGpEdTFUZmx4aUpCcnRpSWNrRA?oc=5",
     "fonte": "Sul 21",
@@ -2725,6 +2740,14 @@
     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdFV0ZGhRRGMwUEdVWWV3ajZEcGlFQ2tKWGp0cTRJVDFud1lSdlZXVDh3Y0g4aElpZmc0MnI4MWVJeFVmNkxWLWU5QUpWWFhfeTdXRnhUd0c1Vm1oOW5kOVlsYXhqTGZRNlNySHNVVThxN2NoYWc0RUhieW9NcWM5Zkd0aUF2RHBDV1JwRU92aWYtMTZUNlhnUmlRQ0htaElMS3BMelpPRm4xRmhQNG52US05Q0MxdmFEa19hSHVTN0tQZm5mMXBYaV9Hb0tHSU85TUlyQ2w5cXB2d3c1UmhIdTNtMTPSAeoBQVVfeXFMUHptOUxxazdhZTl0TWJSb2tXS0p1TGtnaHhrU0wtalZiUDdQNjhoZ2UzRGx5R2NFVlJ3LTBaQlhfbDdpZTVGVnl5VGJXREh0LXpES09qYXN2cDh3eU90Z2Z4TEo0TkhoNDNWLW5qRVk3YWFyWkV1TGlHbGlPWTJPNGhSdEdfTmVERG5EU1NFVnhPR2o5ZzVkWHRCU1hLUzJZNTJJSm1ubkxreW9BTFpVOVpIM040amVyQ2U0NDFzVUE1aUp0LWVZZXVRaGs4UE4tWmJrZGpiUlV2ajhMZHl3Y2RpeXNFWS03djNR?oc=5",
     "fonte": "BNews RN",
     "data": "2026-12-25T12:23:29.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
+    "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro - Cariri em Ação",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVzczVUpZN1dpRmNGRXlZX0hkV1FhdndlWThoRmpCektpcWdPM1lWTzJKcmhPbUhzSHhJMHI3Mml0ZDIyZndmUlZodUJnUXg4N2R2SU9YdGY0SHAwVVRzT0FmdzJEeUttRkEwWmo5V3RsTVg2dkY3UVNiSlNpVkRPSWxCdFJGSE9yRnJTTmhqTzc4cTdzRWtGeHhVdWNnT1ZkYjd4WjRDNGdBNXQ4c2RmVQ?oc=5",
+    "fonte": "Cariri em Ação",
+    "data": "2026-12-25T11:20:25.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
    },
@@ -2841,6 +2864,14 @@
     "catLabel": "Tarifas"
    },
    {
+    "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro - Jornal MT Norte",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUVU5dUJ6SmcyY2I5anktTDZOVkdBbG5sYVg5bThTV01IaDVyQS1LUUdPbndnYmFxckNUUUxSaE84cFFlZWc3OTlsdmY0Q2E2NXlEc09SaDhVZkJGS2RHVWF2LUdUaUVlbWh0NThOeEVMUFZyYlp1NnQ3ejVsbThQdmFqNDFkU0t4YWI2dFBQa19zQmtYNnZ5bjhWUFdLMEI2R2daSWRkUjdaQ2NuQWRXSlpqeEpnWFE?oc=5",
+    "fonte": "Jornal MT Norte",
+    "data": "2026-12-24T19:11:00.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
     "titulo": "Forte onda de calor deve elevar consumo de energia em 8%, mas bandeira tarifária continuará verde - Seu Dinheiro",
     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQnFibXlXUzdENDFxMk5BMlE3QjJRbTVNZ3JkQ1pjSWNyTW9hNzItcjB0NTNaak5FNWtDQkQwWWhlTUQ5WW44aHo2NjVPczd2bzg5Z0ZuTEFpVkRvTm9XZURfYU5aSFhITDV6RW82RUhCSllwbUgzYVZab3RXekxTUnlqVmpsbC02dzlfUFhFZDFWOWNnR25NYUF1Qm9yMmdJbHJiWWhxSVB4TGY3MFZTemhyT05CbnVhNG9OaTZXSy1qMDYxYlRxSVBENVdMMUxlNHlJNEtSMW1keUE?oc=5",
     "fonte": "Seu Dinheiro",
@@ -2909,6 +2940,14 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT09NYmJHNzRaV181bGN2U09EOU1XWWRJY1dabkNQQm5HdXFqdHJyVzBfUjRiTk5rcDBFeUxCQnV1Sy1ONmZKcVNYVmJPZWJ0VDZ1MWhWYTN4T1o3VWlOeWwyR2h4SEtENlJXVU13M3NWbV9iLWVmQWJpazBKYlliMDVqVDBLTjlFbDM4T0hlbWlxQkxJRGNMRWtERmEtWXdkMk1kejZVdHRsV2lUWEpFa2N4Q0pTYUY5?oc=5",
     "fonte": "Diário de Goiás",
     "data": "2026-12-24T17:06:00.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
+    "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro - oreporter.net",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUTJwanpjeThMRGpra2JXb1AwM1NyM3ZVdldxSmtDRW5Ka0xQZkxON0RPUWFmYlNyRkJwTmVubkVXSElxQWV5YWxPSDBlMHd3TzlYa2FIQzJsUDlQaFdJZE1WMlVXSnlwMTdRa3RPSjVOOTRnY2R5MGVKWGx0bUV6UGVFZUZLWmV1MGwxTlQ3VG9DRnRyTTAzTXNhUQ?oc=5",
+    "fonte": "oreporter.net",
+    "data": "2026-12-24T17:05:26.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
    },
@@ -3057,6 +3096,14 @@
     "catLabel": "Tarifas"
    },
    {
+    "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro - - difusora973fm.com.br",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZkNoME5TekpPc2UwanZsUW9KaHo0aV9FeDJ2ZVhZS1RKbVp1N0s0STlyb19TVjY0TlZDaEhXLW4xY3hyeWZFUXFWX0RoLWpBTlM4VFVIU010YnpJVkhFSHJZQjhBcHhNUmpJclRFbmlOYi02YUZHT19KQl94dUhpMWhFelBBbzQ4Y2F2TTJ0WW1wT3pTQlYtR0RhYlc5b00?oc=5",
+    "fonte": "difusora973fm.com.br",
+    "data": "2026-12-24T13:40:24.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
     "titulo": "Com bandeira tarifária verde, conta de luz seguirá sem cobrança extra em janeiro - OBemdito",
     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qT0Y0Qk5QTERITXVXQk5fcjhGM0ROSnhGZkctNk5IdmpVYS1aMlhpb3IxOC1Ea1FVVTFnRVQ3V0tjdmZ6VGVHbVhfb0hFVzNkSC1fTmlBMXBnUjJpXzM3UnhuT19KMDVva3c1dEY1Si1Bd9IBd0FVX3lxTE5aNi1jWEx2d2gwTDd5anFmYTJacGgwTkcxVFhSM3M1b2JHdHlRd01uUzU4c0VVUTctSnRmLS04d0g1Ti12NWprcXpPei1PcEI3b0FtWWhiU2ZLRHd3NVc5MVUtbjBkWjZkQTIwVVp4Q0pNU0JoNVFR?oc=5",
     "fonte": "OBemdito",
@@ -3109,6 +3156,14 @@
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQT0R2X3Q1Z0x1SFhmTWtDZkotYV9xbFo2bDUxbFpCbVJJV1JGWWN1WXpoeGdmS0tMdFM1bnVtaU9Zc2FPMzlzdEhnRVRzQ2hfZ0ppalF1Smt0Sk9NVWZKOXg4c0d2enMyeWZwQnFneHhpMGk2Mm1FY01BWnFPNWxJRklxWUpUT01XU3FCMmFZVnRjWnV5TUNPTjlKVGNCRkRfVUFPVjJmeS1XZUtnbTMw?oc=5",
     "fonte": "Click Guarulhos",
     "data": "2026-12-24T13:15:14.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
+    "titulo": "Conta de luz: Aneel confirma bandeira verde em janeiro de 2027 - guairanews.com",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdFdjeU41UXc0OW9XNXNQcnFLVmdNUXU1eUJVSzdyU0pRWEZEYmpXN1VGcWV4R2FZQ0haMENVaF9GdFFDX1NDdDRXdjZOc05USFdzSVFCbVdWZlk0VjM4Rlo4QnNpTHQ1ZzBkS0VCSi13UE8xWU12WFdJMmVLd2NCdjVYUWgtSlBzQXc?oc=5",
+    "fonte": "guairanews.com",
+    "data": "2026-12-24T13:15:07.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
    },
@@ -3193,6 +3248,14 @@
     "catLabel": "Tarifas"
    },
    {
+    "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro - A Crítica",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUFduNi1HM2I0LThRbHJici1yZGV4M3ExT3BBQU1mRzZ5Nko2RURhN3luRWhyN1h1LXdxbnBMQU16cWYyTHVXN0k2ZS1BUEY1ZHcxUGRCRVR0VDJBOTNaT0hJeVhZVFVUSlVMa3VTY09pSHQ4bEJTNzRfYktfTWxWMDEtSVZaRy1lbWY5dnBIOHZNbFdvYlBoWWxYbWZmSHpKMjA1VThB?oc=5",
+    "fonte": "A Crítica",
+    "data": "2026-12-24T12:45:10.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
     "titulo": "Conta de luz começará 2027 sem cobrança extra com manutenção da bandeira tarifária verde - RRMAIS",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ1diNWxsV0dZVjdaR2F1bFlSTTY4b3dpZUw4aVBNTXBvMkxlR28zU0hkcXh4Y29XVlFJbGhkMUhyYlBWcDBzaVdfcFZaQ0prcUs4S1NPYzBnV0N6eDlOSWVyb2dLcVVVell6SFVMY043OW9FN3lhUWl6Z2FLS2ZYdnpuU1FEQjFOeTNUWkZ4Nzl3RHJDRGZYOGw5VUtzZ1k0Znltay1SVW5teElET01lUERZejZxRFVYV1phZDVDVm5hX0RkVHluWmtpX2tVMW5n?oc=5",
     "fonte": "RRMAIS",
@@ -3217,6 +3280,14 @@
     "catLabel": "Tarifas"
    },
    {
+    "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro - Portal Lagartense.com.br",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWnNmWnQ2bHI3WVJ5cElKVy1hVGswa3BCeUp2MER4THVfVHFtVU9lVlpKSjdqb0tZZHQ1R3ZzamFzeUw3Um1QM0x2N2hNYzItNUJSeG9PSU5qZzBjaFJvTDNtNWhoTFlFWUJMa2VsOFdxY2FKaHMzZzlyZGpuOTBpZ3FlV0QzRVFPQlBmYkZqVXNqNHUtZGhiVWlvbw?oc=5",
+    "fonte": "Portal Lagartense.com.br",
+    "data": "2026-12-24T12:29:00.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
     "titulo": "Conta de luz terá bandeira verde em janeiro de 2027, anuncia Aneel - Exame",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSDhHMHBLTGs4ek5TUkNaNHhrNjZsWEtDYWVOV3paVTA5dm5kX3NSWHI2QkZKZVdZcW1iU2hKcFdSQmppUFZiTHJMdEl4bDRkSUxFLUNUaEUyb2trdEpiN3VIVFVGRGpiLUd5a19MVmpJZEZoSnpudGM0WlpxODlBcE9oVU9UZkZuNjZjS2d4U2dJd3hJZVE?oc=5",
     "fonte": "Exame",
@@ -3229,6 +3300,14 @@
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wcGZseHV5MEt5UjltOVhTc2lnTFRMM1pSc29iaHMxcGFaOGNvSXh1ak8ycFRnZHMxZUNKVGNHb1ZWbnRaQTV2dkVfWGNxa01ielZjZDJxanJ0ODFHa1hJODdnM3FpOFhILTNBNTFWck9lb0dWZG9MRjBldUw?oc=5",
     "fonte": "ES Brasil",
     "data": "2026-12-24T12:16:40.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
+    "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro - RO Acontece",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmZlWGROSko0bDFmVmdCel96ZXpzenZ4cGFjUk1CQ1ZkLWQxLTkxSklnSG9uTFlyZHpnRDZhUGNFM0oyVE9DU3Z2TDNYSENYY0VpWHlXZEF2Y0VBSks3MG45UzVOMGRQcXhlOTdoRlJGbUNpT0NGZVFWRDY1aVZTNkdZa0FTT1JmMzlRbFhfajBtM2dDaWs4V1hhTnBENmNWYmlMYzVNMmNLZw?oc=5",
+    "fonte": "RO Acontece",
+    "data": "2026-12-24T12:15:32.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
    },
@@ -3253,6 +3332,14 @@
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa0ZkTmM2ZDlFSTBEQjRIZmdyQUhJdE9hTFpTakNqT2xfV1NPbkN5SDJ2Sjd0RnhfVzFvQWY3aUd3MUZ5cDJfclRjY3A4MDlSdFd4MFZheTh0MUNxc0U4VkNGSzZ1Z2N1OGVjcXo5NmdydDlacjFlV0dJNWROZFBpZC1FUzhYclQyeld6akVaelNueDkxdnYxWFZWdEpsdVNxalBPUGltSm5lbmprTGpPZE9WbHVLakdJQjZ3c3lRRzAtZ9IB0AFBVV95cUxQWlIxMFRNZ094R1RHaF9MN0t2d2pJQUdtTVdrUjlocGVZckZ5T3AwTkMwMXJxV09Va09wV0hNNkRBeTVVS19feERNTHkyc3UxT3Y3R0Y4SUVSOHVpMFFqMHl2YWRubVBvQlNKS3ZrV3JhYm12MzlmSDdKaWZmS3BIdDRXNl9pUXBuSnZYcC13RzFqeVBwM2tsNkpFSTBrelQ4N3htdk5lQ2w1UzVTSVkxMW05WTZqZTNhZ2hreUpFaTB2YW9sUlBmcEU5OGFjWmhh?oc=5",
     "fonte": "O GLOBO",
     "data": "2026-12-24T12:02:22.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
+    "titulo": "Com bandeira verde, conta de luz não terá taxa extra em janeiro - amazonas atual",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORW56TFk2U3J2M3ZSRVdZN21jUGU0VXc2NElRRVV2ODktc2tqUHUyaUk0OHdBU1NyV285RkdQcTB1TVpCNjJmUFh6WUZ0ZW90U01DZFpkd1hjYndWZm9LVFNURGQtYUo2MkRoa0FWaFRGX0Q2azN1TW5wWnprN2FOZkFEdmtCdUtuYXZwZW1RVTRHNUdTMUFB?oc=5",
+    "fonte": "amazonas atual",
+    "data": "2026-12-24T12:02:02.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
    },
@@ -3318,7 +3405,8 @@
     "fonte": "Canal Solar",
     "data": "2026-12-24T11:38:30.000Z",
     "catId": "tarifas",
-    "catLabel": "Tarifas"
+    "catLabel": "Tarifas",
+    "imagem": null
    },
    {
     "titulo": "Aneel mantém bandeira tarifária verde em janeiro e contas de energia seguem sem taxa extra - Fala Você Notícias",
@@ -3529,10 +3617,26 @@
     "catLabel": "Tarifas"
    },
    {
+    "titulo": "Com bandeira tarifária verde energia não terá custo extra em janeiro - Costa Branca News",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeVFqV3V6Rm9wMTZLZWN2bXhMeUZKVUFmcmFLZk93WkZtN29WcEdTclRJMzNtSmtpUGNXYTJHNDZQZDIzUG45YnNETEMxX25wUXhwZGxoc1V0cXIxdndyMGc4V1JqSUtndTk1VTE0YWVHNklZR3l2VGd2RkNnaENzZzdQZ1hXVk01WS1teUlrY1Zsa0JJcFA3TUNfZGFQZw?oc=5",
+    "fonte": "Costa Branca News",
+    "data": "2026-12-24T04:56:14.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
     "titulo": "Aneel mantém bandeira tarifária verde para janeiro - Gazeta News Guarulhos",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNblJkbEFFc2k1bFZxTmRxdkJ4d1V3Q0RjZVRmbGQyWnlDMWlZd0Jzdld0NGxFVXZQUVpVOGE1aWZERmVwd1VOQm9mS2UxSnBlblhiaGV3WnVNNmlPWktyWTZpbG1qeFpYMFNnTmRxMlU5NDRuNUE3dW5jTzhfSnczWm54YTFhQzZWS3pLY3M4Yw?oc=5",
     "fonte": "Gazeta News Guarulhos",
     "data": "2026-12-24T04:45:37.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
+    "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro - Grupo Pilau",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNENUZHI2U29SYkNnZWtnYW41b0lLdWltQm1MU1ZnS2tvd255cU1ycHQ4MExhbWt1WkNVQndJbWU1TndBTThudG9aU1ROUE83NDEydFVmRlljS0ZxaTlVZ0FxcWt5RXIwdlJLT2tCRHNGcDcxcUNRdUtVLVZyUnBhLUdmTUNuSzFUcUJST3llSmpQNk1oOC04NzZ6dUNzOUIyM2k5dXVWWG45b3o0cnB6Um5qU0E?oc=5",
+    "fonte": "Grupo Pilau",
+    "data": "2026-12-24T04:02:14.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
    },
@@ -4032,6 +4136,14 @@
     "titulo": "Aneel aprova tarifa por horário para unidades com alto consumo - Agência Brasil",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQckl2VGVJRDYwWl96Sl95a05yeUZLOG1EdFFHOURjOVhFVWJYR09ZQmFsRDhkcDI3VzJJaHg1RGR1Uy1LdkN0VzN4TnR2QVU4ZndxQ1JpTmxIdkQ1engtNnUyYjI4Z1dpNHhuUUpNeGQzZlZZYXN4MWlLZEttd2F0V05jZzUyRmdmU05VczBPelN6TWZRRU5lTFR1Z1MtYjFiM0VWR1pkWWF3WTBVNktXQnBnSFJYUzJSSzZ0dw?oc=5",
     "fonte": "Agência Brasil",
+    "data": "2026-12-11T08:00:00.000Z",
+    "catId": "tarifas",
+    "catLabel": "Tarifas"
+   },
+   {
+    "titulo": "Aneel flexibiliza tarifa horária para geração distribuída até 2045 - MegaWhat",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUlNHWGNRNjFGS1JaZ0xuUGR0VmxOazgzWW0zNnpxOHdPU2lQUFF4NXpxeGZxNFd3S3JlRW54UXQ3SUR0Qmk0Q0R6aTM2Um1hWXdGbHBRSkVLMzhEakFNZzRWcTNhN0d1bDVkcDNPUlUxeFhsckgtMTR0MTRIdkgzdXY3T0lwdVNZanFFQ3ZYNzlVSW84RVg5YWdRVmpZM3dhdUxqUnZrZTM?oc=5",
+    "fonte": "MegaWhat",
     "data": "2026-12-11T08:00:00.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
@@ -4737,118 +4849,6 @@
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSjRZX1pldDRONkthWDA0aGs5dzZxNzFhYm80U3JLTWVTQ2FsT0tZYVE2OWVPVkZUMWhiclpaMm9CYlFGOGVjNnVmUGpxcXpTeEZJbEdHeFB0T2FYMTl6WHVKTUtFNmsxTEhjQmZOQUhnbmJGT1pWalpMVW1zbFFTVjFOUTJyRWNUM1hCci1HdlJqcl82ems0ek0zaTdQLWlhMzV4a1Q1bWdGWHVaVUV3NmFR?oc=5",
     "fonte": "Agite Manaus",
     "data": "2026-11-29T08:00:00.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Com bandeira tarifária verde, energia não terá custo extra em dezembro - AtaNews",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeEgzMlVBZHJYRzNGWkdMS0VzQ3VpenpjNXBfdGpsejl6bDZlRGhPN3ZVZVhEN0plWHkwV2hDWHpNYnNFVnEzZUdKSjRJVW9ydmxLOUlHWGgxS3M0MVZnNTJmRUptaDJHVktaWHF2czhuX3pqN2FDay05X3ZVbTRwcmZmdlNfVjFLblctSEY0SlhRMkFnMlItNjlaeWhxSjBhSkt4TUJ4Rmxqdw?oc=5",
-    "fonte": "AtaNews",
-    "data": "2026-11-29T08:00:00.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Com bandeira tarifária verde, energia não terá custo extra em dezembro - Expressão Notícias",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORmpzb21teUl1RGxSV3FheS11Z3UwRTF4YmExVXU4QWo0S0ZiR012OVpCaGFyZFpuV2VHOTl3QVI1eEduNVVqUE50WmZDcTFfQ3BxaEdTNUtZWGE1TEhHaU1QOEhSNUpqb0tUQm14RGJyN2tmTEhiaXY1OGg5cU1RbzhIakZ6WTBfbUZMU1VfeVNxaDFFUVBnbC1KR0NqTVg4SU9DY1BsMUJYcjQ?oc=5",
-    "fonte": "Expressão Notícias",
-    "data": "2026-11-29T08:00:00.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Com bandeira tarifária verde, energia não terá custo extra em dezembro - Costa Branca News",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbGxPNmJSamVrTlNzLVdXdmF5QkhRcEY3NHAyQzBSVG5yeVVqZGwzZnc3a1UydWllOWw1OUQ1OVFlaVR4czlRRnhhRUpHeE5GSm5FMWNGaVdKS3JZWmJNRE5ZQS1RVFBhZDZia1RNNGt4ZDB1cGFuLTNKcVd3UVF2OUE5Zlo5aHk0cUR4NEhtdkVGdHdfWEhNcE5uSjdraEk?oc=5",
-    "fonte": "Costa Branca News",
-    "data": "2026-11-29T03:06:36.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Bandeira verde mantém conta de luz sem taxa extra em dezembro - Portal TN Sul",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OSVZidmpxQzd4UkFybFFtRTc3M1U5T1FaZFdqOURKZThXcU45bFZIOXBuSGRZelpoeWV6b3l6RUpDTERuaHNQLXdVMDJEai1WMGVOVVBqckl1aGdEYU1VRVI2VUwySEZXSlY4ZWgybWlqcmhvTFZLREFKRjdqdw?oc=5",
-    "fonte": "Portal TN Sul",
-    "data": "2026-11-29T02:00:00.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Alívio no Bolso: Conta de luz segue sem cobrança extra em dezembro com bandeira tarifária verde - Clickfoz",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV0FNemp1OGNYQ2VoT2loZ3d6YkQxVVhHbGhSRk9ZLVRYWVp4TW56S2hsbk1iaFpfZ1JLMDc4R1hBQkFUU1Q5VzRDRjRKN0FuQV9kMVM4Qk1sQWVTVGQ5MGlWdWdhRXkwM2t5czkySTdzSUFtNWlfM1ppZk13X0JuVHBiTmtPTEEyemlNV0tjYS1BOTdHbXVZTGZCQUg2ZmNoamVNQ2ZMVXJKb3FjOTd4WlNMRDFDVTlROTJUU2dCLVhIOF9FZXc?oc=5",
-    "fonte": "Clickfoz",
-    "data": "2026-11-29T00:45:24.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Com bandeira verde, energia não terá custo extra em dezembro - Portal Prudentino",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTnJUSVh5X0JCSHJYakR5MHRBNEpZWDl6VzNFNGtuZjg0XzQ1VTMzeTNvaUtkM3g3bW9Ia1A4QVBvd1d3Wm81UjliQVJyWGhsbEJFenZCSG9TRHZISUViYXgzYzYwUk9IWS1PVWhSYVlqbkVIWlZjRmFfUkRyV0FpNUZKN3NZUWhkSjFJYWJ4NkJEOVRoS1NDa0VUMy0wOFlCb3lnLUpXa1hwYklxS1d5V2ZobW42YXFOVHFuZDkxY0RZQUJJREE1SkFWZGFhV19yOWRB?oc=5",
-    "fonte": "Portal Prudentino",
-    "data": "2026-11-28T21:59:00.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Conta de luz sem taxa extra em dezembro: veja como ficam as bandeiras tarifárias - Banda B",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN3NiZUt3eVB6UHEydGJKcjdqQlBlRF9DbnUzdmtsUnBHMWFUT05YVWtIQ3dfRF9TVmpoNW4xOF9rRGxGTWZwc3ZKOGM1YzY3UmlzSGpBdTJNSFVOSF9GYTFqQTlQNGNla2k0WDNhel9WVmdZb3VxS3o3cmxIM2tPY2dPM0RRcWNRREpMSFlaeDhfb2hid3ZWdNIBngFBVV95cUxOTnNIbXo3Q1U4U0pwMEdXS3FqSnJ2QXhiMmVUM19Qd0wyZkNxdHNlM3pPLXlEdGFhU3BtMUw5TUc5RHNDdThhR0pVN01wR1dIdjgzUndqcG16LVhrUnBsMVNNNkF2czhSY2FXQkw2d3VkVlF1X3cyeWZVZWY3eEZiTFRPNW03Z2NwQUl0Z0JDOGhkZGw0M0NYSjRtR1h1Zw?oc=5",
-    "fonte": "Banda B",
-    "data": "2026-11-28T21:14:00.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Conta de luz seguirá sem taxa extra em dezembro, confirma Aneel - Rádio Centro Oeste",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTHJPU0JHem5iRjRIOW9iV1l6dVgyS1lYemIybGwyRE84dXpNMXN0MHJYOHpyTDhwRngtbzR4TmpWaG0xMVhib185RmNkQkZ5QnUwdkdmdE1CLW9zS2NHZktwX1B1dlNRMkRrdWpvY0Fab3BpTk9uWUpIdzlRWXlBVEtMblREVVh1M0ZTYmdCQ0ptNVVWUXZmNGJaUzYtbXEt?oc=5",
-    "fonte": "Rádio Centro Oeste",
-    "data": "2026-11-28T20:30:00.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Conta de luz terá bandeira verde em dezembro, anuncia Aneel - SeLigaPB",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTjRmbVlDYnRPd3VpU2NuS0F4VjZmd2M0bDlDWDVRNXUxWTZEeEJLWkJOVFItUTctd1hGeW9vcWdHeHRGQWdVc3hTSW52V3h5Y0RhVHd1OVBoZFVjR2RweWFudFJjb3pDWGhjdFVtV0RZR3hZQzJpSS02OVpxa3BPUVl0N1Zoa2FNQkNB?oc=5",
-    "fonte": "SeLigaPB",
-    "data": "2026-11-28T19:07:10.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Conta de luz não terá cobrança extra em dezembro; veja o que muda - Transmissão Política",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc2RmLUlyQ3hrNHdaTktJNm91ZkxVczFJT01ydG1ORC16T1pTbzNsRXQ5MFMwSnBpdEJ0dERfY2g3VmJnZGNaUV9fLTE1Nm1rc0M1NzdpNTZEZnRvbnVaYW1yc2lXLU9xNl9kT29vVlFndTRseGQzeWg1NV9CdEdoTG5tdmc5bHJwOXdGOEdhd1pnSlY5d2ZOXzg2bWNBZmYtamlrUW40YVFHdw?oc=5",
-    "fonte": "Transmissão Política",
-    "data": "2026-11-28T17:45:00.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Conta de luz não terá cobrança extra em dezembro com manutenção da bandeira verde - Portal Imbiara",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOF8tRmdjS2tMNG4zNi1sNE5TNi14RTRadFQtNGppdW93YlZYVDlDRGloS1NkZGZhbk95ekZyd1hQUWRMLUpBMWYzc0JtcE9IRVJfdGRlV2I3V1pWQjN3RVBIRTlobkRzLW9zYUJnWUc2akdqeE1RR2FFaUpHNzlkT3ZsWGJsNFdIN29kNUpTMUxLT3RnUUpsSTRGQ0oxMjF1ajU3ZElCeFhkYldXQUlZcmFQd0RjTVZRMko0bmdqenV5aGk2TFZYSXNuS3JENXNoOS1kb1EydzNxMWtxQzB1dVJrYmc?oc=5",
-    "fonte": "Portal Imbiara",
-    "data": "2026-11-28T17:13:08.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Aneel define o valor da conta de luz para dezembro - Acústica FM",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jb2dvYlp0T0Z5a0N2QnN2RGQwUEd6TlhIVE5jVUpDcHI2aXFEelBQeGVocVYxY1ZYVml0VmVKTGM4YkprLUUwTlJRbC1GQnRGQzB6UDYxZ1g2RUppelVnV3dXVHlMVDBDY1NuOUZybUZmQ2sxZEpR?oc=5",
-    "fonte": "Acústica FM",
-    "data": "2026-11-28T16:41:07.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Aneel mantém bandeira verde e conta de energia segue sem cobrança extra em dezembro - BNews RN",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbFZtTHNnOE43WGZzNmhTRzVUcHh4UGtDODEwV0g5WHI3emRDaWhHdHhQWDEtWUdtZTdZYlBNcmw5VVJEYi1wYWMtNVVwUFpFMkpXVExxdUpMdDkzOGhVNHd6SnNjOE15dVV2U2drTnRybVlhaGRFaUZxRkhGb3dNUGMwZGNvTUJfUDUycHNyemozbndjd3NURmItd0V3aWp1a3E5YzJtaUV6RXFtYUNyUFd4dXIyMGpwUlFEcnNtaDJpVnlzZmhVNG15b3fSAdIBQVVfeXFMTmgwZFdraXg5ZU1zSzFiSlRsanVybXU1NGJlY2FwVjVKZ3kxLWZpbTlBajBkeGJrWEpKRlNsRlExcTVCOGZ3d3N2SHloczJYY2I5U0FxWG45cDgtUURIQ3FsM1BLYndyMklZdlhRRy0zVjVBMXhtVFI4cFVOd1d3TS1rVlptaDRiLUV2Vkw3VkRPdjJpXzBsLUkyVnBkMTFxd05UWkpwZDVNdk03SFBrcy1uYUtuRlExOVZoX0RWcG1naUE0MkVTOGtCRndXSktPdUV3?oc=5",
-    "fonte": "BNews RN",
-    "data": "2026-11-28T16:14:59.000Z",
-    "catId": "tarifas",
-    "catLabel": "Tarifas"
-   },
-   {
-    "titulo": "Energia Elétrica: contas de dezembro permanecem com tarifa em bandeira verde - viamorena",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQlBsdy1BaW5VZ0pkSG1yVVZQQ1BDQjMteTZuelB5Qk5IMkRDSHNUbWFCYjB2ZUlxSGdGYUVJQWwtSTE1RlRNdU9hSE4yaWZLY1A2WXJnZURDSkV0aHRWbVMxelVPNkxlSVBQclFQNDVwbWdhVENnNmNjTkx0SVI4bm1fUFZFcDlSLTkxTkstOU85bkdvWW95VS1rdDFuX2JfWFBLTjFrX1gtUnAyN2xiUw?oc=5",
-    "fonte": "viamorena",
-    "data": "2026-11-28T16:07:35.000Z",
     "catId": "tarifas",
     "catLabel": "Tarifas"
    }
@@ -7287,6 +7287,14 @@
   ],
   "mea": [
    {
+    "titulo": "J&F, dos irmãos Batista, acerta compra de mais 30% da Âmbar Energia Amazonas - Canal Solar",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16WExpSk1fazVQY3dDOG5LR0VHQWJnSlZPSU54ZG5jYlEyazNteVR5R09mM0R2NW5Na2NKVmkwR2hfYmd2UWJzaTdkR0I0anZEMmxmd0ZTT1QwbHlIa09Uc1FwRWJkNlpNMGxPVWMzNmFHM28?oc=5",
+    "fonte": "Canal Solar",
+    "data": "2026-12-30T12:13:00.000Z",
+    "catId": "mea",
+    "catLabel": "Players & Mercado"
+   },
+   {
     "titulo": "Brookfield — Empresa de energia - Energynews.pro",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5VlB4WVNBU3lmMElBb0s0T1Itc0JGSHI1ODJTZWhQMjVZUjA1SFRuY1duYzVfblEyV0xjWVBNVUphVW51U2l5TzNKU25OUm9STFZSeUpoNA?oc=5",
     "fonte": "Energynews.pro",
@@ -7300,8 +7308,7 @@
     "fonte": "Energynews.pro",
     "data": "2026-12-25T15:35:23.000Z",
     "catId": "mea",
-    "catLabel": "Players & Mercado",
-    "imagem": null
+    "catLabel": "Players & Mercado"
    },
    {
     "titulo": "Shell vende à Apollo sua fatia na Silicon Ranch por US$ 1,46 bilhão - energynews.pro",
@@ -7544,7 +7551,8 @@
     "fonte": "energynews.pro",
     "data": "2026-10-26T07:00:00.000Z",
     "catId": "mea",
-    "catLabel": "Players & Mercado"
+    "catLabel": "Players & Mercado",
+    "imagem": null
    },
    {
     "titulo": "Relatório de Mercado de Painéis Solares 2026-2035 - Spherical Insights",
@@ -7614,6 +7622,14 @@
     "catLabel": "Players & Mercado"
    },
    {
+    "titulo": "Naver e Gurīn Energy assinam acordo solar de 216 MW - Energynews.pro",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYU84WHgzY1ItV1pqazE0dEU1QVNoV2ZUTzROSGlUa2VtRG9OSEphdFBGR0phOVVWRDhDaTNpZ256S2lmbkpVa3dTV1IxLTV5UVZlb0pzTU5EWFItNk5EOHkyVUVtc1Z5MmVoOGgtY2ZwdUp0VU5iYWtnVE1tclJlYzVHRQ?oc=5",
+    "fonte": "Energynews.pro",
+    "data": "2026-09-16T07:00:00.000Z",
+    "catId": "mea",
+    "catLabel": "Players & Mercado"
+   },
+   {
     "titulo": "Enel desembolsa US$ 760 milhões por 810 MW solares nos EUA, assume usinas ligadas a Meta e Google e projeta ganhar US$ 90 milhões por ano no EBITDA - CPG Click Petróleo e Gás",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaDMxZ2dYY3gzSDhCQlBBVFZBalpsSnpIa1o5YndCVk5oY3R0MDJwbzdUNUlmWXZ5Yi1YbFp6N0gxTW55UDluWVlQQkdYaHFrbG1jaW9GczN5MTFXQWpKdzRqemI4MHd5RnhzblJTakxZYlJXMXlqN3VZakNjWGtIY0tCbjF0N0pwbkE?oc=5",
     "fonte": "CPG Click Petróleo e Gás",
@@ -7668,6 +7684,14 @@
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN0lZbmN5Mk5fczc0T3JRc3FMZHF0OTVORUdkVGFnU0N0LTdjQ0RoMHJYenlqTTVqZUlwMXFnSUo5RjRYSWhCbDNINU5GQzc3aXk5cHU3WW1WdERDWThTLW1UcDZ4QWFINEVyTXhEWTNtWTlyMnIwanJOR2JuenZKZlhyMlNZcW5hUkZpSFAxUGU4N2NkUzh0bktCU2x5S2kzZTY2dDhBWmgtOGtVb2RLRWVjWE0?oc=5",
     "fonte": "BPMoney",
     "data": "2026-08-28T07:00:00.000Z",
+    "catId": "mea",
+    "catLabel": "Players & Mercado"
+   },
+   {
+    "titulo": "Nagaki Shoji assina PPA solar de 1,5 MW com a Sanden no Japão - Energynews.pro",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYVpEaks0WGZBSm9KM1ZEbUxXdHZMNFpqdjctdUVpVElBaGRObXctNWdOYjM5emZTZTEtdUhVc0ZDTFVXQkI5NjAzWVNuOTVYSjJrbUppNUc5VEltN3o1bHY4d3pRQUo2SllScGhpOHp1VFNqaUlackR4U25EMFNRdk8xZnZ6WHkzZkx3Q29iVGo?oc=5",
+    "fonte": "Energynews.pro",
+    "data": "2026-08-24T07:00:00.000Z",
     "catId": "mea",
     "catLabel": "Players & Mercado"
    },
@@ -7728,6 +7752,14 @@
     "catLabel": "Players & Mercado"
    },
    {
+    "titulo": "ADB financia o primeiro parque solar com armazenamento de Timor-Leste por US$ 85,7 milhões - Energynews.pro",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN0hFNnhVNVd3dV9kekMtQUwtMm84bkoxbHlCbUk2cmVLRzhtaHN5NEM3Wm5YaXpHNks5TmFvY0t1anQ0WlgxcFlFRkZkOHVBWHVIenpmREdKZFRLUXltWTh0aFdzRlQtdndSM2ZxN0h0NS1DLWRIX1hTaENoRVMwWG9rVVk4em54MUZfNTdsNGlsTUlvT3dUY1dsNUtZSnYxakNVTmxGbTBfdkhIV3BEMEFHbTRRdw?oc=5",
+    "fonte": "Energynews.pro",
+    "data": "2026-07-28T07:00:00.000Z",
+    "catId": "mea",
+    "catLabel": "Players & Mercado"
+   },
+   {
     "titulo": "Usinas eólicas e solares devem viver onda de fusões e aquisições a partir de 2027; entenda - Estadão",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbllCZnptSVBVOG8xbXNYdlJYNzN3Z0g3Nmt1emVCcUhreGhhM3lXNmkyRVpXWml2MnUzRGVac2pJaE5Dc3BNUkhndjNiSm0wMkNtVi0zc3BKeXBOVDRNOXU0SVZuNnlHTFhYZEZvbVVUVERYWVUwN2pEOExSNjZuRFhhY3BCRHhKUzRuSFpxR1Z1X3FCSFphd0VPWjFBem40RHNKVTZZTDJpSDI4Q0lBcEt3dUN6amUzU2dLa2tJdldhdmFl0gHKAUFVX3lxTE1HaGM3V3V5d3NxQUFmaEk1YVFlTTNxNjdFUV9lVGtqc2dXMWRlYUt2T29IS251OVMzaHBNUWpiLWVLUG1YYUM1SVJsUlJhY3NMazZLRERUTXBjM0NEMkNCZU5hcWloemdNc3lXekdCT0VYTXlQYXJxcjZqclA5NEJQbWJRRWxnYXktU3BubDRLRl9lYktRQ2Rtcl9PbnlqSUlaQkl3VWpWYjZiY2ktTHVzbUNreFZNZXY2dTFDby1pTnFnb2t2Q09DeVE?oc=5",
     "fonte": "Estadão",
@@ -7748,6 +7780,14 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVmJPUlJ5M21xTzgtOUZsUjlwN1ZjZ3U0OUtJaEg1SzcxNUVsNGVBUDBuYmpiRFZHMllXOW9UUk5mNFNZR3FIU2VvZ2tYZDN0TFFsMjhNdFN5eW1ZYmlZTGF3RGZuaU9tVFViWF9qZ2RxVmtPOUZjNXZhS21yanFhcS0tX2FKeS1fUEJaUXlmd2dWT0FlaU9xbFU0akxsT09IbVdvdEZzc1laUHFOMnExNF9hRQ?oc=5",
     "fonte": "energynews.pro",
     "data": "2026-07-17T07:00:00.000Z",
+    "catId": "mea",
+    "catLabel": "Players & Mercado"
+   },
+   {
+    "titulo": "Kearsarge Energy coloca 88 MW de energia renovável em operação nos Estados Unidos - Energynews.pro",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMWNyWVZhMUtuU2RXNG51cHRCTUJLa19VVVZsUkYxYlNicER4U1hpMk1pUlR0Y1lOeVlSN091Z3Y0clAwYTcwRlBlVkp6QzV1dXBzdGJ4Z25sdDdRNlFJVXBlSUpwYWoxaWFJZm04aGpQQ0lwblFjd3dZSUxZb01UZ3dnanhuSDJLX2hXVHlvWkZYdXNZeXM0NFoyNGVoSEtEeHB3WVBtZXBrUlU?oc=5",
+    "fonte": "Energynews.pro",
+    "data": "2026-07-02T07:00:00.000Z",
     "catId": "mea",
     "catLabel": "Players & Mercado"
    },
@@ -7968,6 +8008,14 @@
     "catLabel": "Players & Mercado"
    },
    {
+    "titulo": "ENGIE e Pele Green Energy inauguram a usina solar de Graspan, de 75 MW - Energynews.pro",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRWRZTmlVcFlEQm1SclVEWVZGXzd0RG8xRHh3eXZEMFZHc3RHYXZ2RU85T1MyLW1hQXZKY1o0ZmRVV1lrTE94Q0lMRC0taE44d1Jia1o3UkYzdnpqYm1Tcm14TXNEMzJ6WmxWNlhodGJEYVgxc0ZacDRBOTU0X0VSeS1zSFBxSm1GT3h5eTZfbzYzSFdZYTZJZk9RQQ?oc=5",
+    "fonte": "Energynews.pro",
+    "data": "2026-04-27T07:00:00.000Z",
+    "catId": "mea",
+    "catLabel": "Players & Mercado"
+   },
+   {
     "titulo": "Ecopetrol avança no Brasil com compra de fatia da Brava e plano de OPA - MegaWhat",
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTUczOUNUZEdabTctV3hLOXRiUTVzdTZIQ2lMeUVzblU0VkV4RDNLMG5QQWVnb25lMmFYbm10VWtIaUlJQ25panlRZ0tIWDBZWDhJZzYxdHVhMnI0T01vTmR4TkFlRks0VVFPXzR4YnRucmVyT3ZnYjJxcm02R19HM1RSaUtwSnExamJWNkF4azgwVGV6U3ZqZU9YSjd2N09Vdkd4ZXUwWHVqOFpoajlKenNaaWFFNUZNQzZMU00yNi1iSzlkYncw?oc=5",
     "fonte": "MegaWhat",
@@ -8060,6 +8108,14 @@
     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQQkZaSWNaT0RVS2tia3paQTJuUFdKUkpocE1WazRyNnFRZ1JwNy11cGNBaVNvY0M1VVpmcl9fcVd0aXNnbEYyNUFZYTVuMjdwenNQV0w3bUU4bUd3ZExJa1JTTWRGLTItV1NBSVBURUctSjMwcnIycHZ1WEh0SHNSTGQ0NG4yalY2RFQ0dV9YNGRnNVRIRjZIX3llem5mVzRPMm1jX0FjUkJReEJHaXFIYWRvQUhzTWhiektyQ2JrRmRZUThYVFREQlhSSGJYTTNGb2p2b2MtakF4SnVZcmdSZTVyRjZUZ1ZEWWJabDJudUNuSFFRWlE3NzRITjVqd0VxUFHSAZACQVVfeXFMTW5xWGpCSnNxNnNBVmswLV9xVEpHZkNkUVlLQktPT3NNSTF5VnNoRW9TVEFXUnFmYVZiQzM4MHI0MlRUaTFlNlhxYnBKZ0FVdHJKcVkySzNXOXZCbzV1NjhUR3N6NUlxUjJLbWdsODFTc3dpWGpLcVhZbU1DdUxDVXZQajNWWDVaZ0kzR2JsVXJjTExhcWxwTUZNR3ZHUkVtMW1qVFdCcXNCdXMtX1lMMWZJcmt3U18tNDh4dzliZDNXdHZtZnFUNWMwRVlNZzFVYXB1NkNfblVXelpOelhoeVR3amxtWE9QYmswRHA0MnVQU0Z2NV9XMGFiOF9LU2h0RjIwanppRlRySEdDRGRaWEc?oc=5",
     "fonte": "G1",
     "data": "2026-03-28T07:00:00.000Z",
+    "catId": "mea",
+    "catLabel": "Players & Mercado"
+   },
+   {
+    "titulo": "Cherry Valley Solar I conclui financiamento para 135 MW fotovoltaicos no Arkansas - Energynews.pro",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2FfMWZYWmo4b2hDMTBMeExQbWdtNmF0ODd2ZzNnQ1pjNHY2bGxiN3VnQUZ0Z1hCNlRVaFVUSmp5ZnB6ZUM5UTZzTFUydlZObExsc253MmdSYzR4NkI4dWVRQnBGUjlNc202MEYzWjFXTW9FMHVjaFpWWGdyeS1pcGttd0JmTHJWakI2bWU2TXVvLUFQNkJJRHEtbW9IejVaV3BTZUkxM0V0d0k?oc=5",
+    "fonte": "Energynews.pro",
+    "data": "2026-03-26T07:00:00.000Z",
     "catId": "mea",
     "catLabel": "Players & Mercado"
    },
@@ -8473,6 +8529,14 @@
     "catLabel": "Players & Mercado"
    },
    {
+    "titulo": "Thopen compra 45 usinas solares da Matrix Energia por R$ 556 milhões - eixos",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWF95aTNCX3ZaTm9Od1hRZ2lOVlljSDVELV8yd2I3Q3BRTGlHT3BGT1RTU3NVZGNrRHJ2NjRWeWp2QzRuSVc3X3k1SjhZQTlUV1lmRmZqVzBkUV9hLTFWRkU4YW5aYlcxRmNOU1RNLWlSUG9OczUzNmd3MXNsWTMtVDk0SFdBQzBORHdqSjZVUWY1WUYzM3VSWWh1SQ?oc=5",
+    "fonte": "eixos",
+    "data": "2025-10-23T07:00:00.000Z",
+    "catId": "mea",
+    "catLabel": "Players & Mercado"
+   },
+   {
     "titulo": "Thopen compra 45 usinas solares da Matrix Energia por R$ 556 milhões - Agência eixos",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWF95aTNCX3ZaTm9Od1hRZ2lOVlljSDVELV8yd2I3Q3BRTGlHT3BGT1RTU3NVZGNrRHJ2NjRWeWp2QzRuSVc3X3k1SjhZQTlUV1lmRmZqVzBkUV9hLTFWRkU4YW5aYlcxRmNOU1RNLWlSUG9OczUzNmd3MXNsWTMtVDk0SFdBQzBORHdqSjZVUWY1WUYzM3VSWWh1SQ?oc=5",
     "fonte": "Agência eixos",
@@ -8685,6 +8749,14 @@
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCLTYzeFFBOUJjUHZoNzNpZjN4QmVVNlMyUnV3LWxtMGM3RTREQ1lneEY4Q1JxczNGalNVcDhsb09hRzk5OVVtbEhTb2kxZWNUZ0JTdXJ1YUVhWFN1Mzd4bEtiZjhsTmVGb0d2bDdMcWZsa1RV?oc=5",
     "fonte": "canalsolar.com.br",
     "data": "2025-07-25T07:00:00.000Z",
+    "catId": "mea",
+    "catLabel": "Players & Mercado"
+   },
+   {
+    "titulo": "TotalEnergies adquire 1,5 GW de ativos renováveis da AES no Caribe - Energynews.pro",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZUVFamdNYjZ1N2xleVl2N0lMYjNhRGRKREZ3ZGUwbU44dklIVGJ4TkYzZ0dhMndhMmQtaVU1em05eHd5dFRSYzlVNWR0TzViRC1EVHdEWi1hb3RBWFVHNnFTWmR2dHk3NlJpQWdEOERyelQtTUVhczJaV245MTVYZmhTVHdSLTFJT2tZXzBfTkJUdmRJS0lJ?oc=5",
+    "fonte": "Energynews.pro",
+    "data": "2025-07-04T07:00:00.000Z",
     "catId": "mea",
     "catLabel": "Players & Mercado"
    },
@@ -8929,6 +9001,14 @@
     "catLabel": "Players & Mercado"
    },
    {
+    "titulo": "Uzbequistão mobiliza 80 milhões USD para produzir 240 MWh de energia solar por ano - Energynews.pro",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd0h5Nnp5Yk9id1I1eGFJQV80N1ZpRFFBRThaYTQ1a0FXSk9GSmlQOTVBSnhxLXJYUW12Z2lWeWFjLXI0MmNVS2NkUkNrNFBZSHR4NFFEamFlaWtrbWtWRzdfMjlpQVl0NFQzNGpEcC1XbFRPNDdXYnRUUmItMEI0bl9reGx4THJJRVlnYUpxaW1UNm1NdlcwdUc3a1VZcE9mNWxjemVISnczU3F6?oc=5",
+    "fonte": "Energynews.pro",
+    "data": "2025-01-08T08:00:00.000Z",
+    "catId": "mea",
+    "catLabel": "Players & Mercado"
+   },
+   {
     "titulo": "Brava Energia conclui aquisição de 23% da Qatar Energy no Parque das Conchas - Agência eixos",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT0FvZU9ueS1BejlKRlZ5R1hfanFLaV9GTFhZalhMbDl4SkhKcEpWckd3ck54SjlPaG5BVUhlYXJXbFBnTzR4ek80ZHB2amdXbWI4SG4yUUVBZTBHZ1VzME1vSTZLYW4yOHBEa3VueUNQcFhpTzA0MEFhaXVYckM2c2RMWkZWdkZILXRhVDZZRnJaRHVhaVNRRDROR0JtYXJkaVhZdFpFODRCRTlndmQ5N0F3?oc=5",
     "fonte": "Agência eixos",
@@ -8957,6 +9037,14 @@
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUWxIUS1EU0gwOWdhck5sRTM1Q3FlYmhqZkpTNDFMa0Fwc0E1a2tuTjNHUWxDdXo1bHhDOUZkb3dJTEtLVUhMSFJUbE1xX1RoOUJYMEp0ajNzandzY3JKNHhrTGNKendadEh4Rm92dWNPTlVRWkxhYmpMS0hjZ3U4dkMwZE00eGQtcjhwR2RzbW1aRVJac0NYNWhLaGZGaGhOV05RRTFRTk5acm41elNVcklB0gHGAUFVX3lxTE9FTnloREduYV9LWmRIbGlodW5qZmJqcHdydDRRM0pRcU5iZS1MVDd0T0o4Z2gtcXRYTllyQmVxemtjRzlHWlpQNWtZWWhWRTRzdDNkMzlieHd5SURrLXllMnkwRnFNUkdvNU5QYWZKdHFVVmhkTXdOMk42OVRxNXdhbThyZ0JYeW5DaE85SjRvN3JXeWpWT3dQZW9Pa0lRSjN2QnNad295VFF5UWZOdTFtSEJRVmpQZlIxT21lM0lzT3ZqN01ZQQ?oc=5",
     "fonte": "Bloomberg Línea Brasil",
     "data": "2024-11-28T08:00:00.000Z",
+    "catId": "mea",
+    "catLabel": "Players & Mercado"
+   },
+   {
+    "titulo": "Scatec conclui venda de três usinas solares na África do Sul - Energynews.pro",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRlh2MjRIVU4zSmxaMVppU09TZlVCeC1Mb0o2MHFuVzNZUXduMkN3am5NZEhTampER0xCZEV1dFRVZmVNcGF0dC1wNnJxWkZ3RGZrUGRYSW84OFUxWHZPdkZCalNBdmlCYzBOUVdZWUJCSjgtZkRhd29CejQxbGEzWlRpcWF1Rzh6QzFCYml0NA?oc=5",
+    "fonte": "Energynews.pro",
+    "data": "2024-11-21T08:00:00.000Z",
     "catId": "mea",
     "catLabel": "Players & Mercado"
    },
@@ -9029,6 +9117,22 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcm1odHNpb1dYUm9CWkpzQTRHQVRuU3hsd2VqLUYtRnpnUks1UjRUVFNQOFNkSXBuWDNISEs4a2o4TE82SS11ank2SlEyRUltSi03M2xoWnRZaXpPNnNLZWl6dFNWdXBDTWJsQ1VidmtrRlRRWjBIeXZUQUZ3b3V4Y1lqUVgyMnprUW8xTThmU1FBN1pKeDgxWTc0eGh2b1RWX2tLeU1pZWVyWlNMVkZBMDF0ZV94QV9z0gHHAUFVX3lxTE14cnBaa2pPdW9ZNXdyUjRJeEI5RHZtZHJqcmltTEJEVU9LVjUwVzRKMjNfSFI1bl93QWw2b21rWlFQOTFTQWx1elpvYmxHRlRDSk1BaE5KaVRDbWlCc2JseFlxcjFlUkNrQkxUdVRFNWRRV3hMLS0wTnJMTjY3Wi1Yb3NvQVZRU3B3clBYX21rTW03ZXZVc3FPbU9IZzRiaWVNTGQ3cTdDZ2NjXzJEQWYxS3BSREM0Sk5sdDJKNFR3THd3T3h6NWM?oc=5",
     "fonte": "Pipeline",
     "data": "2024-10-09T07:00:00.000Z",
+    "catId": "mea",
+    "catLabel": "Players & Mercado"
+   },
+   {
+    "titulo": "Grenergy dobra a capacidade do Oasis de Atacama com 1 GW solar - Energynews.pro",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYW5vRFFrRkF6VDRBSUJOX09pQ1Mya1FWWG9EQ3B1bExfSGVHajVOV2ZSYUZRYm5QX2RHRHVHMzBMa1lzZDROemJlN0xaNExpT1dyRHZSeG1XeGtJSEpBZHdxeWJJM0tVV2ZmNGh0LWFhLUdENk00V1VlWnhJSFVtTFpLS3p4djJ1NlM0STFPaE8xUQ?oc=5",
+    "fonte": "Energynews.pro",
+    "data": "2024-09-24T07:00:00.000Z",
+    "catId": "mea",
+    "catLabel": "Players & Mercado"
+   },
+   {
+    "titulo": "Tokyo Metro e J-POWER: 3,9 milhões de kWh para um futuro energético sustentável em Tóquio - Energynews.pro",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYnJEdDdKVWc4QVhkVVdiTlZBaDJqVElqcXpZbm1hcV9VWnExQ2pMZmF4c2hVdURJelQ4RFB5dDZ4ZmJaQ3ZhM0JiQUlNcjhNVHBuQlhBWWZvSzJHV19xaGoyY1ZNbGhNNXRoamNxcjlBbGFIdTUydDllRVBqU2dHMVlWQ3FaS3BPbXBacG1MRzlaZzRjSldURmFhTjE0R0Y0RU5jOGRNNjVzRk1BUFE0aXpCWmU?oc=5",
+    "fonte": "Energynews.pro",
+    "data": "2024-09-20T07:00:00.000Z",
     "catId": "mea",
     "catLabel": "Players & Mercado"
    },
@@ -9597,110 +9701,6 @@
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUnlMZURiUzVYMDh3dEJVOWozWFNTZXJfR2pmU05Da1BQWmFsLVlkREloT0J0ZGY5a1FacU1DRG55NC1qSWY0OFZlS01mU2RaV25lZDJBRDFaZmFyLWpMelVYdXVlbzJiUl84dUQwOGlzMkpNWGpKMmx5Qnhfa29mWF9EcjBGQUJ3VWtoRTVKcVFrN3VxY041cm14czE?oc=5",
     "fonte": "canalsolar.com.br",
     "data": "2023-04-13T07:00:00.000Z",
-    "catId": "mea",
-    "catLabel": "Players & Mercado"
-   },
-   {
-    "titulo": "Simple Energy aposta na diversificação de negócios - Valor Econômico",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOejBUQWNxUi1Fb1JveWFydnhxdXFSdEdrQl9qaDBYX1J6SENucm5hanpTVlU5eHlERC1ic19xQ09PM0daWTliRTlHVXBobE16OXZpYWxPb3JITWVtSGtrRHFqTGRBS2lfWXJuVTkwSXZHeVJQbWVtRzhORE1lTkxPVE5FZVhtejIxZm80b3pDc2ZkcWstV0c2Nm03eTBsTEE4Rmw3aUhaWDU0WlRX0gG7AUFVX3lxTE9kN2dPWmEzVjNNc3c0OEttWklTR2VuWmNtV181QlROamFfeHh6a3ZPR0RxQWxUOVVUOFdsT3Q3cnpLQ3I3WVY2dUd0dEJIQUhsa200TzBqcFlCd3JObzh0UHdFMnRTNGkwdzBTa2R0dzZtUkljREhkaDdoSVRjU2lVcDctb1c2VzV0ekZULVh5SFdaN3duZTFYM094aGhzdFFGR3FoVmhWamhhM1VKWFQ3WHpMX0hzTnpwelU?oc=5",
-    "fonte": "Valor Econômico",
-    "data": "2023-03-08T08:00:00.000Z",
-    "catId": "mea",
-    "catLabel": "Players & Mercado"
-   },
-   {
-    "titulo": "Grupo SV compra distribuidora de equipamentos fotovoltaicos - Canal Solar",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kdnpCcVFsd0xRZWs2UXRlYW9qaElQeldPZXVYRGdRSHdQNGlTa0lad3NMNkZrUEFaeGt3ZkJ0R0psVnZnWU1uOXRJOA?oc=5",
-    "fonte": "Canal Solar",
-    "data": "2023-03-03T08:00:00.000Z",
-    "catId": "mea",
-    "catLabel": "Players & Mercado"
-   },
-   {
-    "titulo": "Grupo SV compra distribuidora de equipamentos fotovoltaicos - canalsolar.com.br",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kdnpCcVFsd0xRZWs2UXRlYW9qaElQeldPZXVYRGdRSHdQNGlTa0lad3NMNkZrUEFaeGt3ZkJ0R0psVnZnWU1uOXRJOA?oc=5",
-    "fonte": "canalsolar.com.br",
-    "data": "2023-03-03T08:00:00.000Z",
-    "catId": "mea",
-    "catLabel": "Players & Mercado"
-   },
-   {
-    "titulo": "Energias renováveis: 3 ações para surfar no crescimento do setor no Brasil - Money Times",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOGRURTUtd0N0aE9yLUdJdlhnTWVIT2FQbU9ibktiQ3NSOVhRVHlDMGFvSERadlpWY3NJOGtvZTloZld0OEVzUWJoYmFnRzJXVmsyZjlkMFJhOFd2bFlJVER3aE5HYXR4TTdyVWVDaG1uSFVtQkxYMVhtTnZnZVd2MzBCZnRwbzJkZk94MENGZlNka29CUWNKSWY0SnM4Rm56RFFoa1VKMA?oc=5",
-    "fonte": "Money Times",
-    "data": "2023-02-03T08:00:00.000Z",
-    "catId": "mea",
-    "catLabel": "Players & Mercado"
-   },
-   {
-    "titulo": "JinkoSolar usará 60% de energia renovável em 2023 - Energynews.pro",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBISHhyaERTUFdfb1BXRFRKXzYxNFAzNk5hTGlSU1VBWUJaZlNCaXJIbDhmVDVDN0JvbTBSdFRzNnc2Zk4yMkJFVHdJZ29nMU9XbTEyY1Q0OGlrVGxucm1FYzUtdFZSMjRmdThFMldkNjA1Q0hWQ0ZQM2pCMUQyQ00?oc=5",
-    "fonte": "Energynews.pro",
-    "data": "2022-11-16T08:00:00.000Z",
-    "catId": "mea",
-    "catLabel": "Players & Mercado"
-   },
-   {
-    "titulo": "Colégio em SP gera energia suficiente para abastecer 120 casas - CicloVivo",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSngwRWV4VUdiWDlqaHV1SGpyN0ZWS2pkeFBZLURjLXRLQl9oTXZ3NjVtcXU0c0tMNUFndmpJMVM1RnJTQnpzSnBGcmRDNEhQcUZneXdfRWNJdUItQWw4LXZfSFZsb2lKemFneGNPN2FESFFzUmpBNkljUUEzVHlROHRiblJMRkNsOGdmOGZBaTJVSlV1dURMUnFCbDZ5MlkyckE2Vzl6Y9IBrAFBVV95cUxQSm90TE5DYkd5SzdNMk9KNXZ1bk95ZmVodm82ZkR4eEVEanVyclRVMHB1R1ljV0hPNXYyRWg0ODE0c2wydzBHODV0anU3ekxONmRMTmpSRXFUZFBETzItc3UteU5HclJRV0l0WjhpOE52Q2VYazhaR25hdXM1YVF0TFF3R19oMnktdzB6dU1wTUVHc0I0YnlDX1k1X3ZBVDBYNUdmaWhVYXFQQXpD?oc=5",
-    "fonte": "CicloVivo",
-    "data": "2022-10-26T07:00:00.000Z",
-    "catId": "mea",
-    "catLabel": "Players & Mercado"
-   },
-   {
-    "titulo": "Galp compra parque eólico no Rio Grande do Norte - eixos",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWTBmN0lNemFKWmJabXpuSFg2dE5UeU1abmVlbmlGaDBONnBxTWdWb0x1VzY1cFEwTHRHa25KQzNrLTUxeHNjSUM2UnpCdE1TNl9vVTZpcXJaNGgtdGhocW1XRVA2TGhJcHp2d1hNT3lQbkI5TG5JaEM1WktCQi1fbUxxTQ?oc=5",
-    "fonte": "eixos",
-    "data": "2022-10-10T07:00:00.000Z",
-    "catId": "mea",
-    "catLabel": "Players & Mercado"
-   },
-   {
-    "titulo": "Galp compra parque eólico no Rio Grande do Norte - Agência eixos",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWTBmN0lNemFKWmJabXpuSFg2dE5UeU1abmVlbmlGaDBONnBxTWdWb0x1VzY1cFEwTHRHa25KQzNrLTUxeHNjSUM2UnpCdE1TNl9vVTZpcXJaNGgtdGhocW1XRVA2TGhJcHp2d1hNT3lQbkI5TG5JaEM1WktCQi1fbUxxTQ?oc=5",
-    "fonte": "Agência eixos",
-    "data": "2022-10-10T07:00:00.000Z",
-    "catId": "mea",
-    "catLabel": "Players & Mercado"
-   },
-   {
-    "titulo": "O crescimento da energia solar no Brasil. E o seu futuro - Nexo Jornal",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYVdMbGFzakNHM2ZaZUNoSE1GOVpvMEdrOEh0c2liR3FiZHdxd0ZJWFhMMWFocHhYeDllOVlZRlJtYWNHaFVDblprU1lNOFhSN0ZtV1N4alZaLXFFaW82RkdlanU1N29MWmliZWNHdG0wcGdSdkN5NWM3MUJpam1pRXJWOW9Yb0ZSeEJ4TExPbGVxM0hFa245WnlKcHV5NHJiU0V0NXMxZG8?oc=5",
-    "fonte": "Nexo Jornal",
-    "data": "2022-09-29T07:00:00.000Z",
-    "catId": "mea",
-    "catLabel": "Players & Mercado"
-   },
-   {
-    "titulo": "O crescimento da energia solar no Brasil. E o seu futuro - nexojornal.com.br",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYVdMbGFzakNHM2ZaZUNoSE1GOVpvMEdrOEh0c2liR3FiZHdxd0ZJWFhMMWFocHhYeDllOVlZRlJtYWNHaFVDblprU1lNOFhSN0ZtV1N4alZaLXFFaW82RkdlanU1N29MWmliZWNHdG0wcGdSdkN5NWM3MUJpam1pRXJWOW9Yb0ZSeEJ4TExPbGVxM0hFa245WnlKcHV5NHJiU0V0NXMxZG8?oc=5",
-    "fonte": "nexojornal.com.br",
-    "data": "2022-09-29T07:00:00.000Z",
-    "catId": "mea",
-    "catLabel": "Players & Mercado"
-   },
-   {
-    "titulo": "Ultragaz compra startup de assinatura de energia renovável para residências; veja como funciona - Estadão",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYllIVUpxLVpaR0VtRUNsWWZZeFlGelVrSXB6SV9MUzZKRGhtc1FMVkhOajVTMld0WnNGY0hkZDlVSURhaUFLcHhzWEJxXzQtUkdmeWhrVm9vbV9kdnJVLV9ZdE5ZUzdFUFkxM2d6NUVvOWtETHF4amFWSWFMbURlTzNCd1pDZnB3WVHSAY8BQVVfeXFMTXQzYWN0OUV2SEdpX0F4bFBKWXRVaEY1cnJNcU9kMm5BRDdxN2tvLWM0UjJaWFJtREFtd1V0SFNoNkFLWmplOXdtakhuWFV5SEVKcUl0aHZoNjZscWVQRWtrZVh5b0ZqQ1ZvXzlzQTNWUk5TMllzM01zNkpfbUZ6c1FLby1fNlJQZS04UENoMUk?oc=5",
-    "fonte": "Estadão",
-    "data": "2022-09-12T07:00:00.000Z",
-    "catId": "mea",
-    "catLabel": "Players & Mercado"
-   },
-   {
-    "titulo": "Ultragaz compra startup de assinatura de energia renovável para residências; veja como funciona - estadao.com.br",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYllIVUpxLVpaR0VtRUNsWWZZeFlGelVrSXB6SV9MUzZKRGhtc1FMVkhOajVTMld0WnNGY0hkZDlVSURhaUFLcHhzWEJxXzQtUkdmeWhrVm9vbV9kdnJVLV9ZdE5ZUzdFUFkxM2d6NUVvOWtETHF4amFWSWFMbURlTzNCd1pDZnB3WVHSAY8BQVVfeXFMTXQzYWN0OUV2SEdpX0F4bFBKWXRVaEY1cnJNcU9kMm5BRDdxN2tvLWM0UjJaWFJtREFtd1V0SFNoNkFLWmplOXdtakhuWFV5SEVKcUl0aHZoNjZscWVQRWtrZVh5b0ZqQ1ZvXzlzQTNWUk5TMllzM01zNkpfbUZ6c1FLby1fNlJQZS04UENoMUk?oc=5",
-    "fonte": "estadao.com.br",
-    "data": "2022-09-12T07:00:00.000Z",
-    "catId": "mea",
-    "catLabel": "Players & Mercado"
-   },
-   {
-    "titulo": "Projetos de GD devem movimentar operações de fusões e aquisições nos próximos anos - MegaWhat",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQX3pybk1xcUE2WGkzM0VveDNBc19nNEZYM3FxdF84MkhXOXFlLWpJSEhBbkgwV1NaZVViQVAxMDZQbFRpVGRPaktPQ0hDdzNJNG5ObF9PYzJNbEY0UG0wR1J0LTU4UzVvTFhiRFA2TDFad2VmQ2VSRkR1UTMwTmhaY2Z4cHVGUVphelRKSGVtelowVG9DR0N2WTlrSXFrMmp3LXFiU1RROWoyVGViNFliWDd0WXQzY0loQWJwcDA0SGpDTlpxYlZUNFoyNlZ4b0Z5ZmgxSUpRYw?oc=5",
-    "fonte": "MegaWhat",
-    "data": "2022-08-31T07:00:00.000Z",
     "catId": "mea",
     "catLabel": "Players & Mercado"
    }
